@@ -1,0 +1,278 @@
+New comment - [#5413] FW: RE: 2019 Annual Vendor Disclosures
+From PERAC Help Desk <support@perac.freshdesk.com>
+Date Tue 2/11/2020 9:58 AM To PER-DL-Compliance <PER-DL-Compliance@ MassMail.State.MA.US>; PER-DL-MIS < PER-DL-
+MIS2 @MassMail.State.MA.US>; ODonnell, Thomas J. (PER) <Thomas.J.ODonnell@mass.gov>
+Cc
+PER-DL-ProsperHelp <PER-DL-ProsperHelp@MassMail.State.MA.US>; ODonnell, Thomas J. (PER)
+<Thomas.J.ODonnell@mass.gov>
+
+There is a new comment in the ticket submitted by O'Donnell, Thomas J (PER) to PERAC
+
+Comment added by : Ross Hagan
+
+Comment Content:
+Hi Tom,
+
+That would do it! Thanks for clarifying.
+
+As far as Regulatory Compliance, please see below:
+
+Primary contact:
+
+Kate Trevor
+Senior Vice President
+ktrevor@incomeresearch.com
+(617) 330 - 6676 
+
+Responsible for all annual filings: Boston Retirement System, Bristol County Retirement System, Cambridge Retirement System, Franklin Regional Retirement System, Haverhill Retirement System, Norfolk County Retirement System, Plymouth County Retirement System, Watertown Contributory Retirement System, Westfield Contributory Retirement System, City of Worcester
+Retirement System.
+
+Secondary contact:
+
+Leonie Siragusa
+Vice President
+Lsiragusa@incomeresearch.com
+(617) 330 - 6857
+
+I'll be sure to let Jack know! Thanks again,
+
+Ross Hagan
+
+Senior Legal Analyst
+INCOME RESEARCH + MANAGEMENT
+100 FEDERAL STREET, 30TH FLOOR, BOSTON, MA 02110
+PHONE (617) 330-9333 - FAX (617) 330-9222
+www.incomeresearch.com
+
+
+1/6
+
+
+
+
+P+l Email Logo 2019 - Final
+From: O'Donnell, Thomas J (PER) [mailto:thomas.j.o'donnell@state.ma.us]
+Sent: Monday, February 10, 2020 5:44 PM
+To: Ross Hagan <rhagan@incomeresearch.com> Cc: PER-DL-ProsperHelp <PER-DL-ProsperHelp@MassMail.State.MA.US>; PER-DL-Compliance <PER-
+DL-Compliance@MassMail.State.MA.US>; PER-DL-MIS <PER-DL-MIS2 @MassMail.State.MA.US>
+Subject: FW: RE: 2019 Annual Vendor Disclosures
+
+Hello Ross,
+
+Thank you for this message. I believe the problem is that the address changed from " per." to "perac-mailing@per.state.ma.us". IT does that to "keep us on our toes". Miss steaks happen, your secret is safe with me! 
+
+Please have IRM's regulatory unit provide names, titles, phone numbers and specific instructions on account assignments. In future you will be able to edit this information from your Portal but we are not there yet. PERAC will make the necessary edits. Please give young
+Jack Somers my best regards.
+
+Take care,
+Tom 
+
+Thomas J. O'Donnell
+Compliance Director
+Public Employee Retirement Administration Commission
+5 Middlesex Avenue
+Suite 304
+Somerville, MA 02145
+617-666-4446 Ext. 922
+tjodonnell@per.state.ma.us
+www.mass.gov/perac
+
+Subscribe to our email list to receive PERAC updates
+
+From: Ross Hagan <rhagan@incomeresearch.com>
+Sent: Monday, February 10, 2020 4:52 PM
+To: O'Donnell, Thomas J. (PER) <Thomas.ODonnell@MassMail.State.MA.US>
+Subject: FW: RE: 2019 Annual Vendor Disclosures
+
+Tom, 
+
+As discussed, the kick-back email is below. I'II follow-up with the details on a designated point person under separate cover.
+
+Best,
+
+Ross Hagan
+Senior Legal Analyst
+
+INCOME RESEARCH + MANAGEMENT
+100 FEDERAL STREET, 30TH FLOOR, BOSTON, MA 02110|
+PHONE (617) 330-9333 - FAX (617) 330-9222
+www.incomeresearch.com
+
+2/6
+
+
+
+
+P+| Email Logo 2019 - Final
+From: postmaster@MassMail.State.MA.US (mailto:postmaster@MassMail.State.MA.US]
+Sent: Monday, February 10, 2020 4:20 PM
+To: Ross Hagan
+Subject: Undeliverable: RE: 2019 Annual Vendor Disclosures
+
+Delivery has failed to these recipients or groups:
+per-mailing@per.state.ma.us The e-mail address you entered couldn't be found. Please check the recipient's e-mail address and try
+to resend the message. If the problem continues, please contact your helpdesk.
+
+Diagnostic information for administrators:
+Generating server: ES-CHL-EMR-08.es.govt.state.ma.us
+per-mailing@per.state.ma.us #< #5.1.1 smtp;550 5.1.1 RESOLVER.ADR.RecipNotFound; not found> #SMTP#
+Original message headers:
+
+Received: from ES-CHL-EMR-08.es.govt.state.ma.us (2002:aa3f:a56e:: aa3f: a56e)
+by ES-CHL-EMR-08.es.govt.state.ma.us (2002: aa3f:a56e: :aa3f:a56e) with
+Microsoft SMTP Server (TLS) id 15.0.1395.4; Mon, 10 Feb 2020 16:19:34 - 0500
+Received: from sdc-ppmta-004.state.ma.us (146.243.122.38) by
+ES-CHL-EMR-08.es.govt.state.ma.us (170.63.165.110) with Microsoft SMTP Server
+(TLS) id 15.0.1395.4 via Frontend Transport; Mon, 10 Feb 2020 16:19:34 -0500
+Received: from chl-ppmailsec-003.state.ma.us (chl-ppmailsec-003.state.ma.us
+[10.196.170.136])
+by sdc-ppmta-004.state.ma.us
+(Sentrion-MTA-4.4.0/Sentrion-MTA-4.4.0) with ESMTPS id 01ALJYrj118742
+(version=TLSv1.2 cipher=ECDHE-RSA-AES256-GCM-SHA384 bits=256 verify=NO)
+for
+<per-mailing@per.state.ma.us>; Mon, 10 Feb 2020 16:19:34 - 0500
+Received: from pps.filterd (chl-ppmailsec-003.state.ma.us [127.0.0.1])
+by chl-ppmailsec-003.state.ma.us (8.16.0.27/8.16.0.27) with SMTP id
+01AKtLPP050586 for <per-mailing@per.state.ma.us>; Mon, 10 Feb 2020 16:19:34
+-0500
+Authentication-Results: state.ma.us;
+spf=pass smtp.mailfrom=rhagan@incomeresearch.com
+Received: from us-smtp-delivery-138.mimecast.com
+(us-smtp-delivery-138.mimecast.com [216.205.24.138]) by
+chl-ppmailsec-003.state.ma.us with ESMTP id 2y3cd1sy9n-1
+(version=TLSv1.2
+cipher=ECDHE-RSA-AES256-SHA384 bits=256 verify=OK) for
+
+
+3/6
+
+
+
+<per-mailing@per.state.ma.us>; Mon, 10 Feb 2020 16:19:33 -0500
+Received: from VOLTAGEMAIL3.incomeresearch.com (incomeresearch.com [38.122.253.140]) (Using TLS) by relay.mimecast.com with ESMTP id
+us-mta-287-qy5sWRVNPSOURO_fSD2I6g-1; Mon, 10 Feb 2020 16:19:29 -0500
+Received: from IRM-MEX10.incomeresearch.com (EXCHANGE.incomeresearch.com [10.88.41.25]) by VOLTAGEMAIL3.incomeresearch.com (8.14.4/8.14.4) with ESMTP
+id 01ALJS7K025002
+for < per-mailing@per.state.ma.us>; Mon, 10 Feb 2020 16:19:28 -0500
+
+Received: from IRM-MEX10.incomeresearch.com ([169.254.2.234]) by
+
+IRM-MEX10.incomeresearch.com ([169.254.2.234]) with mapi id 14.03.0468.000;
+
+Mon, 10 Feb 2020 16:19:27 -0500
+
+From: Ross Hagan <rhagan@incomeresearch.com>
+
+To: "per-mailing@per.state.ma.us" < per-mailing@per.state.ma.us>
+
+CC: Regulatory Compliance <RegulatoryCompliance@incomeresearch.com>
+
+Subject: RE: 2019 Annual Vendor Disclosures
+
+Thread-Topic: 2019 Annual Vendor Disclosures
+
+Thread-Index: AdXgS3AvbuT/@MYnTh+R78xeYHjiLwAC/UUw
+
+Date: Mon, 10 Feb 2020 21:19:27 +0000
+
+Message-ID: <344CDF2C6FE701408D125AF105E5E192E1E3DCFD@IRM-MEX10.incomeresearch.com>
+
+References: <743609281f6446f7b60ba946fb6ec57e@ES-CHL-EMR-10.es.govt.state.ma.us>
+
+In-Reply-To: <743609281f6446f7b60ba946fb6ec57e@ES-CHL-EMR-10.es.govt.state.ma.us>
+
+Accept-Language: en-US
+
+Content-Language: en-US
+
+X-MS-Has-Attach: yes
+
+X-MS- TNEF-Correlator:
+
+x-originating-ip: [10.87.2.121]
+
+X-MC-Unique: qy5sWRvNPSOURO_fSD2I6g-1
+
+X-Mimecast-Spam-Score: 0
+
+X-Mimecast-Originator: incomeresearch.com
+
+X-CLX-Shades: MLX
+
+X-CLX-Response: 1TFkXGxMYEQpMehcaEQpZRBdrXh1rUFh/fWkbSBEKWFgXYkJuBUBzR110E1w
+RCnhOF2UYfEd/cGtHTHJuEQp5TBd6UH5YQEdnUmRafBEKeUMXZ39aGwESUnIaXEYRCkNIFwcTEQ
+pDWRcHGхМaЕQpDSRcaBВoaGhЕKWUØXZ2ZyЕQpZSRcacRоQGnсGGхØYcRsaGВAadwYYGgYaEQpZX
+
+hdoY3kRCk1GF01FR0tDXk51W1hFT19JXkNFRBsRCkNOF0xTb1p9a25efGV8bGhhb2UbZVt8RXJs
+TWRgb1tTZwd1E0oYXBcfBBoEGxMfB05IGUkbGBtJBRsaBBsbGg0fGg0bHh80Gx4aHxoRC15ZF3x
+OGBhrEOoNХBcbGВØRCkxaF21NТWsRCkxGF2xrаxЕK0k8XZV8bXGJ5SGt9f1MRCkNaFxgbHA0YGh
+
+
+4/6
+
+
+
+
+8EGB4EGxkSEQpCXhcbEQpEXhcYEQpESRcbEQpCXBcaEQpCRRdkHwF7ekZuG1hBfxEKQk4XZRh8R
+39wa0dMcm4RCkJMF2JCbgVAc0ZZaBNcEQpCbBdkSWJafRxcckVDRREKQkAXbE8YH19Sfhx0fWER
+CkJYF2gaRH1EUkNNW2xgEQpNXhcbEQpaWBcfEQpwZxdtRGxMbkhcT2xDUhAcGhEKcGgXZG1cGRp
+
+8G21rUnoQGx4eEQpwaBdvbW50bGwZGHNdThAZGhEKcGgXbn1/T1kFb3NwW10QGRoRCnBoF29Tch
+1PeV5YQX5+EBkaEQpwaBdtZ3gFUh9deW9dGBAbHxwRCnBnF2xlex1uck5Sb09TEB4SEQpwZxdrZ
+2hhTF1Fa3tISxAZGhEKcGcXbE9kQ05YfE5nR0MQHhIRCnBnF2gfeFxaH2hrf10SEB4SEQpwfxdo
+
+XmEebGhgbhpTWBAbGBwRCnBfF2FTQmd4W1tBTRJQEBsYGREKcH0XY3BQc21+Z14FehwQGxgcEQp
+wZxdiX21YfхtРQUØabBAeЕhEKcGcХYmlNeVkbYk1zBWAQGRoRCnBnF25+SRh5e25NYGJyEBkaEQ
+pwZxdtZVhOcHtdRG1pZxAZGhEKcGcXZ197WG4fSWkeX24QGRoRCnBnF2VkTØFBb2NdfEAaEBkaE
+
+QpwZxdmE31zQkJGH1ofaxAcGhEKcGcXbØZwT2UTaV1dY18QHBoRCnB/F2Z9HVkeTlNgWURAEBsb
+EhEKcF8XbnJ7cEBkHHBgTkQQHBoRCnB9F25ye3BAZBxwYE5EEBwaEQpwfxdrE391RmV1XEJjARA
+bGhIRCnBfF2ccWkBAZAUfG15cEBØSEQpwbBdvQ1xaWx1YaR1JXRAeEhEKcEMXY1ATT0NLU2FEbm
+wQGxkYEQptfhcbEQpYTRdLESA=
+
+MIME-Version: 1.0
+X-Proofpoint-Virus-Version: vendor=fsecure engine=2.50.10434:,, definitions=2020-
+02-10_07:,,
+
+signatures=0
+
+X-Proofpoint-Spam-Details: rule=inbound_notspam policy=inbound score=0
+priorityscore=@ malwarescore=0
+
+suspectscore=@ phishscore=@ bulkscore=@ spamscore=0 clxscore=192
+
+lowpriorityscore=0 mlxscore=@ impostorscore=0 mlxlogscore=999 adultscore=0
+
+classifier=spam adjust=@ reason=mlx scancount=1 engine=8.0.1-1911140001
+
+definitions=main-2002100149
+
+Return-Path: rhagan@incomeresearch.com
+
+Content-Type: multipart/related;
+boundary="_004_344CDF2C6FE701408D125AF105E5E192E1E3DCFDIRMMEX1@incomer_";
+type="multipart/alternative"
+
+
+Disclaimer THIS MESSAGE IS INTENDED ONLY FOR THE USE OF THE INDIVIDUAL ENTITY TO WHICH IT IS ADDRESSED AND MAY CONTAIN INFORMATION THAT IS PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM DISCLOSURE. If the reader of this message is not the intended recipient or an employee or agent responsible for delivering the message to the intended recipient, you are hereby notified that any dissemination, distribution or copying of this communication is strictly prohibited. If you have received this communication in error, please notify us immediately by replying to this e-mail indicating in the subject line RECEIVED IN ERROR and then delete the
+message you received. Thank you. 
+
+CONFIDENTIALITY NOTICE This electronic message and any attachments are intended only for the addressee(s) and contains information that may
+be privileged and confidential. If you are not the intended recipient, please notify the sender by reply email and immediately delete this message.
+Use, disclosure or reproduction of this email by anyone other than the intended recipients) is strictly prohibited. Thank you.
+
+Disclaimer THIS MESSAGE IS INTENDED ONLY FOR THE USE OF THE INDIVIDUAL ENTITY TO WHICH IT IS ADDRESSED AND MAY CONTAIN INFORMATION THAT IS PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM DISCLOSURE. If the reader of this message is not the intended recipient or an employee or agent responsible for delivering the message to the intended recipient, you are hereby notified that any dissemination, distribution or copying of
+this communication is strictly prohibited. If you have received this communication in error, please notify us
+
+
+5/6
+
+
+
+
+immediately by replying to this e-mail indicating in the subject line RECEIVED IN ERROR and then delete the
+message you received. Thank you.
+PERAC powered by Freshdesk
+
+
+6/6

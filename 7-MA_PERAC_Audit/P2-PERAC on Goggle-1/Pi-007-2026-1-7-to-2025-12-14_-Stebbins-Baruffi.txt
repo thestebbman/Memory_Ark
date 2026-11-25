@@ -1,0 +1,1732 @@
+From:    felicia.m.baruffi@mass.gov
+
+To:  me, Cc:  Duane,, and 1 other · Wed, Jan 7 at 12:14 PM
+
+Cc:
+
+    < thestebbman@yahoo.com >,
+    Duane, Doreen M. (PER),< doreen.m.duane@mass.gov >,
+    Taylor, Daniel (PER),< daniel.taylor2@mass.gov >
+
+
+
+
+
+
+
+
+Message Body
+
+Good Afternoon Mr. Stebbins,
+
+ 
+
+This email is in response to your public records request dated December 27, 2025. In response to Item A, PERAC has no records in its possession that are responsive.  Mr. Ford was never at PERAC’s offices from June 2024-December 2025, and BlackRock was not informed of your July 7, 2025 public records request.  In response to Item B, this is a specific test account that was created for a business user to check PROSPER functionality and how it works – aka a demo.  The account does not have any access to any data. 
+
+ 
+
+In response to Item 4, PROSPER is a custom application hosted in Microsoft Azure Gov Cloud. It is managed by PERAC IT engineers and developers in conjunction with 2 of PERAC Main IT vendors.  SMX whom is on the Commonwealth blanket contract provides 7x24 Managed security services and managed hosting services. In addition to PERACs internal developers, PERAC has contracted with CGI whom created PROSPER and continue to provide enhancements and bug fixes in conjunction with PERAC IT staff. PROSPER adheres to FISMA moderate with crosswalk to HIPPA compliance.  In addition, we use another third party intra systems for security testing.  The SLA for Microsoft Azure can be found here: https://www.microsoft.com/licensing/docs/view/Service-Level-Agreements-SLA-for-Online-Services?lang=1.  Azure Government Compliance can be found here: https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-plan-compliance.
+
+ 
+
+PERAC has no records in its possession responsive to Items 3, 4, 5, and 6. Further, to the extent that these items constitute a list of questions, please be aware that the Public Records Law does not require custodians to answer questions, conduct research, or create new records.
+
+ 
+
+Given the scope of your request, PERAC will be assessing a reasonable fee to produce responsive records, as permitted by the Public Records Law and its associated regulations. As a state agency, we will not be assessing a fee for the first four hours of staff time spent responding to the request. The lowest paid individual with the skill necessary to respond to the requests is compensated at a rate greater than $25 per hour, so our assessed hourly rate will be the maximum of $25 per hour allowed under the law.   Additionally, PERAC will be filing a petition with the Supervisor of Records, seeking an extension of time to produce records, and permission to charge for redaction under Exemptions (c), (n), (o), and (t).
+
+ 
+
+As of today’s date, PERAC has spent four hours of staff time conducting preliminary searches for responsive records. Our IT unit has indicated that it will take 30 hours to generate and redact the PROSPER access logs requested in Item 1 due to the over one million events that occurred during your time range.  These logs will contain IP addresses, login credentials, and other sensitive information, the disclosure of which may compromise the cybersecurity of PERAC’s systems, as well as the systems of retirement boards and vendors. This information will be redacted pursuant to Exemption (n).
+
+ 
+
+Our compliance and investment team has estimated that there are approximately 287 reports and related documents responsive to Item 2 of your request, each between 2 and 20 pages. Based on similar past requests, we estimate that locating, compiling, and reviewing the report for the requested data fields will require up to 30 minutes for each report.  Accordingly, we will require 140 total hours of staff time to locate and compile all reports and data responsive to Item 2.
+
+ 
+
+Our preliminary search for communications responsive to Item 3 of your request has returned more than 9,670 potentially responsive email communications and attachments. Our legal team will require at least 30 seconds to review each email communication and its attachments for responsiveness and exempt material, for a total of 80 hours of staff time. Given the nature of the work performed by our agency, these communications are likely to contain personal and financial information (e.g., social security numbers, personnel records, and medical and disability information) exempt from disclosure under Exemption (c), as well as the home addresses and personal contact information of public employees, exempt from disclosure under Exemption (o). The emails may also contain statements filed under Section 20C of Chapter 32, which are exempt from disclosure under Exemption (t).
+
+ 
+
+Total Fee
+
+(4 hours + 30 hours + 140 hours + 80 hours – 4 hours) x $25/hr = $6,250.00
+
+ 
+
+If you would like PERAC to proceed with the production of responsive records, please provide our office with a check in the above amount, payable to the Public Employee Retirement Administration Commission. Once we have received payment, we will begin compiling responsive records. Alternatively, you may narrow the scope of your requests, providing a more limited time frame, list of parties, or set of search terms, and we will revise our fee estimate accordingly. Please note that simpler, narrower requests are less likely to require such significant expenditures of staff time.
+
+ 
+
+Regarding your concerns about the preservation of records, PERAC can again confirm that it adheres to the MA Records Retention Schedule for maintaining documents and organizational records as well as the Public Records Law.
+
+ 
+
+Best,
+
+ 
+
+Felicia
+
+ 
+
+Felicia Baruffi, Esq.
+
+Senior Associate General Counsel
+
+Public Employee Retirement Administration Commission
+
+10 Cabot Road, Suite 300
+
+Medford, MA 02155
+
+(617) 666-4446, ext. 909
+
+www.mass.gov/perac
+
+ 
+
+**Please note my new email address: felicia.m.baruffi@mass.gov
+
+ 
+
+
+
+CONFIDENTIALITY NOTICE This electronic message and any attachments are intended only for the addressee(s) and contains information that may be privileged and confidential. If you are not the intended recipient, please notify the sender by reply email and immediately delete this message. Use, disclosure or reproduction of this email by anyone other than the intended recipient(s) is strictly prohibited. Thank you.
+
+From: Ricky Stebbins <thestebbman@yahoo.com>
+Sent: Saturday, December 27, 2025 10:41 PM
+To: Taylor, Daniel (PER) <Daniel.Taylor2@mass.gov>
+Cc: Baruffi, Felicia M. (PER) <Felicia.M.Baruffi@mass.gov>; Duane, Doreen M. (PER) <doreen.m.duane@mass.gov>; MA-IGO-TRAINING (IGO) <ma-igo-training@mass.gov>
+Subject: Refined Public Records Request: PROSPER Access Logs (2025), Native Financial Data, Vendor Coordination Documentation
+
+ 
+
+CAUTION: This email originated from a sender outside of the Commonwealth of Massachusetts mail system.  Do not click on links or open attachments unless you recognize the sender and know the content is safe.
+
+ 
+
+﻿
+
+ 
+
+Dear Records Access Officer,
+
+
+
+This is a refined and narrowed public records request submitted pursuant to M.G.L. c. 66 and 950 CMR 32.00. It replaces previous overlapping requests and focuses on a limited set of records essential to understanding vendor access patterns, fee transparency, and data custody practices within PERAC’s oversight systems.
+
+ 
+
+This request emerges from documented inconsistencies between PERAC’s public statements and internal records already produced via prior FOIA responses. It seeks to resolve evidentiary conflicts, clarify statutory obligations, and preserve audit trails for systems managing over $90 billion in public pension assets.
+
+ 
+
+The records requested below are structured to minimize processing burden while maximizing auditability. Where machine-readable formats already exist, this request explicitly declines PDF substitutes that degrade data integrity.
+
+ 
+
+-----
+
+ 
+
+## **OVERVIEW: TEMPORAL PATTERN REQUIRING DOCUMENTATION**
+
+ 
+
+**July 7, 2025 (1:10 AM):**  
+
+I submitted a public records request to 10+ Massachusetts state officials, including PERAC, requesting:
+
+ 
+
+> “All access logs to the PROSPER system from external IP addresses or users affiliated with investment vendors, including but not limited to: BlackRock, Hamilton Lane, State Street, Vanguard, PRIM-affiliated firms”
+
+ 
+
+**Recipients included:**
+
+ 
+
+- Felicia McGinniss (PERAC Senior Associate General Counsel)
+
+- Natacha Dunker (PERAC)
+
+- Secretary of State Records Office
+
+- Christopher Bowman, Paul Stein, Cynthia Ittleman, Paul Camuso, Kevin Tivnan, Medes Diaz (State oversight officials)
+
+- Treasury Department
+
+- EOEEA
+
+ 
+
+**BlackRock was not on the recipient list.**
+
+ 
+
+**July 7, 2025 (10:07 AM) - Nine hours later:**  
+
+James Dasaro (BlackRock Director, Client Experience Management) emails John Galvin (PERAC Compliance Manager):
+
+ 
+
+> “Would you be able to help provide access to the PROSPER portal to my colleagues copied in here?”
+
+ 
+
+**Requested credentials for:**
+
+ 
+
+- Sarah Brandwein (sarah.brandwein@blackrock.com)
+
+- Miley Xiao (aiyin.xiao@blackrock.com)
+
+- Conor Ford (Conor.Ford@blackrock.com)
+
+ 
+
+**July 8, 2025 (7:44 AM):**  
+
+John Galvin responds:
+
+ 
+
+> “Sara, Miley, Conor- a registration email will come under separate cover for access to the site.”
+
+ 
+
+**July 8 - August 19, 2025:**  
+
+Intensive PROSPER access activity by newly-credentialed accounts, followed by complete cessation.
+
+ 
+
+This temporal pattern—FOIA submission, credential request by non-recipient within hours, intensive access, then cessation—forms the evidentiary foundation for the records requested below.
+
+ 
+
+-----
+
+ 
+
+## **1. PROSPER ACCESS LOGS – Calendar Year 2025**
+
+ 
+
+### **Public Interest Context:**
+
+ 
+
+PERAC’s PROSPER system grants external vendors direct access to pension fund disclosures, performance data, and fee reports. Massachusetts pension systems serve over 300,000 active and retired employees across 104 retirement boards. Access logs are the only mechanism for detecting unauthorized use, coordinated disclosure manipulation, or preferential information sharing.
+
+ 
+
+**As PERAC Vice-Chair, State Auditor Diana DiZoglio has authority to conduct performance audits of PERAC’s operations—reviewing policy compliance and operational procedures. However, performance audits typically do not examine underlying financial data integrity, vendor fee validation, or investment performance verification. This records request seeks access and financial data necessary for comprehensive financial audit capabilities beyond current performance review scope.**
+
+ 
+
+### **Request:**
+
+ 
+
+All PROSPER access logs from **January 1, 2025 through December 31, 2025**, in CSV or XLSX format.
+
+ 
+
+**Required data fields (if maintained):**
+
+ 
+
+- Timestamp (with timezone)
+
+- Username
+
+- User role or privilege level
+
+- Organization or vendor affiliation
+
+- Event type (login, view, edit, upload, download, delete)
+
+- Device ID or IP address
+
+- Session ID or duration
+
+ 
+
+**Technical Compatibility Note:** Please do not convert structured logs to flattened PDFs. Provide native export format (CSV, JSON, or XLSX) to preserve column integrity and enable proper filtering.
+
+ 
+
+**Sample Output Request:** Before full production, provide a 1-page sample to confirm field alignment and completeness.
+
+ 
+
+-----
+
+ 
+
+### **A. Conor Ford – BlackRock Advisors LLC: Access Pattern Following FOIA Request**
+
+ 
+
+**Employment and Access Timeline:**
+
+ 
+
+Public FINRA records (BrokerCheck, CRD# 7312440) confirm Conor Ford has been employed by BlackRock Investments, LLC for approximately 4 years, working from BlackRock’s Boston office at 60 State Street—approximately 2.3 miles from PERAC’s Medford headquarters.
+
+ 
+
+|Period             |Ford Employment Status        |PROSPER Access  |
+
+|-------------------|------------------------------|----------------|
+
+|~2022-2024         |BlackRock employee (Years 1-3)|0 logins        |
+
+|Jan-July 7, 2025   |BlackRock employee (Year 4)   |0 logins        |
+
+|July 8, 2025       |BlackRock employee            |First login ever|
+
+|July 8-Aug 19, 2025|BlackRock employee            |34 logins       |
+
+|Aug 20-Dec 2025    |BlackRock employee            |0 logins        |
+
+ 
+
+**Access Event Summary:**
+
+ 
+
+**July 7, 2025 (1:10 AM):** I submit FOIA requesting BlackRock PROSPER access logs
+
+ 
+
+**July 7, 2025 (10:07 AM):** BlackRock requests credentials for Brandwein, Xiao, Ford
+
+ 
+
+**July 8, 2025 (7:44 AM):** PERAC approves credentials
+
+ 
+
+**July 8, 2025 (10:44 AM):** Ford’s first PROSPER login in 4-year employment history
+
+ 
+
+**August 19, 2025 (5:13 PM):** Ford’s last login (17 logins that day: 10:01 AM - 5:13 PM)
+
+ 
+
+**After August 19:** Zero activity
+
+ 
+
+**Comparison:**
+
+ 
+
+|Account        |Credentials Requested|Total Logins|Pattern                   |
+
+|---------------|---------------------|------------|--------------------------|
+
+|Sarah Brandwein|YES                  |0           |Never used                |
+
+|Miley Xiao     |YES                  |1           |Single login July 8       |
+
+|Conor Ford     |YES                  |34          |July 8-Aug 19, then ceased|
+
+ 
+
+**Documentation Requested:**
+
+ 
+
+**1. Notification and Coordination**
+
+ 
+
+Please produce any communications showing how BlackRock became aware of my July 7, 1:10 AM FOIA request by 10:07 AM the same day:
+
+ 
+
+- Any emails, phone logs, or meeting records between PERAC staff and BlackRock on July 7, 2025
+
+- Any internal PERAC emails or messages discussing my FOIA request and whether to notify vendors
+
+- Any written PERAC policy governing vendor notification during public records reviews
+
+- Any calendar entries, visitor logs, or meeting documentation showing Ford at PERAC offices (July 2024-December 2025)
+
+ 
+
+**2. Access Activity During Ford Sessions**
+
+ 
+
+Please provide:
+
+ 
+
+- Action-level logs showing which PROSPER files, modules, or data were viewed, downloaded, modified, or deleted during the 34 Ford sessions
+
+- Whether any Schedule 7 disclosures, fee reports, or performance data were accessed
+
+- Whether any records responsive to my FOIA request were accessed
+
+- Session duration and specific activity timestamps for each login
+
+ 
+
+If action-level logs do not exist, please provide:
+
+ 
+
+- Written explanation of why such logs are not retained
+
+- How PERAC ensures compliance with 201 CMR 17.00 audit trail requirements without action-level logging
+
+- Whether PERAC can verify that no records were modified or deleted during vendor access
+
+ 
+
+**3. Employment History and Access Pattern**
+
+ 
+
+Ford worked at BlackRock for approximately 3 years (2022-2024) with zero PROSPER access. Please provide:
+
+ 
+
+- Documentation explaining why PROSPER access was not needed during Ford’s first three years of employment
+
+- Whether Ford’s role, title, or responsibilities changed in July 2025
+
+- Whether another BlackRock employee previously handled PROSPER access for Massachusetts pension accounts
+
+- Business justification for requesting credentials on July 7, 2025 (nine hours after my FOIA submission)
+
+ 
+
+**4. Credential Request for Multiple Accounts**
+
+ 
+
+Three credentials were requested but usage varied dramatically. Please clarify:
+
+ 
+
+- Business purpose stated or implied in BlackRock’s July 7 credential request
+
+- Whether Brandwein, Xiao, and Ford were expected to perform different tasks or the same review
+
+- Why Brandwein never logged in despite credential approval
+
+- Why Xiao logged in only once
+
+ 
+
+**5. Account Activity Cessation**
+
+ 
+
+After 3+ years without PROSPER access, Ford accessed the system 34 times over 6 weeks, then stopped completely. Please provide:
+
+ 
+
+- Documentation of what task was completed on or around August 19 that no longer required access
+
+- Whether Ford’s account was deactivated or whether the user simply stopped accessing
+
+- Whether Ford’s role, access privileges, or responsibilities changed after August 19
+
+- Whether the timing of cessation coincided with any PERAC decisions or actions regarding my FOIA request
+
+ 
+
+**6. Identity Verification Documentation**
+
+ 
+
+Please provide:
+
+ 
+
+- Employment verification or documentation submitted when BlackRock requested credentials
+
+- Any organizational chart or directory listing showing Ford’s role with respect to Massachusetts pension systems
+
+- Any correspondence from Ford or about Ford beyond the July 7-8 credential exchange
+
+ 
+
+-----
+
+ 
+
+### **B. Test Account – “zzTest PERAC Vendor money manager1”**
+
+ 
+
+**Timeline:**
+
+ 
+
+**August 19, 2025 (5:13 PM):** Ford’s last login
+
+ 
+
+**September 5, 2025 (1:19 PM):** First and only login by “Financial_Vendor, Test Zztest PERAC Vendor money manager1”
+
+ 
+
+**Historical Context:** Cross-referencing logs from 2020-2024 shows zero instances of this account designation.
+
+ 
+
+**Documentation Requested:**
+
+ 
+
+Please provide:
+
+ 
+
+- Account creation date, creator identity, and authorization documentation
+
+- Business purpose for maintaining test or generic accounts in production oversight systems
+
+- Whether this account was used for system testing, vendor training, data review, or other purposes
+
+- Whether the September 5 login can be attributed to a specific individual or organization
+
+- Whether this is a shared account accessible by multiple users
+
+- How PERAC tracks accountability for actions taken under non-attributable accounts
+
+- How generic account use complies with 201 CMR 17.00 access control and audit trail requirements
+
+- Why this account appeared for the first time in 2025
+
+- Any relationship between Ford account cessation (August 19) and zzTest account appearance (September 5)
+
+ 
+
+-----
+
+ 
+
+### **C. Pattern Summary Across Complete Historical Record**
+
+ 
+
+Cross-referencing all five PROSPER access log files (January 2020 through December 2025) confirms:
+
+ 
+
+|Pattern                           |2020-2024           |2025              |Significance               |
+
+|----------------------------------|--------------------|------------------|---------------------------|
+
+|Conor Ford employment at BlackRock|~3 years (2022-2024)|Year 4            |Employed but zero access   |
+
+|Conor Ford PROSPER logins         |0                   |34 (July-Aug only)|First access after 3+ years|
+
+|Ford activity cessation           |N/A                 |August 19         |Complete stop after 6 weeks|
+
+|zzTest account                    |0 logins            |1 login (Sept 5)  |First appearance ever      |
+
+|Same-day clusters (17+ logins)    |0 instances         |1 (Aug 19)        |Unprecedented pattern      |
+
+ 
+
+Both unprecedented patterns appear exclusively in 2025, during the two-month period following my FOIA request.
+
+ 
+
+**Methodological Note:** This pattern analysis was conducted by cross-referencing all five PROSPER access log files provided by PERAC (covering January 2020 through December 2025), using both manual review and systematic data analysis to detect anomalous access clusters, credential timing patterns, and metadata inconsistencies. The findings are based on complete data sets provided by PERAC itself.
+
+ 
+
+-----
+
+ 
+
+## **2. NATIVE FORMAT FINANCIAL DATA – Gross vs. Net Returns (2018–2024)**
+
+ 
+
+### **Public Interest Context:**
+
+ 
+
+**State Auditor DiZoglio’s office conducts performance audits—reviewing whether agencies follow policies and procedures. Performance audits typically do not examine whether reported investment performance is mathematically accurate, whether fees extracted match contractual agreements, or whether gross vs. net disclosures enable independent verification of vendor billing.**
+
+ 
+
+**This records request seeks underlying financial data necessary for comprehensive financial audit capabilities—examining whether reported numbers can be independently validated, whether fees align with contracts, and whether performance claims can be verified through source data.**
+
+ 
+
+The difference between gross and net investment returns represents total management costs—including fees, carried interest, and administrative expenses. For Massachusetts pension funds, this difference can amount to hundreds of millions of dollars annually.
+
+ 
+
+Internal PERAC communications—including an email dated February 2021—reference decisions to omit or consolidate gross vs. net fields for “formatting” purposes. This design choice materially affects the ability to conduct independent financial verification.
+
+ 
+
+### **Request:**
+
+ 
+
+For all private equity, private credit, real assets, and fund-of-funds investments reported to PERAC between **2018–2024**, provide the following data fields in machine-readable format:
+
+ 
+
+**Required data fields (as separate columns):**
+
+ 
+
+- Fund name
+
+- Vintage year
+
+- Commitment amount
+
+- Capital called
+
+- Capital distributed
+
+- Gross IRR (internal rate of return)
+
+- Net IRR (internal rate of return)
+
+- Gross MOIC (multiple on invested capital)
+
+- Net MOIC (multiple on invested capital)
+
+- Management fees (annual and cumulative)
+
+- Performance fees / carried interest
+
+- Fee offsets or rebates
+
+- Valuation methodology used
+
+- Reporting entity (e.g., Meketa, BlackRock, HarbourVest, NEPC)
+
+ 
+
+**Format requirement:** Excel (.XLSX), CSV, or similar structured formats only. PDFs are not acceptable where native structured data exists.
+
+ 
+
+**Technical Compatibility Note:** If vendors provided these reports in Excel or CSV format, please provide those native files without converting them to PDF. PDF conversion strips formulas, cell lineage, and reconciliation logic—rendering the data non-auditable.
+
+ 
+
+**Sample Output Request:** Please provide a 1-page sample showing column structure and field completeness before full production.
+
+ 
+
+-----
+
+ 
+
+### **Basis for Request:**
+
+ 
+
+Without both gross and net figures:
+
+ 
+
+- Fees cannot be independently verified against contractual agreements
+
+- Performance cannot be reconciled across report types or time periods
+
+- Carried interest calculations cannot be validated
+
+- Long-term underperformance can be masked by selective presentation
+
+ 
+
+**If Data Is Unavailable:**
+
+ 
+
+If PERAC does not possess the requested gross/net data, please provide:
+
+ 
+
+- Specification of which fields are missing
+
+- Date when data was discarded
+
+- Records retention authority permitting destruction
+
+- Name and title of person who authorized discarding structured data
+
+ 
+
+If data exists but is being withheld:
+
+ 
+
+- Specific statutory exemption with supporting case law
+
+- Any segregable portions that can be disclosed
+
+ 
+
+-----
+
+ 
+
+## **3. TARGETED COMMUNICATIONS – July 1, 2025 to Present**
+
+ 
+
+### **Public Interest Context:**
+
+ 
+
+PERAC has provided contradictory statements regarding its role in vendor coordination and investment oversight. Understanding what communications occurred after my FOIA requests were filed is essential to resolving these documented inconsistencies.
+
+ 
+
+### **Request:**
+
+ 
+
+Communications (internal PERAC or between PERAC and vendors) from **July 1, 2025 to present** containing any of the following terms:
+
+ 
+
+**Keywords:**
+
+ 
+
+- “Conor Ford”
+
+- “BlackRock”
+
+- “public records request” or “FOIA” or “Stebbins”
+
+- “logs” or “access logs”
+
+- “zztest”
+
+- “gross” and “net” (in same email)
+
+- “PROSPER access” or “PROSPER login”
+
+- “vendor access”
+
+- “Schedule 7”
+
+ 
+
+**Priority subject lines** (based on prior FOIA productions):
+
+ 
+
+- “RE: PROSPER Application Access – BlackRock”
+
+- “Fee Report”
+
+- “RE: 2019 Annual Vendor Disclosures”
+
+- “RE: Unigestion – Opportunity to Meet”
+
+- “FW MA Consultant RFPs”
+
+ 
+
+**If records are withheld or redacted:**
+
+ 
+
+- Indicate volume withheld
+
+- Cite specific statutory exemption with supporting case law
+
+- Confirm whether any segregable content exists
+
+ 
+
+-----
+
+ 
+
+## **4. PROSPER SYSTEM CUSTODY AND VENDOR DOCUMENTATION**
+
+ 
+
+### **Public Interest Context:**
+
+ 
+
+PERAC’s August 1, 2025 response stated:
+
+ 
+
+> “We are not sitting on 8 years of logs… They are compiling a report from scratch.”
+
+ 
+
+Yet PROSPER login records dating to January 2020 were subsequently produced, confirming that historical logs exist in some form. Under M.G.L. c. 7, § 22C, state IT contracts must be publicly disclosed.
+
+ 
+
+### **Request:**
+
+ 
+
+Please provide:
+
+ 
+
+**1. Vendor Identity:**  
+
+The name of the entity (internal PERAC unit, Commonwealth IT division, or external vendor) responsible for hosting, maintaining, or compiling PROSPER access logs
+
+ 
+
+**2. Contract Documentation:**  
+
+Any contract, statement of work, or service agreement governing:
+
+ 
+
+- Log retention policies and timeframes
+
+- Audit export procedures and formats
+
+- Security and access control requirements
+
+- Data ownership and custody arrangements
+
+ 
+
+**3. Request Documentation:**  
+
+A copy of the specific request PERAC sent to this entity in response to my July 2025 FOIA request, including:
+
+ 
+
+- Date sent
+
+- Scope of data requested
+
+- Fields or formats specified
+
+- Any stated limitations or exclusions
+
+ 
+
+**4. Data Integrity Confirmation:**  
+
+Please provide:
+
+ 
+
+- Written confirmation of whether this vendor has deleted, archived, modified, or migrated any PROSPER access logs since January 1, 2020
+
+- Documentation of any log retention schedule or data lifecycle policies
+
+- Verification procedures PERAC uses to ensure completeness and integrity of vendor-provided access logs
+
+ 
+
+-----
+
+ 
+
+## **5. FEE ESTIMATE REVISION AND JUSTIFICATION**
+
+ 
+
+### **Context:**
+
+ 
+
+Your December 24, 2025 response estimated **$6,575** based on:
+
+ 
+
+- 27,000 emails × 30 seconds each = 225 hours
+
+- 250 documents × 1 minute = 40 hours
+
+- Total: 263 hours – 4 free hours = $6,575
+
+ 
+
+This refined request materially reduces that burden:
+
+ 
+
+- **Section 1:** Requests only 2025 logs (1 year, not 8)
+
+- **Section 2:** Requests native files already received from vendors (no new record creation)
+
+- **Section 3:** Limits communications to 6 months (July 2025–present)
+
+- **Section 4:** Requests existing contract documentation
+
+ 
+
+### **Revised Estimate Request:**
+
+ 
+
+Pursuant to **950 CMR 32.07(2)**, please provide a revised fee estimate specific to this narrowed scope, including:
+
+ 
+
+**Itemization by section:**
+
+ 
+
+- Estimated hours per section
+
+- Specific employee roles and hourly rates
+
+- Description of tasks required (e.g., database query, manual review, redaction)
+
+ 
+
+**Automation explanation:**
+
+ 
+
+- Whether automated search tools, e-discovery platforms, or database exports are being used
+
+- If not, explanation of why manual review is necessary when state agencies typically have access to enterprise document management systems
+
+ 
+
+**Reconciliation with prior statements:**
+
+ 
+
+- Your office stated PROSPER logs must be “compiled from scratch” by a vendor, suggesting automated extraction capability
+
+- If automated log compilation is possible, please explain why email review would require 225 hours of manual labor
+
+ 
+
+**Sample output option:**
+
+ 
+
+- If significant processing costs are anticipated, please provide sample outputs for Sections 1 and 2 to confirm data completeness and format before incurring full processing fees
+
+ 
+
+-----
+
+ 
+
+## **6. DOCUMENTED INCONSISTENCIES – REQUEST FOR RECONCILIATION**
+
+ 
+
+The following statements, when viewed together, create contradictory representations about PERAC’s role, capabilities, and data practices:
+
+ 
+
+|Date             |Statement                                                                                                                                                 |Source                                              |
+
+|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------|
+
+|July 8, 2025     |“PERAC itself does not conduct any type of investments”                                                                                                   |Email response to public records request            |
+
+|July 28, 2025    |“PERAC regularly corresponds with retirement boards and some potential vendors… to ensure that proper documentation is being provided in response to RFPs”|Official letter response                            |
+
+|August 1, 2025   |“We are not sitting on 8 years of logs… They are compiling a report from scratch”                                                                         |Email response regarding PROSPER data               |
+
+|October 23, 2025 |Production of PROSPER login records dating to January 2020                                                                                                |Attachment: PROSPER_FinancialVendorUserAccess_v1.pdf|
+
+|December 24, 2025|Claims 27,000 emails exist but also states emails older than 12 months “cannot be easily searched”                                                        |Fee estimate letter                                 |
+
+ 
+
+The records requested in Sections 1–4 are designed to resolve these documented inconsistencies by providing primary source documentation rather than summary characterizations.
+
+ 
+
+-----
+
+ 
+
+## **7. PURPOSE AND BROADER CONTEXT**
+
+ 
+
+### **Public Interest Foundation:**
+
+ 
+
+This request is submitted as part of a broader review of public pension vendor oversight practices across Massachusetts retirement systems. Massachusetts pension systems collectively manage over $90 billion in public assets on behalf of more than 300,000 active and retired public employees, including:
+
+ 
+
+- State police and correctional officer pensions
+
+- Teacher and university employee retirement systems
+
+- Municipal worker and utility employee funds
+
+- Regional and county retirement boards
+
+ 
+
+Transparency in vendor access patterns, fee reporting, and data integrity directly affects these beneficiaries and Massachusetts taxpayers.
+
+ 
+
+### **Analytical Framework:**
+
+ 
+
+This request has been developed through systematic review of publicly available documents, including:
+
+ 
+
+- PERAC annual reports (2018–2024)
+
+- Schedule 7 fee disclosures
+
+- Prior FOIA responses from PERAC (2025)
+
+- PROSPER access logs
+
+- Internal PERAC-vendor communications
+
+ 
+
+Pattern analysis was conducted through cross-referencing of publicly available FOIA disclosures using analytical review frameworks designed to identify systematic gaps in audit capability and data transparency.
+
+ 
+
+### **Relationship to State Auditor Oversight:**
+
+ 
+
+State Auditor Diana DiZoglio serves as PERAC Vice-Chair and has authority to conduct performance audits of PERAC operations. Performance audits typically review policy compliance, operational procedures, and adherence to regulations—essential oversight functions that ensure agencies follow established rules.
+
+ 
+
+However, performance audits generally do not examine:
+
+ 
+
+- Whether reported investment performance numbers are mathematically accurate
+
+- Whether vendor fees extracted match contractual agreements
+
+- Whether gross vs. net disclosures enable independent financial verification
+
+- Whether access controls prevent unauthorized data manipulation
+
+ 
+
+The records requested above seek underlying access logs and financial data necessary for comprehensive financial audit capabilities that complement, but extend beyond, current performance review scope.
+
+ 
+
+Given the State Auditor’s oversight role and commitment to transparency in government operations, I respectfully request that her office consider whether the patterns documented in this request—including vendor notification during FOIA reviews, unprecedented access timing, missing financial data fields, and third-party custody gaps—warrant additional review within the State Auditor’s statutory authority.
+
+ 
+
+-----
+
+ 
+
+## **8. PRESERVATION NOTICE**
+
+ 
+
+Please preserve all relevant materials pending production and any potential administrative review, including:
+
+ 
+
+- PROSPER access logs (2020–2025, complete period)
+
+- Vendor communications regarding RFP guidance, disclosure formatting, or fee reporting
+
+- Structured financial files received from vendors in native formats
+
+- Internal emails regarding my public records requests
+
+- Contracts or documentation governing third-party data custody
+
+- Any communications between PERAC staff and vendors on July 7, 2025
+
+ 
+
+**If any requested records no longer exist, please provide:**
+
+ 
+
+- Specific record category
+
+- Date of deletion or destruction
+
+- Records retention authority cited (with specific citation)
+
+- Name and title of person who authorized destruction
+
+ 
+
+-----
+
+ 
+
+## **CLOSING**
+
+ 
+
+This request is submitted in good faith to obtain machine-readable, auditable data necessary for understanding vendor access patterns, fee transparency, and fiduciary oversight practices affecting billions in public pension assets.
+
+ 
+
+If any requested record is unavailable, is not in PERAC’s custody, or is claimed to be exempt from disclosure:
+
+ 
+
+- Identify the specific record
+
+- Provide the legal basis for non-production with statutory citation
+
+- Confirm whether any segregable portion can be produced
+
+ 
+
+Please confirm receipt of this request and provide a revised fee estimate within **10 business days** as required by M.G.L. c. 66, § 10.
+
+ 
+
+Thank you for your attention to this matter.
+
+ 
+
+Sincerely,  
+
+**Ricky Stebbins**  
+
+54 Hope Street  
+
+Springfield, MA 01119  
+
+
+
+ 
+
+Ricky
+
+ 
+
+ 
+
+On Wednesday, December 24, 2025 at 09:40:13 AM EST, Taylor, Daniel (PER) <daniel.taylor2@mass.gov> wrote:
+
+ 
+
+ 
+
+Good morning Mr. Stebbins,
+
+ 
+
+This email is in response to your public records requests dated December 15 and December 18, 2025. In response to Item I of your 12/15 request, please see the attached, as well as the reports publicly posted at the following links: https://www.mass.gov/lists/perac-investment-schedule-7-fee-reports, https://www.mass.gov/perac-annual-reports.
+
+ 
+
+PERAC has no records in its possession responsive to Items III, V, VI, VII and VIII of your 12/15 request, or Items IV, V, and VII of your 12/18 request. Further, to the extent that these items constitute a list of questions, please be aware that the Public Records Law does not require custodians to answer questions, conduct research, or create new records.
+
+ 
+
+Given the scope of your requests, PERAC will be assessing a reasonable fee to produce responsive records, as permitted by the Public Records Law and its associated regulations. As a state agency, we will not be assessing a fee for the first four hours of staff time spent responding to the requests. The lowest paid individual with the skill necessary to respond to the requests is compensated at a rate greater than $25 per hour, so our assessed hourly rate will be the maximum of $25 per hour.
+
+ 
+
+As of today’s date, PERAC has spent two hours of staff time developing search terms and conducting preliminary searches for responsive records. Our compliance and investment team has estimated that there are approximately 250 reports and related documents responsive to Item I of your 12/18 request, and more than 2,200 reports and related documents responsive to Item II of your 12/18 request. Based on similar past requests, we estimate that locating and compiling each report and any related documentation will require up to a minute. Accordingly, we will require 40 total hours of staff time to locate and compile all reports responsive to Items I and II of your 12/18 request.
+
+ 
+
+Our preliminary search for communications responsive to Items II and IV of your 12/15 request and Items III and VI of your 12/18 request has returned more than 27,000 potentially responsive email communications. Our legal team will require at least 30 seconds to review each email communication and its attachments for responsiveness, for a total of 225 hours of staff time. Please note, while the responsive records are likely to contain information which is exempt from disclosure under Exemptions (a), (c), (n), and (o) of the Public Records Law, PERAC is not currently assessing a fee for the segregation and redaction of exempt material.
+
+ 
+
+Total Fee
+
+(2 hours + 40 hours + 225 hours – 4 hours) x $25/hr = $6,575.00
+
+ 
+
+If you would like PERAC to proceed with the production of responsive records, please provide our office with a check in the above amount, payable to the Public Employee Retirement Administration Commission. Once we have received payment, we will begin compiling responsive records. Alternatively, you may narrow the scope of your requests, providing a more limited time frame, list of parties, or set of search terms, and we will revise our fee estimate accordingly. Please note that simpler, narrower requests are less likely to require such significant expenditures of staff time.
+
+ 
+
+Thank you,
+
+Dan
+
+ 
+
+Daniel Taylor, Esq.
+
+Associate General Counsel
+
+Public Employee Retirement Administration Commission
+
+10 Cabot Road, Suite 300
+
+Medford, MA 02155
+
+(617) 666-4446, ext. 912
+
+www.mass.gov/perac
+
+ 
+
+ 
+
+From: Ricky Stebbins <thestebbman@yahoo.com>
+Sent: Thursday, December 18, 2025 7:26 PM
+To: Baruffi, Felicia M. (PER) <Felicia.M.Baruffi@mass.gov>
+Subject: Public Records Request (Parallel) – Vendor Gross/Net Performance Reports (2018–2024)
+
+ 
+
+CAUTION: This email originated from a sender outside of the Commonwealth of Massachusetts mail system.  Do not click on links or open attachments unless you recognize the sender and know the content is safe.
+
+ 
+
+ 
+
+ 
+
+ 
+
+ Dear Ms. Baruffi,
+
+ 
+
+I am submitting this as a new and separate Public Records Request, to proceed in parallel with my pending consolidated request and not to replace it.
+
+ 
+
+This request is focused on a single, documented issue reflected in PERAC–vendor correspondence:
+
+whether gross and net performance data were calculated or available but omitted from distributed reports, and how PERAC ensures accuracy, reconcilability, and oversight when that occurs.
+
+ 
+
+This request seeks existing records only.
+
+It does not ask PERAC to create new analyses, calculations, reconciliations, or reports.
+
+ 
+
+ 
+
+ 
+
+ 
+
+I. Meketa Investment Group – Gross/Net Performance Data and Report Version History (2018–2024)
+
+ 
+
+ 
+
+PERAC–vendor correspondence from February 2021 states that including both gross and net performance in the Trailing Performance Summary would make the “net/gross column” in the Fee Expense Analysis “no longer applicable” and could “cause more confusion than clarity.”
+
+ 
+
+That statement indicates that:
+
+ 
+
+    Gross and net performance data existed or were calculable, and
+    A reporting-format decision was made that affected reconcilability across report types and periods.
+
+ 
+
+ 
+
+ 
+
+A. Systems / Boards
+
+ 
+
+ 
+
+For the period January 1, 2018 through December 31, 2024, please produce Meketa-prepared reports for the following systems:
+
+ 
+
+    Massachusetts Housing Finance Agency (MassHousing / “Mass HFA”)
+    Norwood Retirement System
+    Plymouth County Retirement System
+    Plymouth Retirement System
+    Worcester Retirement System
+    Hingham Retirement System
+    Lexington Retirement System
+    Marlborough Retirement System
+    Quincy Retirement System
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+B. Report Types
+
+ 
+
+ 
+
+For each system listed above, please produce all versions of:
+
+ 
+
+    Trailing Performance Summary reports (quarterly and/or annual)
+    Fee Expense Analysis reports
+    Any quarterly, annual, or multi-year performance or fee reports prepared by Meketa that were provided to PERAC, transmitted through PERAC, or relied upon by PERAC
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+C. Versions, Columns, and Explanations
+
+ 
+
+ 
+
+For each system, report type, and year, please produce:
+
+ 
+
+    Any version(s) that include both gross and net performance figures in the Trailing Performance Summary
+    Any version(s) where such figures or columns were omitted, removed, suppressed, or altered
+    Any emails, cover memoranda, internal notes, or attachments explaining:
+
+        why the figures or columns were omitted or altered,
+        who requested, approved, or accepted the change, and
+        whether PERAC staff (including Veronica Colon) discussed, reviewed, relied upon, or responded to this issue in any communication, whether or not a formal response was issued
+
+     
+
+ 
+
+ 
+
+If PERAC does not retain multiple versions, please explicitly confirm whether:
+
+ 
+
+    such versions were never received,
+    such versions were received but not retained, or
+    PERAC retains PDFs only and not native or working files
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+D. Attachments, Native Files, and Underlying Data
+
+ 
+
+ 
+
+Please also produce any attachments or native files (e.g., XLS, XLSX, CSV, or similar structured formats) received, reviewed, or relied upon by PERAC that contain performance or fee data underlying these reports, regardless of whether the final distributed reports omitted certain fields.
+
+ 
+
+This request includes records reflecting PERAC’s receipt, review, awareness of, or reliance upon such data, even if the underlying files are retained by vendors.
+
+ 
+
+If PERAC does not retain such attachments, please confirm whether:
+
+ 
+
+    they were received but not retained, or
+    PERAC does not retain non-PDF formats as a matter of practice
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+II. Other Vendors – Identification of Similar Omission Practices (2018–2024)
+
+ 
+
+ 
+
+Beyond Meketa, please provide records sufficient to determine whether any other PERAC-associated investment consultants or vendors:
+
+ 
+
+    calculated gross and net performance data (or advised that such data were available internally), but
+    omitted those figures from distributed reports, or
+    altered report formats in a way that prevents year-over-year or cross-report reconciliation
+
+ 
+
+ 
+
+This includes, but is not limited to:
+
+ 
+
+    BlackRock
+    State Street / State Street Global Advisors
+    Hamilton Lane
+    Gen II Fund Services
+    Any private equity or real estate fund administrators or consultants providing performance or fee reporting
+
+ 
+
+ 
+
+For each vendor where this applies, please produce:
+
+ 
+
+    Vendor name and affected report type(s)
+    Systems or boards affected
+    Any versions retained by PERAC that include omitted data
+    Records describing what data the vendor tracks internally, what data is distributed externally, and what PERAC knew, reviewed, or relied upon
+
+ 
+
+ 
+
+If PERAC does not track, verify, or evaluate whether vendors omit reconcilable fields, please confirm that in writing.
+
+ 
+
+ 
+
+ 
+
+ 
+
+III. PERAC–Vendor Correspondence Regarding Omission or Avoidance of Reconcilable Data (2018–2024)
+
+ 
+
+ 
+
+Please produce correspondence between PERAC and vendors from January 1, 2018 through December 31, 2024 that discusses omitting, removing, discouraging, or avoiding inclusion of performance or fee data, including communications containing language such as:
+
+ 
+
+    “cause more confusion than clarity”
+    “no longer applicable”
+    “not intended to represent actual fees paid”
+    “fee estimates not included”
+    “outside scope of service”
+    “management or performance fee verification”
+    “carried interest”
+    “tedious” or “imprecise”
+    “not an audit” / “not verified” / “do not calculate”
+
+ 
+
+ 
+
+This includes emails, attachments, internal notes, and vendor explanations.
+
+ 
+
+ 
+
+ 
+
+ 
+
+IV. Responsibility for Reconciliation and Oversight
+
+ 
+
+ 
+
+Please produce any records from 2018–2024 identifying:
+
+ 
+
+    which entity (PERAC, vendor, retirement board, or other) is responsible for reconciling performance and fee data when vendor reports are acknowledged to be incomplete, estimated, or not independently verifiable, and
+    what action, if any, is taken when PERAC becomes aware that reports cannot be reconciled across report types or reporting periods
+
+ 
+
+ 
+
+If no such responsibility, escalation, or oversight documentation exists, please confirm that in writing.
+
+ 
+
+ 
+
+ 
+
+ 
+
+V. Basis for Accuracy of Annual Reports
+
+ 
+
+ 
+
+Please produce any records describing how PERAC determines that annual reports are accurate when underlying vendor reports are incomplete, estimated, or not independently verified.
+
+ 
+
+If no such records exist, please confirm that in writing.
+
+ 
+
+ 
+
+ 
+
+ 
+
+VI. Vendor Clarification Requests Initiated by PERAC
+
+ 
+
+ 
+
+If PERAC has contacted vendors to clarify omitted performance or fee data, please produce:
+
+ 
+
+    the requests sent,
+    the vendors’ responses, and
+    any resulting updates or decisions not to update reports
+
+ 
+
+ 
+
+If PERAC has not contacted vendors regarding this issue, please confirm that no such clarification requests were made.
+
+ 
+
+ 
+
+ 
+
+ 
+
+VII. Distribution of Updated or Corrected Reports
+
+ 
+
+ 
+
+If any corrected or reissued reports exist, please produce records showing:
+
+ 
+
+    whether PERAC redistributed them to boards or systems,
+    whether recipients were notified that earlier versions were incomplete or non-reconcilable, and
+    the distribution lists used (board/system level only)
+
+ 
+
+ 
+
+If PERAC does not redistribute corrected reports when reconciliation issues are identified, please confirm that practice.
+
+ 
+
+ 
+
+ 
+
+ 
+
+Purpose (Clarifying, Not Accusatory)
+
+ 
+
+ 
+
+This request is made to allow boards, unions, retirees, and the public to understand whether reported performance and fees are structurally reconcilable over time, and how accuracy and oversight are ensured when certain figures are omitted or not verified.
+
+ 
+
+I am not alleging wrongdoing. I am requesting records that vendor correspondence indicates exist, or documentation clarifying responsibility when reconciliation is not possible.
+
+ 
+
+Please confirm receipt and advise if any clarification is required.
+
+ 
+
+Sincerely,
+
+Ricky Stebbins
+
+ 
+
+ 
+
+CONFIDENTIALITY NOTICE This electronic message and any attachments are intended only for the addressee(s) and contains information that may be privileged and confidential. If you are not the intended recipient, please notify the sender by reply email and immediately delete this message. Use, disclosure or reproduction of this email by anyone other than the intended recipient(s) is strictly prohibited. Thank you.
+
+
+
+CONFIDENTIALITY NOTICE This electronic message and any attachments are intended only for the addressee(s) and contains information that may be privileged and confidential. If you are not the intended recipient, please notify the sender by reply email and immediately delete this message. Use, disclosure or reproduction of this email by anyone other than the intended recipient(s) is strictly prohibited. Thank you.
+To:  pre, Cc:  me, and 2 others · Wed, Jan 7 at 12:21 PM
+Message Body
+
+Good Afternoon,
+
+ 
+
+PERAC has received the below public records request from Mr. Ricky Stebbins. Also below is our agency’s response to this request. Given the magnitude of the request, we are petitioning for a time extension of 20 business days. Additionally, we are seeking permission to assess fees for time spent redacting responsive records pursuant to Exemptions (c), (n), (o), and (t). Our response below sets forth the reasons this request cannot prudently be completed without segregation and redaction.
+
+ 
+
+Please let me know if you require any further information.
+
+ 
+
+Thank you,
+
+ 
+
+Felicia
+
+ 
+
+ 
+
+Felicia Baruffi, Esq.
+
+Senior Associate General Counsel
+
+Public Employee Retirement Administration Commission
+
+10 Cabot Road, Suite 300
+
+Medford, MA 02155
+
+(617) 666-4446, ext. 909
+
+www.mass.gov/perac
+
+ 
+
+**Please note my new email address: felicia.m.baruffi@mass.gov
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+From:    felicia.m.baruffi@mass.gov
+
+To:  pre, Cc:  me, and 2 others · Wed, Jan 7 at 12:21 PM
+    pre,< pre@sec.state.ma.us >
+
+Cc:
+
+    < thestebbman@yahoo.com >,
+    Duane, Doreen M. (PER),< doreen.m.duane@mass.gov >,
+    Taylor, Daniel (PER),< daniel.taylor2@mass.gov >
+
+Message Body
+
+Good Afternoon,
+
+ 
+
+PERAC has received the below public records request from Mr. Ricky Stebbins. Also below is our agency’s response to this request. Given the magnitude of the request, we are petitioning for a time extension of 20 business days. Additionally, we are seeking permission to assess fees for time spent redacting responsive records pursuant to Exemptions (c), (n), (o), and (t). Our response below sets forth the reasons this request cannot prudently be completed without segregation and redaction.
+
+ 
+
+Please let me know if you require any further information.
+
+ 
+
+Thank you,
+
+ 
+
+Felicia
+
+ 
+
+ 
+
+Felicia Baruffi, Esq.
+
+Senior Associate General Counsel
+
+Public Employee Retirement Administration Commission
+
+10 Cabot Road, Suite 300
+
+Medford, MA 02155
+
+(617) 666-4446, ext. 909

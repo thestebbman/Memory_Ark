@@ -1,0 +1,477 @@
+Fwd: Public Records Request – PERAC Investment Records 2024–2025
+From: Ricky Stebbins (thestebbman@yahoo.com)
+To: caroline.e.deluca@mass.gov
+Date: Monday, December 8, 2025 at 11:41 AM EST
+
+
+Hi Ms. De Luca,
+
+
+I received an out-of-office from Christopher
+Bowman and was directed to you as an alternate
+contact.
+I’m currently raising concerns about PERAC’s
+oversight failures and vendor access to its
+PROSPER system (including BlackRock and other
+investment firms) that could affect public
+employees’ pensions and investors worldwide.
+I’ve already submitted detailed public records
+requests and received partial responses from
+PERAC’s counsel. I’m flagging this for you so there
+is no question later that regulators and oversight
+bodies were informed.
+If your office has a defined process for escalating
+systemic oversight concerns like this, I’m happy to
+summarize the key patterns and provide links to the
+documents and logs I’ve already published.
+
+
+
+1 of 1 this one was never responded to.
+Best,
+Richard (Ricky) Stebbins
+
+
+
+
+Fwd: Public Records Request – PERAC Investment Records 2024–2025
+From: Ricky Stebbins (thestebbman@yahoo.com)
+To: caryn.m.shea@mass.gov
+Date: Monday, December 8, 2025 at 11:40 AM EST
+
+Hi Ms. Shea,
+
+I received an automated response that Veronica
+Colon is no longer with PERAC, with a note that I
+should contact you for assistance.
+I want to make sure you’re aware that I have an
+ongoing public records request and oversight
+concern involving:
+– PROSPER investment-vendor logins
+(BlackRock and others)
+– Late / inconsistent fee reporting
+– Multiple emails showing consultants and
+vendors shaping disclosures and reports across
+many boards
+These issues involve years of emails and
+documents where Ms. Colon appears centrally
+involved (report chasing, fee analysis, pooled fund
+worksheets, CD requests, etc.).
+
+
+1 of 15 
+
+
+Because of that, I want explicit confirmation that:
+
+1. All of Ms. Colon’s emails and associated records
+are being preserved in full, not deleted or altered,
+and
+
+2. They are being included in the ongoing response
+to my records requests already being handled by
+Ms. Baruffi.
+
+
+I’m not making accusations about Ms. Colon
+personally — my concern is systemic: the
+documents show serious delays, gaps, and
+dependencies on outside vendors that raise
+questions about whether PERAC can actually
+perform the oversight it describes in statute. That’s
+why I’ve also copied oversight offices and am
+preserving everything publicly.
+Please confirm that her records are preserved and
+within the scope of PERAC’s response.
+
+Thank you,
+Richard (Ricky) Stebbins
+
+
+Begin forwarded message:
+
+
+2 of 15 
+
+From: Ricky Stebbins <thestebbman@yahoo.com>
+Date: December 8, 2025 at 9:55:34 AM EST
+To: "Felicia M. Baruffi" <Felicia.M.Baruffi@mass.gov>, recordsrequests@sec.state.ma.us,
+natacha.a.dunker@mass.gov, Christopher.Bowman@state.ma.us, paul.m.stein@state.ma.us,
+Cynthia.Ittleman@state.ma.us, paul.a.camuso@state.ma.us, kevin.m.tivnan@state.ma.us,
+Medes.Diaz@state.ma.us, veronica.colon@mass.gov
+Cc: "Doreen M. Duane" <doreen.m.duane@mass.gov>
+
+Subject: Re: Public Records Request – PERAC Investment Records 2024–2025
+
+
+Good Morning Ms. Baruffi,
+
+Thank you for providing the initial batch of emails and the vendor login
+information from the PROSPER system. I appreciate that PERAC is working
+through a large volume of material, and I recognize that coordinating with
+State IT and a third-party vendor adds significant complexity.
+However, after reviewing the materials provided so far, several issues have
+emerged that raise serious questions about process integrity, oversight
+limitations, and potential data-handling vulnerabilities. Before I publish or
+escalate any concerns, I want to give PERAC the opportunity to explain its
+position clearly and transparently.
+To be very clear:
+
+I am not making accusations.
+I am giving PERAC the chance to clarify the situation before this is shared
+with state oversight bodies, journalists, or EU data protection authorities who
+may have jurisdiction due to the involvement of European vendors and funds.
+Below is a structured explanation of why additional records and clarifications
+are now necessary.
+
+
+
+3 of 15
+
+1. PROSPER Vendor Access Appears
+
+Broader Than Expected
+
+The logs you sent show a surprisingly large number of outside vendors
+accessing the PROSPER investment portal, including:
+• BlackRock
+• Hamilton Lane
+• State Street
+• PRIM-affiliated entities
+• Multiple private fund administrators
+
+This volume of access — and the lack of detail about what each login
+accessed — raises several concerns:
+• There is no audit trail showing which files or disclosures were viewed or
+downloaded.
+• There is no geographic information, IP metadata, or device information.
+• No access revocation logs were provided.
+• No internal oversight or monitoring documentation appears to exist.
+Under M.G.L. c. 66 (Public Records) and 201 CMR 17.00 (Data Security
+Regulations), agencies must maintain:
+• audit trails
+• access logs
+• retention logs
+• documentation of third-party access to regulated systems
+
+4 of 15 
+
+
+I am therefore requesting additional metadata because it appears that PERAC
+may not have full visibility into how investment vendors interact with the
+pension oversight system.
+This is a potential oversight gap—one I want you to be able to explain before
+I take it further.
+
+2. Multiple Emails Show Confusion, Delays,
+and Missing Reports Across Many Boards
+
+The older emails (2018–2022) reveal a pattern:
+• consultants repeatedly sending late, corrected, or missing reports
+• pooled fund worksheets “out of balance”
+• fee analysis reports missing or inconsistent
+• PERAC staff asking vendors to re-send documents multiple times
+• reports released only after private meetings with consultants
+• inconsistent treatment of “net vs. gross of fees” performance data
+• repeated reminders from PERAC to vendors about failing to submit
+required disclosures
+This is concerning because PERAC is the compliance authority for 104
+retirement boards.
+
+5 of 15 
+
+Under Chapter 32 and PERAC regulations, the Commission is obligated to
+ensure:
+• uniform reporting
+• timely disclosures
+• proper fee analysis
+• vendor compliance
+
+• audit readiness
+The emails paint a picture of a system where private consultants and fund
+managers control the flow of information — and PERAC spends a lot of time
+asking for missing documents.
+
+Again: I am not accusing PERAC of wrongdoing.
+But the appearance of systemic disorganization is something the public,
+pensioners, and possibly EU regulators would take seriously.
+
+
+3. GDPR and EU Data Protection
+Considerations
+Several investment firms involved in this process are headquartered in or
+operate under EU jurisdiction, including:
+• Unigestion (Switzerland/EU operations)
+• Mesirow (EU operations)
+
+6 of 15 
+
+
+
+• Hamilton Lane (EU LP investors)
+• RhumbLine funds with EU clients
+• BlackRock (significant EU operations, GDPR-bound)
+
+
+If European citizens’ data — or EU-regulated financial disclosures — flow
+through PROSPER or Massachusetts systems, then:
+GDPR Articles 5, 30, 32, and 33 impose:
+• audit trails
+• access logs
+• documentation of data processors
+• breach notification obligations
+
+Right now, based on what you’ve provided:
+It is unclear whether PERAC has met those obligations.
+This is why I need the additional information below — not to accuse
+PERAC, but to determine whether PERAC is even aware of the compliance
+implications.
+
+I want PERAC to have the opportunity to clarify this before I raise it with EU
+partners or compliance monitors.
+
+4. Why I Am Requesting Broader
+
+7 of 15 
+
+
+Preservation and Documentation
+Given the gaps above, I am formally requesting preservation of the following
+categories so that no material is inadvertently deleted during PERAC’s search
+process:
+
+A. Full PROSPER system metadata
+Because the login summary you provided lacks detail required under state
+retention laws.
+
+B. Email server metadata and archive restoration logs
+Because multiple employees indicated they cannot access emails older than
+12 months, which raises questions about retention compliance.
+
+C. Device and VPN access logs
+Because PERAC staff and vendors may access PROSPER remotely, which
+matters for regulatory oversight.
+
+D. Informal communications (texts, Teams, personal email used
+for work)
+
+8 of 15
+
+
+These count as public records under Massachusetts law and could contain
+key procurement or disclosure information.
+
+E. Vendor communications involving PERAC
+Because vendors are directly contacting PERAC about RFPs and disclosures.
+
+F. Retention and deletion logs
+This will confirm that nothing related to this matter was deleted
+automatically.
+
+G. Internal meeting notes, briefing memos, and directives
+To understand PERAC’s internal process for vendor oversight.
+
+H. Documentation of search terms, custodians, and systems
+accessed
+To ensure the transparency and completeness of the Public Records search.
+None of this is an accusation.
+
+It is due diligence — something I would do with ANY agency where the
+documentary record appears incomplete or inconsistent.
+
+
+9 of 15 
+
+Final Point: Giving PERAC the Chance to
+Explain Before This Goes Public
+I want to emphasize this in good faith:
+
+I am giving PERAC an opportunity to explain, clarify, and correct the record
+before I take any of this to:
+• Massachusetts State Auditor
+• AG’s Office
+• Federal oversight partners
+• EU GDPR regulators (if applicable)
+• Investigative journalists and watchdogs
+
+If I misunderstood the situation or if there is a reasonable explanation, I
+genuinely want to hear it.
+Transparency helps everyone — PERAC, retirees, vendors, and the public.
+Please confirm receipt of this message and the preservation request. I look
+forward to your clarification.
+
+Sincerely,
+
+Ricky Stebbins
+
+
+10 of 15
+
+Springfield, MA
+413-949-1925
+
+
+On Oct 23, 2025, at 9:32 AM, Baruffi, Felicia M. (PER) <Felicia.M.Baruffi@mass.gov>
+wrote:
+
+Good Morning Mr. Stebbins,
+
+Pursuant to your Public Records Request, attached please find the login
+information for investment vendor access in PROSPER. We are unable
+to provide the IP addresses due to cybersecurity concerns; however, the
+report includes the name of the individual, the vendor they are
+associated with, and the date/time of the login into PROSPER.
+The report starts in January 2020 because that is when the Investment
+Portal in PROSPER was launched for investment vendors to upload
+their required disclosures to PERAC. Prior to January 2020, investment
+vendors did not have a portal in PROSPER to access, and so there is
+no login information prior to then.
+
+Best,
+Felicia
+
+
+Felicia Baruffi, Esq.
+Senior Associate General Counsel
+Public Employee Retirement Administration Commission
+10 Cabot Road, Suite 300
+Medford, MA 02155
+(617) 666-4446, ext. 909
+www.mass.gov/perac
+**Please note my new email address: felicia.m.baruffi@mass.gov
+
+
+From: Baruffi, Felicia M. (PER)
+Sent: Monday, October 20, 2025 9:08 AM
+To: Ricky Stebbins <thestebbman@yahoo.com>
+
+
+11 of 15
+
+Cc: Duane, Doreen M. (PER) <doreen.m.duane@mass.gov>
+Subject: RE: RE: Public Records Request – PERAC Investment Records
+2024–2025
+
+Mr. Stebbins,
+
+I apologize, this is a additional email. I wasn’t able to fit it all in the
+expected 5 emails. This is the 6th and final one for this batch.
+Felicia
+Felicia Baruffi, Esq.
+Senior Associate General Counsel
+Public Employee Retirement Administration Commission
+10 Cabot Road, Suite 300
+Medford, MA 02155
+(617) 666-4446, ext. 909
+www.mass.gov/perac
+**Please note my new email address: felicia.m.baruffi@mass.gov
+
+
+From: Baruffi, Felicia M. (PER)
+Sent: Monday, October 20, 2025 9:07 AM
+To: 'Ricky Stebbins' <thestebbman@yahoo.com>
+Cc: Duane, Doreen M. (PER) <doreen.m.duane@mass.gov>
+Subject: RE: RE: Public Records Request – PERAC Investment Records
+2024–2025
+Email 5 of 5
+Felicia Baruffi, Esq.
+Senior Associate General Counsel
+Public Employee Retirement Administration Commission
+10 Cabot Road, Suite 300
+Medford, MA 02155
+(617) 666-4446, ext. 909
+www.mass.gov/perac
+
+12 of 15
+
+
+**Please note my new email address: felicia.m.baruffi@mass.gov
+From: Baruffi, Felicia M. (PER)
+Sent: Monday, October 20, 2025 9:06 AM
+To: 'Ricky Stebbins' <thestebbman@yahoo.com>
+Cc: Duane, Doreen M. (PER) <doreen.m.duane@mass.gov>
+Subject: RE: RE: Public Records Request – PERAC Investment Records
+2024–2025
+Email 4 of 5
+Felicia Baruffi, Esq.
+Senior Associate General Counsel
+Public Employee Retirement Administration Commission
+10 Cabot Road, Suite 300
+Medford, MA 02155
+(617) 666-4446, ext. 909
+www.mass.gov/perac
+**Please note my new email address: felicia.m.baruffi@mass.gov
+From: Baruffi, Felicia M. (PER)
+Sent: Monday, October 20, 2025 9:05 AM
+To: 'Ricky Stebbins' <thestebbman@yahoo.com>
+Cc: Duane, Doreen M. (PER) <doreen.m.duane@mass.gov>
+Subject: RE: RE: Public Records Request – PERAC Investment Records
+2024–2025
+Email 3 of 5
+Felicia Baruffi, Esq.
+Senior Associate General Counsel
+Public Employee Retirement Administration Commission
+10 Cabot Road, Suite 300
+Medford, MA 02155
+(617) 666-4446, ext. 909
+
+
+
+13 of 15 
+
+www.mass.gov/perac
+**Please note my new email address: felicia.m.baruffi@mass.gov
+From: Baruffi, Felicia M. (PER)
+Sent: Monday, October 20, 2025 9:03 AM
+To: 'Ricky Stebbins' <thestebbman@yahoo.com>
+Cc: Duane, Doreen M. (PER) <doreen.m.duane@mass.gov>
+Subject: RE: RE: Public Records Request – PERAC Investment Records
+2024–2025
+Email 2 of 5
+Felicia Baruffi, Esq.
+Senior Associate General Counsel
+Public Employee Retirement Administration Commission
+10 Cabot Road, Suite 300
+Medford, MA 02155
+(617) 666-4446, ext. 909
+www.mass.gov/perac
+**Please note my new email address: felicia.m.baruffi@mass.gov
+From: Baruffi, Felicia M. (PER)
+Sent: Monday, October 20, 2025 9:01 AM
+To: 'Ricky Stebbins' <thestebbman@yahoo.com>
+Cc: Duane, Doreen M. (PER) <doreen.m.duane@mass.gov>
+Subject: RE: Public Records Request – PERAC Investment Records 2024–
+2025
+Good Morning Mr. Stebbins,
+Pursuant to your Public Records request, attached please find the first
+round of emails that is responsive to your request. This will be email 1
+of 5. The rest of the emails are still being reviewed we are still working
+on the PROSPER login information. I will send additional documents as
+soon as I am able.
+
+
+14 of 15
+
+
+PROSPER FinancialVendorUserAccess_v1.pdf
+337.5 KB
+Best,
+Felicia
+Felicia Baruffi, Esq.
+Senior Associate General Counsel
+Public Employee Retirement Administration Commission
+10 Cabot Road, Suite 300
+Medford, MA 02155
+(617) 666-4446, ext. 909
+www.mass.gov/perac
+**Please note my new email address: felicia.m.baruffi@mass.gov
+
+
+
+CONFIDENTIALITY NOTICE This electronic message and any attachments are intended only for the addressee(s) and contains
+information that may be privileged and confidential. If you are not the intended recipient, please no fy the sender by reply
+email and immediately delete this message. Use, disclosure or reproduction of this email by anyone other than the intended
+recipient(s) is strictly prohibited. Thank you.
+
+
+15 of 15 
