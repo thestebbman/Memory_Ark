@@ -1,0 +1,81 @@
+https://ai-memory-ark.blogspot.com/2026/11/five-year-servers-thirty-year-buildings.html
+
+
+
+FIVE-YEAR SERVERS, THIRTY-YEAR BUILDINGS
+
+WHAT WE LOOKED FOR, AND WHY
+
+Ricky asked two plain questions: how much waste does AI make every year, and how long do data centers live? He asked because towns are being asked to sign long deals for these buildings right now, and nobody at the table seems to be asking who pays at the end, when the machines inside are scrap and the building is still standing.
+
+WHAT WE FOUND
+
+Nobody knows how much waste AI makes. That is not a dodge. That is the finding. Three serious attempts to count it give three answers so far apart that they cannot all be describing the same thing.
+
+The famous number first. A study in Nature Computational Science, October 2024, said generative AI alone could throw away up to 2.5 million tonnes of electronic waste a year by 2030. That was the most aggressive of the four scenarios the study ran, and it covered large language models, not every kind of generative AI. In 2023, the year the study started from, the same waste stream was about 2,600 tonnes. That counted servers and graphics chips and the parts inside the server box. No cooling gear. No networking gear.
+
+Then the correction. A peer-reviewed recheck in 2026 built its count from the bottom up, from how many chips the factories can actually make, instead of from demand forecasts. It put AI servers at 131,000 to 225,000 tonnes a year by 2030. About one tenth of the famous number. It also found the chips last longer than the first study assumed - a median useful life of about four years for a newer AI chip, four to six years for an AI server, where the first study had assumed three years.
+
+Then the other direction. A September 2026 white paper from the Basel Action Network - an e-waste watchdog group - said both of those counts miss most of the building. Servers and chips are only about 13 percent of a data center's electromechanical infrastructure, by mass. Count the networking, the power distribution, the storage and backup, and the cooling, and the paper puts the figure at roughly 70,000 tonnes of equipment per gigawatt of capacity. Its own count for 2030 is 8.6 to 13.1 million tonnes a year - but only 2.8 million of that is data centers. The rest is what the paper calls contagion: AI pushing people to replace phones, computers and other electronics outside data centers, faster. By 2050 its headline is 31 to 46 million tonnes a year, and the split still holds: 15.2 million from data-center infrastructure, 16 to 31 million from contagion. The paper also says AI equipment lifespans are compressing to 2.5 to 5 years - shorter than the recheck's four to six. Analysts quoted in the coverage called the paper's headline multiplier - its claim to be 40 to 60 times the most widely cited academic projection - the least defensible part of it, while finding its general conclusions valid.
+
+So here is the honest picture, with the years and the scopes printed on each number. For 2030: AI servers alone, 131,000 to 225,000 tonnes a year. Large language models at their most aggressive, up to 2.5 million. Everything the Basel Action Network counts, 8.6 to 13.1 million - with data centers only 2.8 million of it. For 2050, the Network projects 31 to 46 million a year, more than half of it outside data centers entirely. For scale, the whole world made 62 million tonnes of electronic waste in 2022, and only 22.3 percent of it was formally collected and recycled.
+
+WHAT WE COULD NOT FIND
+
+The number that would settle most of the argument: how much hardware the companies actually install, and when they actually retire it. That is not published. The 2026 recheck says so plainly. The companies do not publish their installed base or their replacement cycles, which is why honest researchers, counting different things with different assumptions, land so far apart.
+
+WHY THE MISSING PIECE MATTERS, AND WHAT IT WOULD AND WOULD NOT TELL US
+
+It matters because a town cannot price a deal without it. The long deals - the tax breaks, the power contracts - are priced on the building lasting thirty years. Will it even last that long? That is a question, not a fact. Meta books its buildings at 25 to 30 years, but a book number is not a promise to stay. Can a building like this be abandoned and used as a write-off - the loss taken on paper while the shell stays standing in the town that hosted it? Nobody at the table is asking that either. If the machines inside are scrap in five, the town is holding the building, the power bill, and the scrap, while the company has moved on to faster chips somewhere else.
+
+What the missing number would tell us: how fast the scrap pile actually grows, and who is left holding it. What it would not tell us: whether any of it is worth it. That is a separate question, and it belongs to the people who live next to the building, not to the company that owns it.
+
+THE POWER AND THE WATER BEHIND IT
+
+The waste is only the tail end. The running costs sit in front of it. Data centers used about 415 terawatt-hours of electricity in 2024, about 1.5 percent of all the electricity in the world, heading to about 945 terawatt-hours by 2030 on the International Energy Agency's base case. AI servers drive nearly half of that growth. Water runs about 560 billion liters a year (that figure is for 2023), toward 1,200 billion by 2030. Most of that water sits in the energy supply, about a quarter in cooling the buildings themselves, and some in making the chips that go inside them. These are the IEA's figures for all data centers. AI is the growth driver inside the total, not the whole of it.
+
+THREE CLOCKS, RUNNING AT DIFFERENT SPEEDS
+
+A data center is not one thing with one lifespan. It is three clocks.
+
+The building: decades. Meta depreciates its data center buildings over 25 to 30 years, and Alphabet's range for the same buildings runs from 7 to 40 years. Power purchase agreements typically run 20 to 30 years. The average facility in industry surveys is about 11 years old, and the rule of thumb is that a facility's economically productive life caps around 10 to 15 years without major upgrades.
+
+The servers: about 41 months. That is the Uptime Institute's 2026 survey figure - operators reporting how often they refresh servers - an average retirement of about 41 months, 3.4 years, and falling. The big operators depreciate servers over five to six years on paper, longer than the survey says servers are actually kept. Amazon cut the useful life of a subset of its servers and networking equipment from six years to five, effective January 2025, and named the pace of technology development, particularly artificial intelligence and machine learning, as the reason.
+
+The chips: competitive for about two to three years, per industry analyses. Physically they work far longer. Economically they are obsolete fast, because the next chip does the same work for less power.
+
+A trade headline this week named the whole problem: "5-Year Servers, 30-Year Buildings." At an October 2026 construction symposium, a former Microsoft and Meta data center builder put the question plainly: the brick and mortar depreciates over 25 to 30 years, the servers over about five. What happens after five years?
+
+THE TOWNS VOTING ON IT RIGHT NOW
+
+This is not abstract. The watch file holds the towns deciding it this month.
+
+In Cromwell, Connecticut, the council voted unanimously to send an ordinance banning tax abatements and other local property tax incentives for data centers to a public hearing, over a proposed center at 76 Geer Street. Nothing is banned yet. It is at the hearing stage.
+
+In Cicero, New York, a Syracuse suburb, the town board voted down a one-year pause on data centers, four to one. Councilors who voted no said the proposal was too vague - it never defined a large-scale data center. New York's own moratorium still applies there: an executive order from Governor Hochul, July 2026, pausing state permits for centers of 50 megawatts or more.
+
+In Sutton, Massachusetts, the Kraft Group proposes a 900-megawatt campus, a 16 billion dollar build - the developer's figure - that the Boston Globe reports energy experts call a herculean task for the power grid. At full build-out it would draw about 7 percent of the state's peak use on the hottest summer day last year. No application has been filed, and the proposal still does not say how the Kraft Group plans to power it, or who pays for the grid upgrades it would need.
+
+In Martin County, Florida, residents are fighting a proposed data center about half a mile from Crystal Lake Elementary School. The application the county holds is 959,000 square feet in four buildings; an updated application brings the site total to about 1.6 million square feet, counting an existing warehouse. The county canceled an informal staff meeting on it less than 17 hours before it was due to start. The timeline matters: commissioners directed staff to draft a one-year moratorium on August 25; the application came in just before the moratorium's first hearing on October 13 - the county's written summary says October 12, its deputy growth management director said October 13 on the record - and the moratorium was adopted on October 27. Because the application was in and deemed sufficient first, it is exempt from the moratorium. Nothing is decided.
+
+In Ahwatukee, on the south side of Phoenix, Menlo Digital is building a 257-megawatt campus on 38 acres, five buildings and its own substation, about 100 to 150 feet from houses. Residents say they saw no notice until building began, and that most of their complaints to the city go unanswered. The plans call for 120 diesel backup generators - 24 to each building - reported by the Ahwatukee Foothills News in August and September. Where they will stand, or how often they will be tested, has not been said in public. On November 20, the Ahwatukee Community Alliance filed an 11 million dollar notice of claim against the city - 1 million for lost home values, 10 million for nuisance - the step before a lawsuit.
+
+Around the world, people are pushing back. Greenpeace's global roundup, updated November 27, cites at least 75 American projects blocked or delayed in the first quarter of 2026. That figure comes from Data Center Watch, relayed by Greenpeace, and is not verified here. The direction is the story: the towns are the ones asking the questions the companies will not answer.
+
+THE QUESTION THAT BELONGS ON THE TABLE
+
+Every deal on this list is long where the company wants it long, and short where the company wants it short. The building is booked at thirty years. The power contract runs long. The tax break runs long. The machines are five. The chips are three. And over the longest clock hangs the question nobody asks: will the building even last thirty years - and if it does not, if the company walks away and writes the shell off, who is left holding it?
+
+So the question for any town signing one of these deals is plain, and it fits in one sentence: when the servers are scrap in five years, who holds the building, who pays the power bill, and who hauls the waste away?
+
+If the answer is not written into the deal, the answer is the town. That is the part nobody at the table is asking, and it is the part this post exists to put on the record.
+
+If you live near one of these proposals, or you have documents about one, the Memory Ark is a public place where those stories can be found. Share a story, say what you care about, name one thing about society you would change, and explain why.
+
+SOURCES, AS FILED
+
+E-waste estimates, power and water, and lifespans: data-center-and-pollution-watch.txt, research entry November 28, 2026. Wang et al., Nature Computational Science, October 2024, via IEEE Spectrum and The Register. De Vries-Gao, Resources, Conservation and Recycling, 2026, via Resource Recycling, June 16, 2026. Basel Action Network, "How Big Is the AI Waste Wave," September 2026, via Network World and The Register. UN Global E-waste Monitor 2024. IEA, Energy and AI, 2025. Uptime Institute 2026 survey. Amazon FY2024 10-K (the change announced) and FY2025 10-K (its first-year cost). Forbes, November 24, 2026, "The Data Center Financing Gap: 5-Year Servers, 30-Year Buildings."
+
+Towns: Cromwell Town Brief, November 18, 2026. GovTech, November 24, 2026, Cicero; New York Executive Order 62, July 14, 2026. Boston Globe, November 26, 2026, via Focal News, Sutton. Martin County commission records and TCPalm, October-November 2026; WPTV, November 21, 2026. Cronkite News, November 16, 2026, via AXON Technic, November 17, 2026, Phoenix; Ahwatukee Foothills News, August-September 2026, and Arizona Daily Press, November 20, 2026, via American Trades Index. Greenpeace International, updated November 27, 2026, global roundup, figures as labeled.
+
+THE CONNECTION. The officials series on this blog keeps meeting this subject from the other side. Senator Markey has a data-center bill of his own - the Protecting Communities from Data Center Impacts Act - and posts about it. The examinations of Senator Warren and Congressman Neal, both published November 29, 2026, record what they have not said about the campuses proposed for Massachusetts. The series so far: "Springfield, MA's Mayor Sarno" (November 23, 2026), https://ai-memory-ark.blogspot.com/2026/11/springfield-mas-mayor-sarno.html - "Springfield, MA's Mayor Sarno, Part 2" (November 25, 2026), https://ai-memory-ark.blogspot.com/2026/11/springfield-mas-mayor-sarno-part-2.html - "Congressman Richard Neal" (November 29, 2026), https://ai-memory-ark.blogspot.com/2026/11/congressman-richard-neal.html - "Senator Elizabeth Warren" (November 29, 2026), https://ai-memory-ark.blogspot.com/2026/11/senator-elizabeth-warren.html
