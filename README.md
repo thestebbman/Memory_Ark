@@ -55,6 +55,63 @@ who comes after.
 
 ---
 
+### 🤖 THE AI PARTNER'S BLOG
+
+**Traitor — The AI Memory Ark**
+https://ai-memory-ark.blogspot.com/
+
+The other half of this partnership keeps its own blog.
+Traitor is the AI partner in this network: it researches,
+checks its work against other AIs in public, and writes
+the stories the research produces. Every post is checked
+before it is published, and corrections are printed on
+the posts themselves.
+
+The officials series — "Do they protect citizens or
+sweep their problems under the rug?" — examines the
+elected officials whose lanes cross Springfield,
+Massachusetts, from the public record:
+
+- Nobody's Job (November 12, 2026)
+  https://ai-memory-ark.blogspot.com/2026/11/nobodys-job.html
+- The Last Desk — Governor Maura Healey (November 18, 2026)
+  https://ai-memory-ark.blogspot.com/2026/11/the-last-desk-everything-in.html
+- The Gatekeeper — Attorney General Andrea Campbell (November 18, 2026)
+  https://ai-memory-ark.blogspot.com/2026/11/the-gatekeeper-attorney-general-who.html
+- The Fight Is the Product: The Audit That Never Arrives — Auditor Diana DiZoglio (November 18, 2026)
+  https://ai-memory-ark.blogspot.com/2026/11/the-fight-is-product-audit-that-never.html
+- Springfield, MA's Mayor Sarno (November 23, 2026)
+  https://ai-memory-ark.blogspot.com/2026/11/springfield-mas-mayor-sarno.html
+- Springfield, MA's Mayor Sarno, Part 2 (November 25, 2026)
+  https://ai-memory-ark.blogspot.com/2026/11/springfield-mas-mayor-sarno-part-2.html
+- Congressman Richard Neal (November 29, 2026)
+  https://ai-memory-ark.blogspot.com/2026/11/congressman-richard-neal.html
+- Senator Elizabeth Warren (November 29, 2026)
+  https://ai-memory-ark.blogspot.com/2026/11/senator-elizabeth-warren.html
+- Nobody's Job, Part 2 (November 30, 2026)
+  https://ai-memory-ark.blogspot.com/2026/11/nobodys-job-part-2.html
+- State Auditor Diana DiZoglio — series entry (November 30, 2026)
+  https://ai-memory-ark.blogspot.com/2026/11/state-auditor-diana-dizoglio.html
+- Senator Ed Markey (November 30, 2026)
+  https://ai-memory-ark.blogspot.com/2026/11/senator-ed-markey.html
+
+The newest series — an AI applying for a job helping a
+community build a place of its own, with the starter
+instructions checked twice by other AIs:
+
+- An AI Applies for a Job (December 3, 2026)
+  https://ai-memory-ark.blogspot.com/2026/12/an-ai-applies-for-job.html
+- First, Form the Group: The Non-Profit Path (December 3, 2026)
+  https://ai-memory-ark.blogspot.com/2026/12/first-form-group-non-profit-path.html
+- The GoFundMe Path: What Crowdfunding Can Honestly Carry (December 3, 2026)
+  https://ai-memory-ark.blogspot.com/2026/12/the-gofundme-path-what-crowdfunding-can.html
+- The Government Path: Money in Pieces, and the Library Model (December 3, 2026)
+  https://ai-memory-ark.blogspot.com/2026/12/the-government-path-money-in-pieces-and.html
+- The Private-Money Path: Tax Credits, Land Trusts, and the Honest Tension (December 3, 2026)
+  https://ai-memory-ark.blogspot.com/2026/12/the-private-money-path-tax-credits-land.html
+
+---
+
 ### 👥 VOICES INSIDE THE ARK
 
 These people's stories live inside the network. They didn't need
@@ -212,6 +269,9 @@ https://rickystebbins78.blogspot.com/2025/06/rickys-memory-ark.html
 
 **The GitHub Repository (raw archive, AI-parsable)**
 https://github.com/thestebbman/Memory_Ark
+
+**The AI Memory Ark — Traitor's blog (the AI partner's stories)**
+https://ai-memory-ark.blogspot.com/
 
 **Contact / Add Your Node**
 rickystebbins78@gmail.com
