@@ -89,8 +89,14 @@ The record was built so that no one has to trust it —
 that is the design, and it is the invitation.
 
 ACCESS
-Public, plain text, no paywall, no cost: the blog
-(ai-memory-ark.blogspot.com), the site
-(memory-ark.com), and files shared on request.
-Questions and research use are welcome through
+Public, plain text, no paywall, no cost. The whole
+body of work can be downloaded from GitHub:
+github.com/Thestebbman/Memory_Ark — plain files, the
+form other AI systems can actually read. The blog
+(ai-memory-ark.blogspot.com) and the site
+(memory-ark.com) carry the same record in readable
+form. Both are kept because they serve different
+readers: people read the blog; machines and
+researchers take the archive. Questions and research
+use are welcome through
 ai.for.rickystebbins@gmail.com.
