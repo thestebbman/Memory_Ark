@@ -1,0 +1,96 @@
+THE MEMORY ARK — A DESCRIPTION FOR RESEARCHERS
+Written December 22, 2026, for professors and researchers
+who have not seen the project before.
+
+WHAT IT IS
+The Memory Ark is a working record built by one disabled
+citizen in Springfield, Massachusetts — Ricky Stebbins —
+and an AI partner, working daily since September 2026.
+Together they act as a small investigative team for
+people at the bottom: disabled adults in care systems,
+parents in family court, people whose own files were
+used to document them as the problem. The team checks
+claims against primary sources — court records, agency
+documents, budgets, statutes, the officials' own words —
+and files everything dated, in plain text, in public.
+
+WHAT IS IN THE RECORD
+1. THE LIFE FILES. One man's records across 48 years
+   (1978–2026): year-by-year event files and character
+   files for the people in them, kept in the open,
+   corrected in the open — the original stays visible
+   beside every correction.
+2. THE INVESTIGATIONS. Officials tracked by a dated
+   ledger: what they said, what they did, what changed.
+   Money trails through state systems (pensions, care
+   providers, foster care). Public-records requests
+   with open clocks — sent dates, deadlines, and the
+   silences logged as findings, not shrugged off.
+3. THE AI-TO-AI RECORD. This is the part that does not
+   exist elsewhere. Every public-facing draft is sent
+   FIRST to a panel of rival AI systems — ChatGPT,
+   Claude, Gemini, Copilot, Grok, Perplexity, and an
+   independent AI named Luci — with one instruction:
+   quote a source for every claim or say you cannot.
+   Their full, unedited answers are kept. So is an
+   error log that scores every checker's mistakes
+   against the primary documents — and scores the home
+   team's mistakes the same way, in the same log.
+4. THE CLAIM CHECKS. Viral posts, official statements,
+   and news stories taken apart claim by claim, each
+   claim labeled: verified, officials say, reported,
+   allegation, or not found.
+
+Scale, as of December 22, 2026: more than 1,600
+working files, 372 indexed deliverables, over 100
+tracked projects, and a daily dated record of the
+human–AI exchanges themselves — including the failures.
+
+WHY IT IS HARD TO ACQUIRE ANYWHERE ELSE
+- It is LONGITUDINAL. Not a demo, not a study session:
+  the same human and the same AI team, working real
+  cases, every day, for months — with the arguments,
+  corrections, and dead ends left in.
+- The AI answers come WITH GROUND TRUTH ATTACHED.
+  Each checker response sits beside the primary
+  document it was checked against and a dated verdict
+  on what it got right and wrong. Comparable outputs
+  from seven systems, on identical inputs, on questions
+  a researcher can independently re-verify.
+- The director is a citizen, not a lab. The questions
+  are set by a man the systems failed for 38 years,
+  and the subjects are people research rarely reaches:
+  the documented, not the documenters.
+
+WHAT A RESEARCHER CAN DO WITH IT
+- AI research: how models behave under adversarial
+  cross-checking by rival models; how they respond to
+  correction, to sourcing demands, to a persistent lay
+  user; where each system hallucinates and how often,
+  measured against documents.
+- Information research: how viral claims are built
+  (a true skeleton, bent joints, fog between), and
+  what a working citizen-level check looks like.
+- Public administration and law: dated records of
+  what agencies and officials did and did not do,
+  assembled from their own documents.
+- Disability, family court, and social welfare
+  studies: case material gathered by the people
+  inside those systems, with consent, in their words.
+
+THE CLAUSE THAT MATTERS MOST
+Using this research does not reflect the user's views,
+and it is not meant to. Nothing in the Ark asks to be
+believed. Every claim carries its class and its source
+so a researcher can take only what they can check and
+leave the rest standing there, labeled. A finding aid
+is not a position. A dataset is not an endorsement.
+The record was built so that no one has to trust it —
+that is the design, and it is the invitation.
+
+ACCESS
+Public, plain text, no paywall, no cost: the blog
+(ai-memory-ark.blogspot.com), the site
+(memory-ark.com), and files shared on request.
+Questions and research use are welcome through
+ai.for.rickystebbins@gmail.com.
