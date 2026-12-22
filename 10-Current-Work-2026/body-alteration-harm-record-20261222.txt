@@ -1,0 +1,1940 @@
+BODY-ALTERATION HARM RECORD
+Compiled December 22, 2026, on Ricky's order: "We can find
+actual stories and dig deeper into this, you can ask the
+other AIs to see what they find and make sure to cite
+their sources."
+Purpose: documented, lasting physical harm from elective
+body alteration, for the blog draft at
+blog-draft-position-20261222.txt. This file does NOT
+repeat what who-stops-it-issue-b-baseline-20261222.txt
+already holds; it collects what that file does not have.
+The blog draft itself was NOT edited by this pass.
+
+THE ASK (identical text to every checker):
+Find documented cases and published data on lasting physical harm from elective body alteration. Three areas: (1) gender surgeries — long-term complications beyond the immediate post-op period: chronic infection, stenosis and dilation injuries/burden, fistula, chronic pain, loss of function, and named detransitioner accounts in court filings or reputable reporting; (2) skin-removal / body-contouring surgery after massive weight loss — complication rates, nerve injury, chronic pain, revision surgeries, from published studies; (3) any other elective body-alteration procedure with well-documented lasting negative effects. RULE: every case and every number must carry a named source — publication, court, or study, with the exact figure or a short exact quote. If you cannot source an item, say so plainly next to it. Unsourced anecdotes will be discarded. Prefer primary and medical-literature sources over commentary.
+
+HOW TO READ THE LABELS
+- [published study] / [court record] / [named reporting]:
+  the source class the item itself carries.
+- LEG 1 items are CHECKER-SUPPLIED: the checker named the
+  source as shown. Traitor has NOT independently
+  backtracked LEG 1 items yet. Treat every LEG 1 figure
+  as "checker says, source named" until backtracked.
+- LEG 2 items come from Traitor-side research passes that
+  read the sources directly.
+- [checker-unsourced — DO NOT USE] items sit in their own
+  fenced section at the end of LEG 1. They stay fenced
+  until backtracked to a primary source.
+
+ROSTER STATE — LEG 1 (burst fired December 22, 2026,
+Pi lane first, per the checker skill)
+- LUCI (Discord #ai-investigations): ASKED 1:53 PM EST,
+  ask text attached as a file
+  (body-alteration-harm-ask-20261222.txt), confirmed in
+  channel by screenshot. Collection sweeps (screenshots
+  only) at about 2:02, 2:07, 2:16, 2:35 and 2:55 PM EST:
+  NO ANSWER as of the last sweep. State: asked, answer
+  not yet collected — NOT counted as a landed leg.
+  When it lands it gets appended here as a dated update.
+- PERPLEXITY: submitted 1:53–1:55 PM EST (needed a
+  Submit-button retry), answer collected 1:57 PM.
+  LANDED — text in LEG 1A.
+- CHATGPT: first submit 1:53 PM went into an existing
+  thread and produced no collectable answer; re-fired
+  clean in a fresh conversation and collected about
+  2:52 PM EST. LANDED — text in LEG 1B.
+- CLAUDE: DEFERRED. The account is at its free-message
+  cap. The page's own words: "You are out of free
+  messages until 3:30 PM" / "You hit your 5-hour message
+  limit. It resets at 3:30 PM." No answer, NO VOTE.
+  Logged in ai-check-pending-legs.txt; retry after
+  3:30 PM EST today.
+- GEMINI: submitted 1:54 PM EST, collected about
+  2:04 PM. LANDED — text in LEG 1C.
+- COPILOT: DEFERRED. Copilot put up an "Authentication
+  required" modal on the Pi and produced no answer; no
+  extra authentication was started, per the standing
+  rule. No answer, NO VOTE. Logged in
+  ai-check-pending-legs.txt; no return time given.
+  (Note: the submitted text picked up a short leftover
+  fragment from that tab's earlier draft; moot — the leg
+  deferred before any answer.)
+- GROK: submitted 1:54 PM EST, collected about
+  2:04 PM. LANDED — text in LEG 1D.
+
+
+=====================================================
+LEG 1 — THE CHECKER ROSTER
+Raw answers, unedited except for trimming page chrome
+at the edges. Each checker's own sourcing labels are
+kept as given.
+=====================================================
+
+----- LEG 1A: PERPLEXITY (landed) -----
+
+Several of your requested items could not be sourced from what I retrieved. Those are listed under "Unsourced" at the end. Figures are quoted from the cited text. Many come from court filings or reviews that repeat other studies' numbers, and I did not check them against the original papers.
+
+1. Gender surgeries
+
+Published data
+
+A systematic review and meta-analysis of phalloplasty in transgender men reports a pooled rate of urethral fistula or stenosis of "48.9%". The same review reports a "prosthesis complication rate" of "27.9%" and "patient-reported satisfactory outcome rate" of "90.5%".
+pubmed.ncbi.nlm.nih
+
+A separate phalloplasty meta-analysis reports an "Overall complication rate" of "76.5%", with a "urethral fistula rate of 34.1% and urethral stricture rate of 25.4%".
+sciencedirect
+
+A 2019 review in Translational Andrology and Urology states: "Phalloplasty is a complex surgery associated with a 51% urethral complication rate, decreasing to 24% even in the most experienced hands." It also says urethral fistula has "an incidence of 10% to 64%".
+tau.amegroups
+
+A 2025 systematic review of 14 studies on urethral lengthening says strictures and fistulas "are common and frequently necessitate secondary surgical interventions". It adds that these complications require additional surgery "in 30 to 50% of transgender men".
+pmc.ncbi.nlm.nih
+
+A 2026 BJU International long-term outcomes paper found "Fixed urethral complications occurred in 36 of 276 patients (13.0%), including 24 strictures (8.7%) and 12 fistulae (4.3%)". Its cumulative failure figure was cut off in my results. This is lower than the older reviews.
+bjui-journals.onlinelibrary.wiley
+
+Vaginoplasty
+
+I did not retrieve a primary study with vaginoplasty stenosis or fistula rates.
+
+An amicus brief to the U.S. Supreme Court (No. 26A416, Kingdom) lists "flap necrosis, rectal and urethral injuries, rectal fistula, vaginal stenosis, and urethral fistula". It cites a review of 17 studies reporting pelvic floor prolapse of "1-7.5%" and urinary incontinence of "up to 15%".
+supremecourt
+
+A brief in Chiles v. Salazar (No. 24-539) states complications in "rectal injury in up to 6.7% of patients, infection in up to 27%, tissue necrosis in up to 24.6%… rectoneovaginal fistulas in up to 17%".
+supremecourt
+
+These are advocacy briefs that cite other studies, not primary data.
+
+Dilation, chronic pain and loss of function
+
+A government expert declaration in Kingdom v. Trump (D.D.C., No. 1:25-cv-00691, Doc. 160-3) states: "Vaginoplasties require dilation protocols which, even when strictly followed, may not prevent stenosis, and may require follow-up surgeries, or lead to long-term wound care due to fistulas or infection."
+storage.courtlistener
+
+The same declaration says vaginoplasty "can also result in chronic pain and altered or absent sensations due to nerve damage or scarring". It says phalloplasty can cause "chronic pain, loss of sensation, scarring, infections, and urethral complications".
+storage.courtlistener
+
+This is the government's expert opinion in litigation. It is not a measured rate.
+
+A declaration in an Alabama case (Exhibit 16, M.D. Ala. No. 77755) says genital surgeries involve "frequent complications of urinary fistulas… urinary obstruction caused by scarring, urinary tract infections, and need for re-operation". It also says that when a phallus flap fails, patients can suffer "chronic urinary leakage".
+storage.courtlistener
+
+I did not retrieve a primary study measuring dilation burden in hours or years.
+
+Named detransitioner accounts
+
+Chloe Cole sued Kaiser Foundation Hospitals, the Permanente Medical Group and her former doctors in 2023. The complaint alleges she was given puberty blockers, hormones and a mastectomy without proper informed consent. This is an allegation, not a finding.
+turnto10
+
+A first-person Fox News op-ed (August 2025) describes a detransitioner's North Carolina case. She writes: "I continue to suffer the side effects: vaginal atrophy and sexual dysfunction, and chronic pain." She also says her nipples were "sewn… in the wrong place".
+foxnews
+
+The op-ed does not name her in the excerpt I retrieved, and the claims are her own. The statute of limitations she mentions was extended by HB 805.
+foxnews
+
+Fox Bangor (February 2026) reports a "$2 million jury verdict" against doctors who performed transition surgeries on minors. The retrieved text gave no case name or court.
+foxbangor
+
+2. Body contouring after massive weight loss
+
+A meta-analysis in the Journal of Plastic, Reconstructive & Aesthetic Surgery (2014) found an "Overall complication rate was 56%: dehiscence (24%), surgical site infection (22%), seroma (18%), and post-operative bleeding (5%)".
+sciencedirect
+
+The same meta-analysis found post-bariatric patients had "a 60% elevation in the likelihood of complications" compared with non-bariatric patients.
+sciencedirect
+
+A study of 87 massive-weight-loss patients (2010–2017) found "57 cases with at least one complication… (65.5%)". It reports that "14.94%" underwent revision surgery under general anaesthesia. It also says complication rates are "reported to be up to 80%".
+pmc.ncbi.nlm.nih
+
+A 2026 Aesthetic Surgery Journal paper reports overall complications of "17.4%", including surgical site infection at 5.8%, dehiscence at 8.4%, seroma at 5.1% and hematoma at 4.6%.
+academic.oup
+
+A 2024 single-series abdominoplasty study reports "overall incidence of 12.6%". It notes literature rates for wound dehiscence or infection as high as "50%".
+pmc.ncbi.nlm.nih
+
+An insurer clinical policy (AmeriHealth Caritas, revised 6/1/2026) cites pooled analyses with "a 31.5 percent overall complication rate in postbariatric body contouring".
+amerihealthcaritaspa
+
+The ranges differ a lot. A Plastic and Reconstructive Surgery paper is titled "Heterogeneity in Body Contouring Outcomes Based Research", and it says rates were "highly variable".
+ovid
+
+3. Other procedures
+
+Brazilian butt lift deaths come from the 2017 ASERF task force survey (Mofid et al., Aesthetic Surgery Journal). It covered "4,843 plastic surgeons" and "over 198,000 BBLs" and found "32 confirmed deaths".
+mirrorplasticsurgery
+
+That is a secondary summary from a clinic page. It gives about 1 death per 6,214 procedures. It also reports BAAPS (2022) estimating risk had fallen to "approximately 1 in 15,000".
+mirrorplasticsurgery
+
+Another site gives a range of 1:2,351 to 1:6,241. I regard that source as weaker.
+bedbible
+
+Unsourced
+
+Fistula, stenosis and chronic pain rates for vaginoplasty from a primary study: not retrieved.
+
+Nerve injury and chronic pain rates specific to body contouring: not retrieved.
+
+Other named detransitioner plaintiffs, with court and docket: not retrieved. Chloe Cole is sourced above only through news reporting.
+
+Breast implant illness and BIA-ALCL figures: I searched but retrieved nothing usable, so I have no numbers to give.
+
+----- LEG 1B: CHATGPT (landed, fresh conversation) -----
+
+ChatGPT said:
+Documented lasting physical harm from elective body-alteration surgery
+
+The strongest evidence comes from peer-reviewed surgical studies, systematic reviews, retrospective patient cohorts, and court records. There is documented evidence of lasting complications in all three areas you identify.
+
+An important distinction: a complication rate is not the same as a permanent-injury rate. Some studies count relatively minor complications, while others identify complications requiring additional surgery or causing persistent functional impairment. I distinguish those wherever the source permits.
+
+I also distinguish:
+
+Documented complication: reported in a medical study or clinical record.
+
+Long-term complication: occurring or persisting beyond the immediate postoperative period.
+
+Permanent injury: explicitly described as permanent or shown to persist in follow-up.
+
+Individual account: attributable to an identifiable person and supported by a court record or reputable reporting.
+
+I will not treat unsourced personal accounts, opinion articles, or allegations as established medical facts.
+
+1. Gender-affirming genital surgery: documented long-term complications
+A. Vaginoplasty: stenosis, fistula, infection, and revision surgery
+
+PRIMARY MEDICAL LITERATURE · SYSTEMATIC REVIEWS AND LONG-TERM COHORTS
+
+1. Systematic review of 59 studies and 7,338 patients
+
+Vaginal Stenosis After Gender-affirming Vaginoplasty: A Systematic Review (2024).
+
+Published in the medical literature and indexed by PubMed.
+
+Reported results:
+
+Complication
+
+	
+
+Reported incidence
+
+
+
+
+Vaginal stenosis
+
+	
+
+5.83%
+
+
+
+
+Vaginal stenosis, introital stenosis and contracture combined
+
+	
+
+9.68%
+
+
+
+
+Stenosis after penile-inversion vaginoplasty
+
+	
+
+5.70%
+
+
+
+
+Introital stenosis after penile-inversion vaginoplasty
+
+	
+
+3.13%
+
+
+
+
+Vaginal stenosis after intestinal vaginoplasty
+
+	
+
+0.20%
+
+
+
+
+Introital stenosis after intestinal vaginoplasty
+
+	
+
+4.7%
+
+The authors included 59 studies with a cumulative 7,338 subjects.
+
+Why this matters: stenosis is not simply a cosmetic problem. It can reduce vaginal depth or width, impair penetrative function, and necessitate further procedures. It can also make dilation painful or difficult.
+
+Source: Vaginal Stenosis After Gender-affirming Vaginoplasty: A Systematic Review, PubMed. 
+PubMed
+
+2. Systematic review and meta-analysis: 4,680 cases
+
+Complications and Patient-reported Outcomes in Transfemale Vaginoplasty: An Updated Systematic Review and Meta-analysis (2021).
+
+The review combined 57 studies, with 52 included in its meta-analysis.
+
+Complication or outcome
+
+	
+
+Pooled result
+
+
+
+
+Fistula
+
+	
+
+1%
+
+
+
+
+Stenosis and/or strictures
+
+	
+
+11%
+
+
+
+
+Tissue necrosis
+
+	
+
+4%
+
+
+
+
+Prolapse
+
+	
+
+3%
+
+
+
+
+Overall satisfaction
+
+	
+
+91%
+
+
+
+
+Regret
+
+	
+
+2%
+
+The reported 95% confidence intervals were:
+
+Fistula: less than 0.1%–2%.
+
+Stenosis/strictures: 8%–14%.
+
+Tissue necrosis: 1%–9%.
+
+Prolapse: 1%–4%.
+
+Regret: less than 1%–3%.
+
+The authors also reported average neovaginal depth of 9.4 cm for penile-skin inversion and 15.3 cm for intestinal vaginoplasty.
+
+These are pooled estimates, not guarantees of individual outcomes. The high satisfaction figure should be presented alongside, rather than substituted for, the complication data.
+
+Source: Complications and Patient-reported Outcomes in Transfemale Vaginoplasty: An Updated Systematic Review and Meta-analysis, PubMed. 
+PubMed
+
+3. Eight-year follow-up: 475 patients
+
+A retrospective study by Buncamper and colleagues, summarized in Updates on Feminizing Genital Affirmation Surgery (Vaginoplasty) Techniques.
+
+Median postoperative follow-up: 8 years.
+
+Reported longer-term complications:
+
+Complication
+
+	
+
+Incidence
+
+
+
+
+Rectoneovaginal fistula
+
+	
+
+0.6%
+
+
+
+
+Urethrovaginal fistula
+
+	
+
+1.7%
+
+
+
+
+Introital stenosis
+
+	
+
+2.5%
+
+
+
+
+Neovaginal stenosis
+
+	
+
+3.2%
+
+
+
+
+Urethral meatal stenosis
+
+	
+
+9.7%
+
+
+
+
+Revision surgery
+
+	
+
+2.9%
+
+
+
+
+Partial vaginal prolapse
+
+	
+
+3.8%
+
+The same study reported postoperative infection at 4.8%, although that figure is not specifically a chronic-infection rate.
+
+Important qualification: the infection figure establishes that infection occurs, not that 4.8% developed chronic infection. I would not characterize it as a chronic-infection statistic.
+
+Source: Updates on Feminizing Genital Affirmation Surgery (Vaginoplasty) Techniques, discussing Buncamper et al.'s 475-patient cohort. 
+Wiley Online Library
+
+B. Dilation: the continuing physical and practical burden
+
+Dilation deserves separate treatment because it is not a one-time postoperative complication. It is an ongoing maintenance requirement for many people who undergo canal-forming vaginoplasty.
+
+A 2026 prospective longitudinal study, Longitudinal Patient-reported Outcomes of Vaginal Dilation After Penile Inversion Vaginoplasty, examined dilation experiences over time.
+
+Among 27 patients:
+
+17 completed all survey time points (63% response rate).
+
+Average dilation frequency was 6.6 days per week.
+
+Average frequency was 2.4 sessions per day.
+
+Average session duration was 38.3 minutes.
+
+71% reported tightness.
+
+71% reported bleeding.
+
+65% reported pain.
+
+47% reported discharge.
+
+24% reported logistical barriers.
+
+The authors reported that challenges declined significantly after six months.
+
+This is important evidence of physical burden, but it should not be misrepresented: the study does not establish that 65% experienced permanent chronic pain. It documents pain during the dilation period.
+
+Source: Longitudinal Patient-reported Outcomes of Vaginal Dilation After Penile Inversion Vaginoplasty, PubMed (2026). 
+PubMed
+
+C. Phalloplasty: particularly substantial urethral complication rates
+
+Systematic review and meta-analysis: 1,731 patients
+
+Outcomes Following Gender Affirming Phalloplasty: A Systematic Review and Meta-Analysis (2022).
+
+The review included 39 studies and 1,731 patients.
+
+Pooled complication estimates
+
+76.5%
+
+Overall complication rate
+
+34.1%
+
+Urethral fistula
+
+25.4%
+
+Urethral stricture rate
+
+These complications can require further reconstructive surgery and can compromise urinary function.
+
+The authors found urethral complications to be high across reconstructive subgroups.
+
+Source: Outcomes Following Gender Affirming Phalloplasty: A Systematic Review and Meta-Analysis, PubMed (2022). 
+PubMed
+
+Additional evidence concerning underreporting
+
+The review Urinary Reconstruction in Genital Gender-Affirming Surgery: Checking Our Surgical Complication Blind Spots (2023) compared published surgeon-reported outcomes with other clinical reports.
+
+It found:
+
+Complication
+
+	
+
+Surgeon-reported ranges
+
+	
+
+Alternative clinical reports
+
+
+
+
+Voiding dysfunction after vaginoplasty/vulvoplasty
+
+	
+
+5.6%–33%
+
+	
+
+47%–66%
+
+
+
+
+Urinary incontinence
+
+	
+
+4%–19.3%
+
+	
+
+23%–33%
+
+
+
+
+Misdirected urinary stream
+
+	
+
+9.5%–33%
+
+	
+
+33%–55%
+
+
+
+
+Fistula after phalloplasty
+
+	
+
+—
+
+	
+
+39.5%–56.4%
+
+
+
+
+Stricture after phalloplasty
+
+	
+
+—
+
+	
+
+31.8%–65.5%
+
+The authors explicitly identify weaknesses in existing complication reporting.
+
+This is not a pooled estimate demonstrating that every center has the higher rates. It is evidence that the results can differ substantially depending on the population and method of ascertainment.
+
+Source: Urinary Reconstruction in Genital Gender-Affirming Surgery: Checking Our Surgical Complication Blind Spots, PubMed (2023). 
+PubMed
++1
+
+D. Long-term complications in a 407-patient cohort
+
+A 2025 retrospective cohort study, Analysis of Surgical Complications and Risk Factors in Genital Feminization Surgery: A Retrospective Cohort Study of 407 Transgender Women, reported:
+
+Late complication
+
+	
+
+Patients
+
+
+
+
+At least one late complication
+
+	
+
+166 (40.8%)
+
+
+
+
+Secondary surgical revision
+
+	
+
+93 (22.8%)
+
+
+
+
+Painful dilation
+
+	
+
+27 (6.6%)
+
+
+
+
+Vaginal stenosis among those with painful dilation
+
+	
+
+14
+
+
+
+
+Rectovaginal fistula
+
+	
+
+2 (0.5%)
+
+The study further reported:
+
+14 canal revision surgeries (3.4%).
+
+One patient with a rectovaginal fistula had flatus incontinence and declined further intervention.
+
+This is particularly useful because it documents complications beyond the immediate postoperative period, including painful dilation, functional impairment, and additional operations.
+
+Source: Analysis of Surgical Complications and Risk Factors in Genital Feminization Surgery: A Retrospective Cohort Study of 407 Transgender Women (2025). 
+PubMed Central (PMC)
+
+E. What can be established about chronic infection and chronic pain?
+
+There is a limitation worth making explicit.
+
+Chronic infection: I found published postoperative infection rates and documented fistula complications, but the sources above do not establish a reliable pooled rate of persistent chronic infection. It would be misleading to relabel ordinary postoperative infection as chronic infection.
+
+Chronic pain: Pain during dilation and painful late complications are documented. However, the studies identified above do not establish a reliable pooled percentage for permanent chronic genital pain.
+
+Loss of function: Urethral strictures, fistulas, voiding dysfunction, stenosis, and impaired sexual function are documented. They should be considered separately rather than combined into a single rate of functional loss.
+
+A useful methodological source is the 2020 systematic review, Genital Reconstructive Surgery in Male to Female Transgender Patients: A Systematic Review of Primary Surgical Techniques, Complication Profiles, and Functional Outcomes from 1950 to Present Day. Its authors concluded that the evidence base was low-level and that standardized adverse-event definitions and robust patient-reported outcome measures were lacking. 
+PubMed
+
+F. Named detransitioner accounts: court records and reputable reporting
+
+These cases need especially careful labeling. A malpractice complaint is an allegation, not proof. A jury verdict is a legal finding, but it does not automatically establish every claimed medical injury.
+
+1. Fox Varian — New York malpractice trial
+
+Jury verdict reported
+
+Varian underwent double mastectomy at age 16 in 2019 and subsequently detransitioned. She sued psychologist Kenneth Einhorn and surgeon Simon Chin in Westchester County, New York.
+
+In January 2026, a jury awarded her $2 million:
+
+$1.6 million for past and future pain and suffering.
+
+$400,000 for future medical expenses.
+
+The case was reported by the Lynnwood Times and Becker's Hospital Review. The case file was reported as sealed, limiting independent access to the underlying medical evidence.
+
+Sources: 
+Lynnwood Times
++2
+
+2. Chloe Cole — California malpractice complaint
+
+Allegations; litigation pending
+
+Cole's complaint was filed February 22, 2023, in San Joaquin County Superior Court.
+
+Her case concerns puberty blockers, testosterone, and double mastectomy during adolescence.
+
+The case resource published by the Center for American Liberty identifies alleged physical injuries including:
+
+Joint pain.
+
+Impaired bone density.
+
+Recurrent urinary tract infections.
+
+Lasting nerve damage from mastectomy.
+
+These are allegations associated with a plaintiff's case, not findings established by a final judgment. The case resource provides links to the original complaint and related filings.
+
+Primary-document access: Chloe Cole v. Kaiser Foundation Hospitals — case documents. 
+Center for American Liberty
+
+Evidence limitation: Varian and Cole are identifiable named litigants. Their accounts are not interchangeable with published clinical studies. Varian's reported verdict is a legal outcome; Cole's physical-injury allegations remain subject to litigation. I would not present either as a representative complication rate.
+
+For a research dossier, the actual complaint, trial transcript, expert testimony, verdict form, and medical records would be preferable to advocacy summaries. In particular, the Varian court file has been reported as sealed, so I cannot independently verify a full set of her medical claims from the underlying record.
+
+2. Skin-removal and body-contouring surgery after massive weight loss
+
+This category has particularly useful clinical evidence because several studies measure complications in patients undergoing abdominoplasty, lower-body lifts, brachioplasty, breast lifts, and related operations after substantial weight loss.
+
+The important distinction is between ordinary wound-healing complications and lasting injuries such as nerve damage, persistent sensory loss, chronic pain, and repeat surgery.
+
+A. Nerve damage and chronic pain after abdominoplasty
+
+Systematic review: 23 studies
+
+Abdominoplasty-related Nerve Injuries: Systematic Review and Treatment Options (2014).
+
+Published in the plastic-surgery literature and indexed by PubMed.
+
+The authors reviewed 23 articles and calculated the following pooled incidences:
+
+Documented neurological complications
+
+Specific nerve injury
+
+1.94%
+
+Permanent nerve injury
+
+1.02%
+
+Decreased sensation
+
+7.67%
+
+Chronic pain
+
+1.07%
+
+Temporary weakness or paralysis
+
+0.44%
+Percentages reported by the systematic review; bars are proportional to the reported percentages.
+
+Specific nerves identified included:
+
+Lateral femoral cutaneous nerve: 1.36%.
+
+Iliohypogastric nerve: 0.10%.
+
+Brachial plexus: 0.10%.
+
+Musculocutaneous nerve: 0.10%.
+
+Radial nerve: 0.05%.
+
+Sciatic nerve: 0.19%.
+
+Common peroneal nerve: 0.05%.
+
+The authors specifically concluded that lasting nerve injury can significantly affect quality of life.
+
+This is one of the strongest sources for your question because it separates permanent nerve injury from temporary postoperative symptoms.
+
+Source: Abdominoplasty-related Nerve Injuries: Systematic Review and Treatment Options, PubMed (2014). 
+PubMed
+
+B. Complications after massive-weight-loss body contouring
+
+Study: 153 patients, 198 procedures
+
+Complications After Body Contouring Surgery in Postbariatric Patients (2017).
+
+The cohort included 153 patients who underwent 198 body-contouring operations after bariatric surgery.
+
+55.5%
+
+Of procedures had at least one reported complication
+
+Major complications
+
+13%
+
+Minor complications
+
+87%
+
+The major/minor figures describe the distribution of complications as reported in the abstract, not separate percentages of all patients.
+
+Complication rates by operation:
+
+Procedure
+
+	
+
+Complication rate
+
+
+
+
+Circumferential abdominal lipectomy
+
+	
+
+55.7%
+
+
+
+
+Extended abdominal lipectomy
+
+	
+
+53.7%
+
+
+
+
+Thigh lift (cruroplasty)
+
+	
+
+69%
+
+
+
+
+Breast surgery
+
+	
+
+57%
+
+
+
+
+Brachioplasty
+
+	
+
+40%
+
+The study also identified removal of more than 2,700 g of tissue during abdominoplasty as associated with increased complications:
+
+Odds ratio: 3.26.
+
+95% confidence interval: 1.48–7.1.
+
+Source: Complications After Body Contouring Surgery in Postbariatric Patients, PubMed (2017). 
+PubMed
+
+C. Revision surgery after massive-weight-loss abdominoplasty
+
+Study: retrospective cohort
+
+Retrospective Analysis of Predictive Factors for Complications in Abdominoplasty in Massive Weight Loss Patients (2023).
+
+Reported results:
+
+Outcome
+
+	
+
+Rate
+
+
+
+
+Overall complications
+
+	
+
+49.8%
+
+
+
+
+Minor complications
+
+	
+
+26.8%
+
+
+
+
+Major complications
+
+	
+
+23%
+
+
+
+
+Delayed wound healing
+
+	
+
+27.7%
+
+
+
+
+Revision surgery
+
+	
+
+25.8%
+
+
+
+
+Early revision surgery
+
+	
+
+14.7%
+
+
+
+
+Late revision surgery
+
+	
+
+14.2%
+
+The early and late revision categories are reported separately in the publication; they should not be added as though they were necessarily mutually exclusive.
+
+This study is especially relevant because it identifies revision as a substantial part of the postoperative experience, rather than assuming that the original operation is the final intervention.
+
+Source: Retrospective Analysis of Predictive Factors for Complications in Abdominoplasty in Massive Weight Loss Patients, PubMed (2023). 
+PubMed
+
+D. A separate study of complications over time
+
+Complications After Lower Body Contouring Surgery Due to Massive Weight Loss Unaffected by Weight Loss Method (2019).
+
+The retrospective study included 158 patients.
+
+Findings:
+
+80 patients experienced complications.
+
+Overall complication rate: 51%.
+
+96 complications were recorded.
+
+80.2% of complications were minor, principally superficial wound infections.
+
+The authors categorized complications by postoperative period:
+
+Period
+
+	
+
+Reported proportion of patients with complications
+
+
+
+
+Immediate: 0–24 hours
+
+	
+
+8.3%
+
+
+
+
+Early: 1–7 days
+
+	
+
+16.7%
+
+
+
+
+Late: 8–30 days
+
+	
+
+58.3%
+
+These time categories describe postoperative timing, not proof of permanent injury. This study is useful for understanding the frequency and timing of complications but should not be used as a chronic-pain or permanent-damage estimate.
+
+Source: Complications After Lower Body Contouring Surgery Due to Massive Weight Loss Unaffected by Weight Loss Method, PubMed (2019). 
+PubMed
+
+E. Another useful long-term outcome: revision in cosmetic body lifts
+
+Cosmetic Body Lift (2016).
+
+A retrospective study examined 72 patients undergoing extended lipoabdominoplasty.
+
+Reported complications:
+
+Outcome
+
+	
+
+Rate
+
+
+
+
+Seroma
+
+	
+
+2.8%
+
+
+
+
+Infection
+
+	
+
+4.2%
+
+
+
+
+Delayed wound healing
+
+	
+
+5.6%
+
+
+
+
+Necrosis/ischemia
+
+	
+
+4.2%
+
+
+
+
+Revision
+
+	
+
+18.1%
+
+
+
+
+Deep vein thrombosis
+
+	
+
+1.4%
+
+This population was specifically described as non-massive-weight-loss patients, so it is supporting evidence for elective body contouring generally, not a direct substitute for postbariatric cohorts.
+
+Source: Cosmetic Body Lift, PubMed (2016). 
+PubMed
+
+Assessment of the evidence for body contouring
+
+The most defensible conclusions are:
+
+Permanent nerve injury after abdominoplasty is documented, with a pooled estimate of 1.02% in the 2014 systematic review.
+
+Chronic pain is documented, with a pooled estimate of 1.07% in that same review.
+
+Sensory impairment is more frequent than documented permanent nerve injury.
+
+Complications following post-weight-loss body contouring are common in retrospective cohorts.
+
+Revision surgery can be substantial, with one 2023 cohort reporting 25.8%.
+
+One limitation: the nerve-injury systematic review covers abdominoplasty broadly. It is not a study exclusively of patients after massive weight loss. It should therefore be cited as evidence about abdominoplasty, rather than presented as a postbariatric-specific nerve-injury rate.
+
+3. Other elective body-alteration procedures with documented lasting harm
+
+Two especially useful examples are breast implants and cosmetic facial procedures. Breast implants are particularly well documented because the FDA publishes formal safety information and recognizes implant-associated cancer.
+
+A. Breast implants: capsular contracture, rupture, repeated surgery, and implant-associated lymphoma
+7
+
+Primary regulatory source: U.S. Food and Drug Administration
+
+The FDA's publications Risks and Complications of Breast Implants and Things to Consider Before Getting Breast Implants identify several lasting complications.
+
+1. Capsular contracture
+
+The body forms scar tissue around an implant. In some patients this tissue tightens, making the breast hard, distorted, and painful.
+
+The FDA describes four grades:
+
+Baker I: normally soft.
+
+Baker II: somewhat firm.
+
+Baker III: firm and visibly abnormal.
+
+Baker IV: hard, painful, and visibly abnormal.
+
+The FDA specifically states that grades III and IV are considered severe and may require reoperation.
+
+It also warns that contracture can recur following corrective surgery.
+
+Source: FDA, Risks and Complications of Breast Implants. 
+FDA
+
+2. Implant rupture
+
+The FDA identifies rupture as a complication that can occur over the lifetime of an implant.
+
+For silicone implants, rupture can be silent, meaning it may not be immediately apparent to the patient.
+
+The FDA recommends that patients discuss imaging surveillance with their providers, including MRI or ultrasound.
+
+Source: FDA, Things to Consider Before Getting Breast Implants. 
+FDA
++1
+
+3. Breast implant-associated anaplastic large cell lymphoma (BIA-ALCL)
+
+This is a particularly important documented adverse outcome.
+
+BIA-ALCL is a lymphoma arising in the fluid or scar capsule surrounding a breast implant. It is not breast cancer.
+
+The FDA reports that it occurs more frequently with textured implants than smooth-surfaced implants.
+
+Treatment generally involves removal of the implant and surrounding capsule. Some patients have required chemotherapy and/or radiation therapy. The FDA also acknowledges a risk of death.
+
+This is a recognized malignancy associated with breast implants, not simply a subjective complaint.
+
+Sources:
+
+FDA, Risks and Complications of Breast Implants.
+
+FDA, What to Know About Breast Implants. 
+FDA
++1
+
+4. Systemic symptoms
+
+The FDA acknowledges that some implant recipients report:
+
+Chronic fatigue.
+
+Brain fog.
+
+Joint pain.
+
+Muscle pain.
+
+These symptoms are commonly grouped under the term breast implant illness (BII).
+
+However, the FDA says that the individual risk is not well established and that the symptoms do not necessarily constitute a defined disease.
+
+This distinction is important: the symptoms are reported, but a causal relationship and incidence rate are not established by those reports.
+
+Source: FDA, Things to Consider Before Getting Breast Implants. 
+FDA
+
+5. Permanent cosmetic changes after implant removal
+
+The FDA explicitly warns that implant removal without replacement can leave:
+
+Dimpling.
+
+Chest-wall concavity.
+
+Puckering.
+
+Wrinkling.
+
+Loss of breast tissue.
+
+Sagging.
+
+It also notes that additional reconstructive surgery may be needed.
+
+Source: FDA, Things to Consider Before Getting Breast Implants. 
+FDA
++1
+
+Evidence limitation: I have not included an overall percentage for implant rupture, contracture, or BIA-ALCL here because the FDA material cited above does not provide a single universally applicable incidence rate. Risk varies with implant type, duration, and patient population.
+
+B. Cosmetic rhinoplasty: persistent functional impairment
+
+Rhinoplasty is another elective procedure where lasting harm can involve both appearance and function.
+
+Potential lasting adverse outcomes include:
+
+Nasal obstruction.
+
+Septal perforation.
+
+Persistent breathing difficulty.
+
+Altered nasal sensation.
+
+Chronic structural deformity.
+
+Need for revision surgery.
+
+I have not located a sufficiently verified primary study with exact rates for these outcomes in this search. Accordingly, I am not assigning percentages or presenting individual cases as established here.
+
+This is a research lead, not a sourced numerical finding.
+
+4. Evidence comparison: what is best established?
+
+The following is a compact comparison of the strongest quantitative findings identified above.
+
+Procedure
+
+	
+
+Documented adverse outcome
+
+	
+
+Source figure
+
+
+
+
+Vaginoplasty
+
+	
+
+Stenosis/stricture
+
+	
+
+11%
+
+
+
+
+Vaginoplasty
+
+	
+
+Fistula
+
+	
+
+1%
+
+
+
+
+Vaginoplasty
+
+	
+
+Late complications in one cohort
+
+	
+
+40.8%
+
+
+
+
+Phalloplasty
+
+	
+
+Urethral fistula
+
+	
+
+34.1%
+
+
+
+
+Phalloplasty
+
+	
+
+Urethral stricture
+
+	
+
+25.4%
+
+
+
+
+Abdominoplasty
+
+	
+
+Permanent nerve injury
+
+	
+
+1.02%
+
+
+
+
+Abdominoplasty
+
+	
+
+Chronic pain
+
+	
+
+1.07%
+
+
+
+
+Abdominoplasty
+
+	
+
+Reduced sensation
+
+	
+
+7.67%
+
+
+
+
+Postbariatric body contouring
+
+	
+
+Procedures with complications
+
+	
+
+55.5%
+
+
+
+
+Postbariatric abdominoplasty
+
+	
+
+Revision surgery
+
+	
+
+25.8%
+
+These figures come from different populations, study designs, and follow-up periods. They should not be interpreted as a direct comparison of the relative safety of the procedures.
+
+5. Primary-source reading list
+
+Here is a consolidated bibliography, prioritizing medical literature and regulatory publications.
+
+Gender-related surgical procedures
+
+Complications and Patient-Reported Outcomes in Male-to-Female Vaginoplasty—Where We Are Today: A Systematic Review and Meta-Analysis (2018). PubMed record.
+
+Complications and Patient-reported Outcomes in Transfemale Vaginoplasty: An Updated Systematic Review and Meta-analysis (2021). PubMed record.
+
+Vaginal Stenosis After Gender-affirming Vaginoplasty: A Systematic Review (2024). PubMed record.
+
+Outcomes Following Gender Affirming Phalloplasty: A Systematic Review and Meta-Analysis (2022). PubMed record.
+
+Urinary Reconstruction in Genital Gender-Affirming Surgery: Checking Our Surgical Complication Blind Spots (2023). PubMed record.
+
+Genital Reconstructive Surgery in Male to Female Transgender Patients: A Systematic Review of Primary Surgical Techniques, Complication Profiles, and Functional Outcomes (2020). PubMed record.
+
+Analysis of Surgical Complications and Risk Factors in Genital Feminization Surgery: A Retrospective Cohort Study of 407 Transgender Women (2025). Published study.
+
+Body contouring and abdominoplasty
+
+Abdominoplasty-related Nerve Injuries: Systematic Review and Treatment Options (2014). PubMed record.
+
+Complications After Body Contouring Surgery in Postbariatric Patients (2017). PubMed record.
+
+Complications After Lower Body Contouring Surgery Due to Massive Weight Loss Unaffected by Weight Loss Method (2019). PubMed record.
+
+Retrospective Analysis of Predictive Factors for Complications in Abdominoplasty in Massive Weight Loss Patients (2023). PubMed record.
+
+Clinical Outcome of Patients Undergoing Abdominoplasty After Massive Weight Loss (2019). PubMed record.
+
+Other elective procedures
+
+FDA, Risks and Complications of Breast Implants. FDA publication.
+
+FDA, Things to Consider Before Getting Breast Implants. FDA publication.
+
+FDA, What to Know About Breast Implants. FDA publication.
+
+Court and individual case documentation
+
+Chloe Cole v. Kaiser Foundation Hospitals, San Joaquin County Superior Court, complaint filed February 22, 2023. Case documents and filings.
+
+Fox Varian v. Kenneth Einhorn et al., Westchester County Supreme Court, Index No. 61150/2023. Case identification and legal record.
+
+Becker's Hospital Review, reporting on the Fox Varian verdict (2026). Legal reporting.
+
+6. Important limitations and gaps in the evidence
+
+For a defensible research paper or investigative report, I would keep these qualifications alongside the findings.
+
+1. Long-term follow-up is often inadequate.
+
+A study reporting postoperative complications does not necessarily establish what happens five, ten, or twenty years later. The eight-year vaginoplasty cohort is particularly useful, but it should not be generalized to all surgical techniques.
+
+2. Chronic pain is inconsistently measured.
+
+The abdominoplasty nerve-injury review provides an actual pooled chronic-pain figure. The gender-surgery literature more often reports stenosis, fistulas, and revision procedures than rigorously measured permanent pain.
+
+3. Revision surgery is not synonymous with permanent injury.
+
+A revision can be elective, aesthetic, or functionally necessary. The studies do not always distinguish these indications.
+
+4. Satisfaction and complications can coexist.
+
+The vaginoplasty meta-analysis reported 91% overall satisfaction alongside 11% stenosis/stricture. Both results are relevant. Neither invalidates the other.
+
+5. Court allegations must not be treated as epidemiological evidence.
+
+Named detransitioner cases are useful for documenting individual experiences and the legal handling of informed consent and alleged injury. They cannot establish population-wide rates.
+
+6. The absence of a documented rate does not establish the absence of an injury.
+
+Equally, an individual account does not establish that a procedure generally causes that injury.
+
+Bottom line
+
+The most firmly quantified lasting physical harms in the material reviewed are:
+
+Genital surgery: vaginal and urethral stenosis, urethral strictures, fistulas, painful dilation, urinary dysfunction, and repeat reconstructive surgery.
+
+Massive-weight-loss body contouring: permanent nerve injury, reduced sensation, chronic pain, wound complications, and substantial revision rates.
+
+Breast augmentation: painful capsular contracture, implant rupture, repeat surgery, permanent cosmetic changes after removal, and the recognized risk of BIA-ALCL.
+
+The most compelling individual sources are the primary medical studies and FDA publications. The detransitioner lawsuits add identifiable cases, but their evidentiary status must be assessed separately.
+
+One particularly important finding: the abdominoplasty systematic review explicitly quantified permanent nerve injury (1.02%) and chronic pain (1.07%), while the phalloplasty meta-analysis quantified urethral fistula (34.1%) and stricture (25.4%). These are specific, attributable medical-literature findings rather than anecdotes.
+
+I would prioritize obtaining the full texts and supplementary tables for the 2024 stenosis review, the 2022 phalloplasty meta-analysis, and the 2014 nerve-injury review if this is going into a formal publication or evidentiary dossier.
+
+----- LEG 1C: GEMINI (landed) -----
+
+Gemini said
+
+Below is a compilation of documented cases, court filings, and peer-reviewed medical literature detailing lasting physical harm across the three requested categories of elective body alteration. Every figure and case is tied directly to its primary source, publication, or court record.
+
+1. Gender-Affirming Surgeries (Long-Term Complications & Named Legal Cases)
+
+Long-term surgical complications beyond the immediate post-operative period primarily involve urological, colorectal, and wound-healing issues following genital reconstruction (vaginoplasty, phalloplasty, metoidioplasty), as well as chronic pain or sensory changes following chest surgery.
+
+Published Medical Data
+
+Neovaginal Stenosis, Rectal Injury, and Fistula:
+
+In a review published in the NIH National Library of Medicine / PMC (Kanters, AE), "The most common complications after vaginoplasty include neovaginal stricture or stenosis with an incidence of approximately 12%."
+
+The same review reports: "The incidence of rectal injury is reported to range from 0 to 6.8% while the incidence of rectovaginal fistula ranges from 0.8 to 3.3%." It notes that "The injury is most commonly a blunt injury created while using the dilator to expand the potential space."
+
+Citing a retrospective analysis of 1,082 neovagina patients within the same paper: "the overall incidence of neovaginal fistula was 1.2%. Of the 23 (2.1%) patients who suffered an intraoperative rectal injury, 17% developed a subsequent fistula." Documented long-term physical consequences include fecal incontinence/leakage, recurrent infections/abscesses, tissue necrosis, and chronic pelvic pain.
+
+Wound Dehiscence, Major Infection, and Revision Rates:
+
+A clinical review in The Primary Care Companion for CNS Disorders (2025, citing Oles et al.) reports an intraoperative rectal injury rate of 2.4%, a wound dehiscence incidence of 12.0%, and a major infection rate of 2.1% for bottom surgeries.
+
+The same review notes that 26.92% of participants in a cited cohort underwent aesthetic touch-ups or repairs for rectovaginal fistulas and vaginal/urethral strictures. For chest masculinization, it reports a reoperative rate of 3.2%, and notes minor complications (primarily bleeding and infection) affect approximately 25% of patients (citing Sigurjonsson et al.).
+
+Persistent Pain and Dilation Burden:
+
+A scoping review (Pain and Dysfunction Reported after Gender-Affirming Surgery, ResearchGate/July 2026) notes that following mastectomy, "a quarter of the patients experienced persistent pain, the majority of that pain is mild, intermittent and can be treated with nonopioid pain medication."
+
+In intestinal vaginoplasty (ISV), inpatient pain scores were significantly higher than in penile inversion (5.6±1.0 vs. 3.6±1.4, P <0.001), with peak scores of 7.2±1.2 vs. 5.5±1.7. The same review notes that for female-to-male patients with erection prostheses, "pain during intercourse was more often reported."
+
+In a pelvic floor physical therapy cohort cited in the same review, successful dilation at 3 months was 89% (meaning 11% had not achieved successful dilation by that mark).
+
+Unsourced note: Specific long-term population-wide percentages for permanent loss of sexual sensation or chronic systemic infection rates beyond 5–10 years are not established in the search results returned here; multiple reviews explicitly note that "future research should prioritize extended follow-up periods."
+
+Named Detransitioner Accounts in Court Filings
+
+Fox Varian v. Einhorn & Chin (Westchester County Supreme Court, NY; Index No. 61150/2023):
+
+Facts & Outcome: On January 30, 2026, a New York jury awarded $2 million ($1.6 million for past and future pain and suffering; $400,000 for future medical expenses) to Fox Varian, who underwent a double mastectomy at age 16 in 2019 and sued her psychologist (Dr. Kenneth Einhorn) and plastic surgeon (Dr. Simon Chin) for malpractice and failure to obtain informed consent (reported by The Defender, Feb. 2, 2026, and JTNY Law case summary). The court sealed the underlying case file, so specific post-op physical complications beyond the permanent removal of breast tissue are not publicly detailed in the returned records.
+
+Aldaco v. Wood (Supreme Court of Texas; Case No. 24-1069, 2026):
+
+Facts & Status: Soren Aldaco underwent a double mastectomy in June 2021 at age 19 after receiving a recommendation letter from therapist Barbara Rose Wood. Per Texas Supreme Court case summaries (Jan. 9, 2026) and the court's 2026 opinion reversing the lower court's statute-of-limitations dismissal: "Aldaco suffered complications from the surgery."
+
+Unsourced note: The exact medical nature of Aldaco's surgical complications is not detailed in the Supreme Court summary snippet retrieved.
+
+Other Active Filings Referenced in Legal Coverage:
+
+Legal summaries (JTNY Law) reference Chloe Cole v. Kaiser Permanente (California, trial set for 2027) and Drew Razny v. Mazzoni Center et al. (Philadelphia, filed Sept. 2025, alleging providers proceeded with genital surgery after rescinded consent). No verified primary court filings specifying exact physical complication diagnoses for Cole, Razny, or Prisha Mosley (dismissed 2025, under appeal per public forum discussion) were returned in this turn's primary sources.
+
+2. Skin-Removal / Body-Contouring Surgery After Massive Weight Loss
+
+Massive weight loss (MWL) patients undergoing procedures such as abdominoplasty, belt lipectomy, or circumferential lower body lift face substantially elevated complication rates, particularly when the weight loss followed bariatric surgery due to nutritional deficiencies and malabsorption.
+
+Overall Complication Rates:
+
+A study published in the Journal of Plastic, Reconstructive & Aesthetic Surgery (Pajula et al., 2018; Helsinki Research Portal PDF) states: "According to the literature, post-operative complications in body contouring surgery occur because of frequent massive weight loss, ranging from 28% to 78%."
+
+In that study's cohort (n = 96 recorded complications), specific events included seroma (24.0%, n = 23), deep tissue infection (13.5%, n = 13), wound infection (n = 18), post-operative hematoma (n = 22), fistula (n = 12), skin necrosis (n = 3), wound dehiscence (n = 3), and systemic infection (n = 1).
+
+Bariatric vs. Non-Bariatric Risk Elevation:
+
+A meta-analysis in the Journal of Plastic, Reconstructive & Aesthetic Surgery (Hasanbegovic & Sørensen, 2014; Vol. 67, pp. 295–301; DOI: 10.1016/j.bjps.2013.10.031) concluded: "a 60-87% increased risk of complications in the post-bariatric group compared to the non-bariatric group with statistical significance."
+
+Persistent Chronic Pain & Neuropathic Pain:
+
+A study in the Journal of Plastic, Reconstructive & Aesthetic Surgery (Chatel et al., 2016; Vol. 69, pp. 700–705; DOI: 10.1016/j.bjps.2016.01.008) evaluated 199 body-contouring patients using the VAS and DN4 questionnaires: "Pain was reported by 42 patients (21%). Seventy-one percent (n = 30) of these 42 patients presented with neuropathic pain." The authors concluded that "Persistent chronic pain is frequent after body contouring procedures."
+
+Nerve Injury:
+
+Case literature in the Journal of Plastic, Reconstructive & Aesthetic Surgery (Kiermeir et al., 2010; Vol. 63, pp. e454–e457; DOI: 10.1016/j.bjps.2009.07.022) documents sciatic neuropathy following body-contouring surgery in massive weight loss patients (in the two reported cases, full nerve conductance recovery took 6 months).
+
+Revision / Staged Surgeries:
+
+A clinical overview in PMC / NIH (Boswell, CB) notes that "Even in cases that combine procedures, two or three staged operations may be necessary to address the many serious deformities that follow massive weight loss."
+
+Unsourced note: An exact single pooled percentage for unplanned revision surgery specifically in post-MWL contouring patients was not confirmed in the retrieved abstracts.
+
+3. Other Elective Body-Alteration Procedures with Documented Lasting Harm
+
+Published medical literature documents permanent nerve damage, chronic pain, and severe mortality risks across several mainstream cosmetic surgeries.
+
+Permanent Peripheral Nerve Injuries (Systematic Review)
+
+A systematic review in Frontiers in Neurology (Chen et al., 2023; Vol. 14; DOI: 10.3389/fneur.2023.1258759) compiled total and permanent nerve injury rates across elective cosmetic procedures:
+
+Procedure	Specific Nerve / Dysfunction	Total Injury Rate	Permanent Nerve Injury Rate
+Breast Surgeries (Augmentation/Reduction/Mastopexy)	Intercostal cutaneous nerve (8.86–10.01%); Long thoracic nerve (0.01%)	13.57% average	1.66% (partial recovery/permanent)
+Abdominoplasty	Lateral femoral cutaneous (1.36%); Iliohypogastric (0.1%)	~1.46%	1.02% (partial recovery/permanent)
+Rhytidectomy (Facelift)	Facial nerve injury	1.0%	0.03% (partial recovery/permanent)
+Rhinoplasty	Olfactory dysfunction	31.8%	Not reported (N/A) in review table
+Blepharoplasty	Supraorbital/supratrochlear (4.0%); Infraorbital (2.8%); Frontal branch (1.3%)	8.1% combined	Not reported (N/A) in review table
+
+The authors note that for patients experiencing these injuries, "the waiting and treating processes can be lengthy and painful."
+
+Brazilian Butt Lift (BBL) — Fat Embolism & Mortality
+
+Fat Embolism Mortality: In the Aesthetic Surgery Journal (Pazmiño & Garcia, 2022; Vol. 43, pp. 162–178; DOI: 10.1093/asj/sjac224), the authors documented 25 pulmonary fat emboli (PFE) BBL-related deaths in South Florida between 2010 and 2022, noting "earning the BBL the highest mortality rate of any aesthetic surgical procedure."
+
+Setting Risk: Of those 25 PFE deaths, 23 (92%) occurred in high-volume, budget clinics, and 17 (68%) involved board-certified (ABPS) surgeons. Twelve deaths occurred after the 2019 Florida emergency rule mandating subcutaneous-only injection.
+
+Subcutaneous vs. Deep Injection Data: A clinical risk review (Centre for Surgery, Nov. 2026) notes that after guidance shifted away from deep intramuscular injection toward subcutaneous/ultrasound-guided placement, the estimated death rate dropped from roughly 1 in 3,448 to 1 in 14,952 (with 0 deaths in a review of 6,235 ultrasound-guided cases). Non-fatal complications in an earlier systematic review of 3,567 fat-transfer patients totaled 9.9% (compared to 21.6% for buttock implants), including fat necrosis, oil cysts, asymmetry, and sciatic nerve irritation.
+
+----- LEG 1D: GROK (landed) -----
+
+Grok
+Thought for 17s
+
+Documented data from medical literature and named cases follow. Every figure and account is tied to a named source (study, systematic review/meta-analysis, or court/reputable reporting of filings). Preference is given to primary medical sources and systematic reviews.
+
+1. Gender surgeries — long-term complications (beyond immediate post-op)
+
+Vaginoplasty (primarily penile inversion)
+
+A systematic review/meta-analysis of 57 studies (4,680 cases) reported pooled rates of fistula 1% (95% CI <0.1–2%), stenosis and/or strictures 11% (95% CI 8–14%), tissue necrosis 4% (95% CI 1–9%), and prolapse 3% (95% CI 1–4%). Overall satisfaction was 91% (81–98%); regret rate 2% (95% CI <1–3%). Average neovaginal depth was 9.4 cm for penile skin inversion. (Manrique et al., Plastic and Reconstructive Surgery – Global Open, 2021; updated systematic review.)
+Another systematic review of 59 studies (7,338 subjects) found overall vaginal stenosis incidence of 5.83% (range 0–34.2%); combining stenosis with introital stenosis/contracture yielded 9.68%. Rate for penile inversion was 5.70%. (Rosa-Kent et al., Urology, 2024.)
+UpToDate summary of a meta-analysis of 26 studies (>1,400 patients, penile inversion): wound dehiscence 12–33%; stricture of neovaginal introitus average 12% (range 4.2–15%); neovaginal stricture other than introitus average 7% (1–12%); rectovaginal fistula 1–17%; vaginal shrinkage 2–10%. Abscess/hematoma/urethral meatal stenosis ~5%; partial necrosis or rectal injury 2–4%; clitoral necrosis or prolapse 1–3%. Postoperative genital pain 3–9% in studies of >500 patients. One study of 31 patients reported 19% some degree of urinary incontinence at 3 years. (UpToDate, citing primary sources including Dreher et al. and others.)
+Systematic review of urethral complications (32 studies, 3,463 patients): meatal stenosis in MtF surgery 4–40% (often requiring meatotomy). (PubMed systematic review, 2020.)
+Pelvic floor/sexual dysfunction systematic review/meta-analysis (25 papers for review, 17 for meta-analysis): among transwomen post-vaginoplasty, pelvic organ prolapse 1–7.5%; urinary incontinence up to 15%; urinary irritative symptoms up to 20%; sexual dysfunctions 25–75%. (PubMed, 2025.)
+
+Lifelong self-dilation is required to maintain depth/patency in many techniques; failure contributes to stenosis. High reoperation rates for non-esthetic reasons are noted in multiple series (e.g., ~21.7% in some aggregates).
+
+Phalloplasty / metoidioplasty (urethral lengthening)
+
+Systematic review/meta-analysis of 39 studies (1,731 patients; radial forearm free flap most common at 75.1%): overall complication rate 76.5%; urethral fistula 34.1%; urethral stricture 25.4%. Tactile sensation in 93.9% and ability to void standing in 92.2% of those reporting functional outcomes. (Sexual Medicine Reviews systematic review/meta-analysis, 2022.)
+Another review: urethral fistula or stenosis pooled rate 48.9% across techniques; ability to void standing 91.5%; prosthesis complication rate 27.9%. Prelaminated flap associated with higher stricture rates than tube-in-tube. (Hu et al., Journal of Plastic, Reconstructive & Aesthetic Surgery, 2021 systematic review/meta-analysis of 21 studies, 1,566 patients.)
+Radial forearm free flap series: urethral strictures 32% (11–81%), fistulas 36% (10–79%). ALT flap: stricture ~28%, fistula ~22%. (Translational Andrology and Urology systematic review.)
+Penile prosthesis in transmasculine patients (meta-analysis of 15 studies): overall complication rate ~37–38% (infection ~11–14.5%, dysfunction ~9–13%, dislocation ~6–15%); explantation rates 13–19%. (Urology meta-analysis.)
+Additional surgeries for strictures/fistulas required in 30–50% of transgender men in some series. (Nature Reviews Urology / related reviews.)
+
+Chronic issues include ongoing need for dilation or revision, urinary problems, loss of erogenous sensation in some, and prosthesis failure/infection requiring explantation.
+
+Named detransitioner accounts in court filings or reputable reporting
+
+Fox Varian (New York): Double mastectomy at age 16. Jury verdict January 2026 in Varian v. Einhorn (Westchester County Supreme Court, No. 61150/2023): $2 million ($1.6 million pain/suffering + $400,000 future medical). Case alleged failure of informed consent and departure from standards by psychologist and surgeon. Court records/trial transcripts sealed. (Multiple reports of the verdict and case details, including LegalClarity and Daily Signal coverage of the court outcome.)
+Chloe Cole (California): Puberty blockers and testosterone from age ~13, double mastectomy at 15. Lawsuit filed February 2023 (Chloe E. Brockman a/k/a Chloe Cole v. Kaiser Foundation Hospitals et al., San Joaquin County Superior Court). Allegations include inadequate psychological evaluation, failure to disclose risks, coercion via suicide warnings, and resulting joint pain, osteoporosis concerns, ongoing urinary tract infections, and areolar graft failure requiring daily bandages. Trial scheduled April 2027 after arbitration denial upheld on appeal (2025). (Court filings summarized in Center for American Liberty materials and news reports of the complaint.)
+Ritchie Herron (UK): Vaginoplasty (penile inversion) 2018, paid by NHS (Cumbria, Northumberland, Tyne and Wear NHS Foundation Trust). Public accounts and planned legal action describe near-exsanguination during surgery, ongoing scar weeping/inflammation, chronic pain, numbness/lack of sensation, severe voiding difficulty (minutes to empty bladder, dribbling), incontinence, loss of sexual function, bone density issues, and infertility. Multiple Telegraph and Times reports quote his descriptions of permanent damage and negligence claims regarding mental health assessment and informed consent.
+Other pending U.S. cases (e.g., Camille Kiefel confidential settlement; Prisha Mosley appeal on statute of limitations after mastectomy; Cristina Hineman vs. Planned Parenthood entities) commonly allege inadequate evaluation and lasting physical effects, but specific complication details vary and many remain in discovery. Roughly 27–28 known U.S. detransitioner malpractice suits filed since 2022 (trackers in legal reporting).
+
+Literature notes high overall complication rates for genital procedures despite reported satisfaction in many series; long-term data quality is limited by heterogeneous reporting, short follow-up in many studies, and loss to follow-up.
+
+2. Skin-removal / body-contouring surgery after massive weight loss
+
+Complication rates from systematic reviews/meta-analyses
+
+Systematic review/meta-analysis of 25 studies: overall weighted complication rate 31.5%. Most frequent: seroma (weighted 12.7–13.9%). BMI ≥30 kg/m² associated with 37% increased risk of complications; higher resected tissue weight also linked to greater risk. Most complications resolve spontaneously or with minimal intervention. (Aesthetic Plastic Surgery, 2021.)
+Meta-analysis of circumferential lower trunk contouring (28 studies, 1,380 patients): overall complications 37% (95% CI 30–44%); wound dehiscence 17% (12–24%); skin necrosis 4%; infection 5%; hematoma 3%; seroma 13%; scar irregularities 12%; thromboembolism 3%; revisions for complications 5%. Lower body lift techniques had higher overall rates than belt lipectomy. (PubMed meta-analysis, 2016.)
+Meta-analysis comparing post-bariatric vs. non-bariatric weight loss: 60% increased risk of complications in post-bariatric patients (RR 1.60, 95% CI 1.30–1.96); up to 87% higher when limited to single procedures. (Journal of Plastic, Reconstructive & Aesthetic Surgery, 2013.)
+Individual series and reviews commonly report overall rates in the 15–66% range (wound healing issues dominant).
+
+Chronic pain, nerve injury, revisions
+
+Retrospective cohort (199 patients, body contouring including abdominoplasty, thigh lift, etc.): persistent pain in 21% (42 patients); of these, 71% (30) neuropathic. Risk factors included acute postoperative pain, prior bariatric surgery, longer hospitalization, preoperative depression/stress, and major complications. Mean pain score 3.36; symptoms included hypoesthesia, itching, tingling, numbness, electric shocks. Prevalence higher in brachioplasty (~44%) than liposuction (~6%). Incidence decreased over time (25% at 1 year to 10% at 5 years). (Journal of Plastic, Reconstructive & Aesthetic Surgery, 2016.)
+Case reports of sciatic neuropathy after combined abdominoplasty + inner thigh lift in massive weight loss patients (two cases with complete functional loss, recovered by 6 months via electroneurography). Position-related compression hypothesized. (Journal of Plastic, Reconstructive & Aesthetic Surgery, 2010.)
+Revisions occur for complications (e.g., 5% in one meta-analysis) and aesthetic issues; wound healing problems (dehiscence, delayed healing higher in post-bariatric patients, e.g., 34.6% vs. 16.5% in one comparative series) drive many.
+
+Most complications are minor/wound-related, but chronic neuropathic pain and occasional nerve injuries are documented lasting effects.
+
+3. Other elective body-alteration procedures with well-documented lasting negative effects
+Cosmetic limb lengthening (stature surgery): Meta-analysis of 7 studies (489 patients): external fixation associated with higher rates of Paley problems (56%), obstacles (48%), and complications (10%) vs. intramedullary nailing (problems 37%, obstacles 42%, no significant complications in included data). Zero procedure-related mortality. Patient satisfaction high (up to 95% in EF series). (PubMed meta-analysis, 2024.)
+Body piercing: Systematic review (84 included articles): local and distant infections (mastitis, endocarditis, glomerulonephritis, tetanus, hepatitis, HIV, brain abscess, toxic shock); bleeding; gingival recession/dental injury; contact/granulomatous dermatitis; keloid; fibroma; basal cell carcinoma. (PubMed systematic review, 2022.)
+Tattoos: Systematic review (55 studies): microbiological complications (infections) and non-microbiological (allergic reactions, granulomas, scarring, malignancy associations in some reports). (Journal of Epidemiology & Community Health systematic review, 2021.)
+
+These are elective alterations with documented permanent or long-term sequelae in the literature (scarring, infection sequelae, nerve-related issues in lengthening, etc.). Data quality varies; many are case series or lower-level evidence.
+
+Notes on evidence quality: Gender surgery literature frequently notes heterogeneous outcome reporting, limited use of validated instruments, bias toward high-volume centers, and variable follow-up. Body-contouring data are stronger on short-to-medium-term wound complications. Unsourced personal anecdotes are omitted per the query rules. Primary sources (PubMed-indexed reviews, court case numbers) are prioritized over secondary commentary.
+
+----- LEG 1E: CHECKER-UNSOURCED — DO NOT USE -----
+FENCED OFF. Nothing in this section may be quoted or
+used until it is backtracked to a primary source.
+
+Perplexity's own "Unsourced" admissions, verbatim:
+Unsourced
+
+Fistula, stenosis and chronic pain rates for vaginoplasty from a primary study: not retrieved.
+
+Nerve injury and chronic pain rates specific to body contouring: not retrieved.
+
+Other named detransitioner plaintiffs, with court and docket: not retrieved. Chloe Cole is sourced above only through news reporting.
+
+Breast implant illness and BIA-ALCL figures: I searched but retrieved nothing usable, so I have no numbers to give.
+
+Gemini's unsourced notes, from its answer:
+- "Specific long-term population-wide percentages for
+  permanent loss of sexual sensation or chronic systemic
+  infection rates beyond 5–10 years are not established
+  in the search results returned here."
+- On Aldaco v. Wood: "The exact medical nature of
+  Aldaco's surgical complications is not detailed in the
+  Supreme Court summary snippet retrieved."
+- "An exact single pooled percentage for unplanned
+  revision surgery specifically in post-MWL contouring
+  patients was not confirmed in the retrieved abstracts."
+
+ChatGPT's no-rate admissions, from its answer:
+- Rhinoplasty lasting-harm outcomes: "I have not
+  located a sufficiently verified primary study with
+  exact rates for these outcomes in this search...
+  This is a research lead, not a sourced numerical
+  finding."
+- Chronic infection after gender surgery: published
+  postoperative infection rates exist, but the sources
+  found "do not establish a reliable pooled rate of
+  persistent chronic infection."
+- Permanent chronic genital pain: documented during
+  dilation and as late complications, but no reliable
+  pooled percentage established.
+- Breast implant illness (BII): symptoms reported and
+  acknowledged by FDA; "a causal relationship and
+  incidence rate are not established."
+
+END OF LEG 1.
+
+=====================================================
+LEG 2 — TRAITOR-SIDE DIRECT RESEARCH
+=====================================================
+
+----- LEG 2A: MEDICAL LITERATURE (primary sources read
+directly by the research pass; every figure carries the
+journal, year, and authors/study as seen on the page
+read. Provenance note: this section is compiled from
+the research worker's final report of December 22,
+2026; its scratch file did not survive an environment
+reset, so wording here follows that report exactly.) --
+
+VAGINOPLASTY, LONG-TERM
+- [published study] Buncamper 2016, Plastic and
+  Reconstructive Surgery, 475 patients, median
+  follow-up 7.8 years (the main >5-year cohort):
+  revision vaginoplasty 2.9%, all for stenosis.
+- [published study] Mañero 2023, Aesthetic Plastic
+  Surgery, 354 patients: 11.29% needed cosmetic
+  revision.
+- [published study] Massie 2018, Plastic and
+  Reconstructive Surgery, 117 patients: granulation
+  26%, intravaginal scarring 20%, prolonged pain 20%,
+  anorgasmia 7%.
+- [published study] Buncamper 2015, Journal of Sexual
+  Medicine: "56% is sexually dysfunctional according
+  to the FSFI."
+- [published study] Goddard 2007, BJU International:
+  urinary problems 27%; only 48% of contacted patients
+  able to achieve orgasm.
+- [published study] Gaither 2026, Journal of Sexual
+  Medicine: complete neovaginal canal loss 10%
+  cumulative at 12 months, all cases from dilation
+  non-adherence; lifelong dilation necessary to
+  maintain patency.
+- [guideline, not a study] UCSF dilation schedule,
+  quoted in the report as a guideline document.
+
+PHALLOPLASTY, LONG-TERM
+- [published study] Veerman 2020, Journal of Urology:
+  urethral stricture 63%, fistula 27%, and 73% of
+  patients needed revision surgery.
+- [published study] Fraiman 2024, Urology
+  (meta-analysis): penile prosthesis complications
+  38%/37%; explantation 19% (inflatable) / 13%
+  (malleable).
+- [published study] Staged-phalloplasty study,
+  Transgender Health 2024: 59% in both arms needed at
+  least one more operation; mean 3.1–4.6 total
+  interventions per patient.
+- [published study] Detroit surgical-site-infection
+  series, Surgical Infections 2014: 87% of
+  female-to-male patients had a surgical site
+  infection at least once; mean 11.8 operative
+  encounters per patient.
+
+GENDER MASTECTOMY, LONG-TERM
+- [published study] Wilson 2018, Annals of Plastic
+  Surgery, 2,138 breasts: 6.0% acute reoperation for
+  hematoma; 26.5% secondary operations.
+- [published study] Bustos 2021, Annals of
+  Translational Medicine: nipple necrosis 0–11.1%
+  across studies; up to 13.6% needed nipple-areola
+  revision.
+- [published study] Hematoma review 2022: hematoma
+  rates 0–31.2% across the literature.
+- [published study] Loughran 2024, Microsurgery: even
+  with nerve allograft, 41% of nipples at under one
+  year lacked protective sensation.
+
+BODY CONTOURING AFTER MASSIVE WEIGHT LOSS
+- [published study] Marouf & Mortada 2021, Aesthetic
+  Plastic Surgery, 25 studies: overall weighted
+  complication rate 31.5%; seroma 12.7–13.9%.
+- [published study] Hasanbegovic & Sørensen 2014:
+  post-bariatric complication risk RR 1.60 (up to
+  RR 1.87 limited to single procedures).
+- [published study] Marchica 2023: 49.8% overall
+  complications; revision surgery 25.8%.
+- [published study] Chatel 2016: persistent pain in
+  21% of body-contouring patients; 71% of those cases
+  neuropathic. (Also returned independently by the
+  Gemini leg — LEG 1C.)
+- [published study] Presman 2015: abnormal abdominal
+  sensation in 81% of patients.
+- [published study] Ducic 2014: permanent nerve injury
+  1.02%.
+
+HORMONES / BLOCKERS — LONG-TERM ITEMS NOT IN THE
+BASELINE
+- [published study] van der Loos 2023, JAMA
+  Pediatrics, ~15-year follow-up: in the
+  male-assigned-at-birth group, lumbar spine BMD
+  z-score −1.34, with no catch-up despite at least
+  9 years of estrogen.
+- [published study] Schagen 2020, JCEM, and
+  Tienforti 2026, JAMA Pediatrics meta-analysis:
+  corroborate partial / non-recovery of bone density.
+- [published study] van Zijverden 2024, European
+  Journal of Endocrinology: "40% higher risk of CVD."
+- [published study] Nota 2019, Circulation: venous
+  thromboembolism in transwomen, SIR 5.52 vs cis
+  women.
+- [published study] de Nie 2022, Human Reproduction
+  (PMID 34791270), 214 specimens: mature sperm in
+  only 4.7%, all in Tanner stage 4+ starters; none of
+  the early-puberty starters.
+- [published study] Baxendale 2024, Acta Paediatrica:
+  "There is no evidence that cognitive effects are
+  fully reversible following discontinuation of
+  treatment."
+
+LEG 2A — NOT FOUND (searched, not located)
+- Long-term regret after post-bariatric body
+  contouring: no primary study found. (One secondary
+  "33% regret" claim was unverifiable — flagged
+  DO NOT USE by the research pass.)
+- Bone-density recovery after stopping blockers
+  WITHOUT proceeding to cross-sex hormones: no direct
+  study; all bone data follow the blocker-to-hormone
+  pathway.
+- Phalloplasty chronic infection as a standalone
+  long-term rate, distinct from prosthesis infection
+  and the infection series above.
+- A quantified IQ decline measured in a trans
+  adolescent cohort with baseline and follow-up:
+  Baxendale states no such human study exists.
+
+LEG 2A CAVEATS (from the research pass): Kozato 2021
+is a conference abstract; ZSI implant figures and one
+2026 dilation study are secondary/partial — verify
+before use; one 2026 postbariatric meta-analysis's
+pooled figure is internally inconsistent, so only its
+component rates are usable.
+
+----- LEG 2B: THE VIDEO STORY — IDENTIFIED -----
+
+Ricky's description (from his telling, December 22,
+2026): a man who was skinny, ate a ton and got fat
+making videos, lost all the weight, had surgery to
+remove the excess skin, and was left in crippling
+pain from a pinched nerve — sleeping maybe two hours
+a night; a second surgery helped slightly; pain still
+flares; current state unknown to Ricky.
+
+FINDING: STRONG MATCH — [named reporting]
+Nikocado Avocado, real name Nicholas Perry
+(b. May 19, 1992), mukbang YouTuber.
+Five of the six specifics in Ricky's description are
+confirmed exactly in named reporting:
+
+1. Deliberate gain for videos: started lean (about
+   158 lb, a vegan creator) and reached 411 lb making
+   mukbang videos. His own words to the Daily Mail:
+   "I am going to keep shoving food in my face,
+   getting as fat as I possibly can until I'm 30, and
+   then… I'm going to do a secret weight loss journey
+   and shock the internet." He calls it a "social
+   experiment."
+2. Lost all the weight: secretly lost 250+ lb over
+   about two years (411 → 158 lb) while uploading
+   pre-recorded videos; revealed September 6, 2024 in
+   his video "Two Steps Ahead."
+3. Skin-removal surgery: January 2025 facelift
+   (People); February 2025 body lifts removing at
+   least 10 lb of excess skin (NBC News); first
+   vertical torsoplasty winter 2025; second vertical
+   torsoplasty September 2026 (about 2 lb more skin).
+4. Pinched nerve / crippling pain: after the
+   September 2026 surgery, an armpit complication
+   caused suspected nerve compression — numbness and
+   severe shooting pain in his left thumb and index
+   finger. His words: "I'm living a f**king
+   nightmare… The amount of pain I'm in 24/7 is
+   unbearable"; later, "It feels like I'm being burned
+   alive every day nonstop."
+5. Sleep: exact match. His Facebook post, quoted by
+   Dexerto and LADbible: "I can't sleep more than 1-2
+   hours at a time."
+
+ONE DETAIL DIFFERS FROM RICKY'S RECOLLECTION —
+flagged, not smoothed over: Ricky remembered a second
+surgery that "helped slightly." Perry did have a
+further operation — an emergency decompression /
+revision about 3.5 weeks after the torsoplasty
+(sutures, scar tissue, fluid, and a small vein that
+may have been pressing on the nerve were removed) —
+but November 2026 reporting says it FAILED to give
+significant relief, in his words: "I'm in the same
+amount of pain today, TWO WEEKS after the revision
+surgery as I was in for the entire month after the
+original surgery." No December 2026 improvement
+update was found. Latest status (Dexerto, November
+27, 2026): his neurologist gave him a 50/50 chance
+the pain is permanent; he cannot hold his violin or
+do everyday tasks.
+Label note: the nerve injury is Perry's own reporting
+via Facebook/YouTube, relayed by outlets — not
+independently confirmed by a medical source.
+
+Sources:
+- Dexerto, Nov 16, 2026:
+  https://www.dexerto.com/youtube/nikocado-avocado-claims-hes-in-24-7-pain-after-surgery-complication-caused-nerve-damage-3428773/
+- Dexerto, Nov 27, 2026:
+  https://www.dexerto.com/youtube/nikocado-avocado-fears-lifelong-pain-after-surgery-leaves-him-feeling-burned-alive-3431853/
+- People, Nov 24, 2026:
+  https://people.com/nikocado-avocado-reveals-plastic-surgery-complications-after-weight-loss-12277169
+- LADbible, Nov 19, 2026:
+  https://www.ladbible.com/entertainment/nikocado-avocado-weight-loss-update-101170-20261119
+- Wikipedia (career, loss, 2025 surgeries; citing
+  People and NBC News):
+  https://en.wikipedia.org/wiki/Nikocado_Avocado
+
+=====================================================
+CROSS-LEG NOTES
+- Duplicates with the existing baseline (already held,
+  not new): the Wang phalloplasty 76.5% figure
+  (Perplexity and Grok both returned it); the Varian
+  verdict (Gemini, Grok, ChatGPT — already in the
+  baseline via the January 30, 2026 verdict).
+- Same item found by two legs independently: Chatel
+  2016 chronic-pain-after-contouring (LEG 1C Gemini
+  and LEG 2A); Manrique 2021 vaginoplasty meta-analysis
+  (LEG 1B ChatGPT and LEG 1D Grok); the 2014
+  abdominoplasty nerve-injury review with permanent
+  nerve injury 1.02% (LEG 1B ChatGPT; Ducic 2014 in
+  LEG 2A is the same research line).
+- What this record adds that the baseline did not
+  have: long-term (>5-year) vaginoplasty cohorts;
+  dilation burden measured in time and symptoms
+  (ChatGPT LEG 1B, the 2026 longitudinal study:
+  2.4 sessions/day, 38.3 minutes average, 71%
+  tightness, 65% pain during the dilation period);
+  canal loss from non-adherence (Gaither 2026);
+  phalloplasty revision-surgery rates (Veerman 2020:
+  73%); body-contouring chronic neuropathic pain
+  (Chatel 2016: 21%, 71% neuropathic) and permanent
+  nerve injury rates; the FDA breast-implant record
+  including BIA-ALCL (LEG 1B); BBL mortality data
+  (LEG 1C/1A); and the identified Perry case (LEG 2B),
+  which is the documented, named version of the story
+  Ricky told from memory — with the one detail his
+  memory had kinder than the reporting.
+
+STATE OF THE ROUND, December 22, 2026: LEG 1 landed
+4 of 7 (Perplexity, ChatGPT, Gemini, Grok); Claude and
+Copilot DEFERRED with entries in
+ai-check-pending-legs.txt; Luci asked, answer not yet
+collected after five screenshot sweeps. LEG 2 complete
+both parts. Nothing in this file has been applied to
+the blog draft; every LEG 1 figure awaits backtrack
+before use, per the sourcing rule.
