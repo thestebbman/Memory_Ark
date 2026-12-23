@@ -1,0 +1,54 @@
+https://www.wwlp.com/news/massachusetts/state-fiscal-system-taken-down-after-cybersecurity-incident/?utm_campaign=snd-autopilot&fbclid=IwY2xjawWNG-ZleHRuA2FlbQIxMABwZG9mBWJyaWQRMW1oWllabXQ2ZFFzTlFaUTJzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEffuDkTYr2J8fkw1uOFTWNxjLOO3h736E8b8cLPYmh_kZMTh9-dHPXOWkRMmk_aem_8TmhFwO0C6y8zh61eNWhUA
+
+
+
+
+Massachusetts
+State fiscal system taken down after ‘cybersecurity incident’
+by: Sam Drysdale
+
+Posted: Dec 14, 2026 / 01:46 PM EST
+
+Updated: Dec 14, 2026 / 01:46 PM EST
+
+System has been unavailable since Wednesday but platform provider CGI working to restore services
+
+SHARE
+BOSTON (SHNS) – Officials are hoping to restore access Monday to the state’s financial and accounting system after a suspected “cybersecurity incident” prompted its Canadian-based provider to take the platform offline, disrupting access for agencies across state government.
+
+Michael Sangalang, a spokesperson for the Office of the Comptroller, said Monday the office hoped to have Mosaic, the state’s financial management system, back online for state departments sometime during the day.
+
+The system has been unavailable since Wednesday, Dec. 9, after CGI, the Montreal-based information technology company that provides the platform, detected “suspicious activity” and took its hosted systems offline as a precaution.
+
+CGI Advantage, the company’s financial management software, is used by governments in multiple states. Massachusetts operates its own version, called Mosaic, which is used by all state agencies to manage financial and accounting operations.
+
+
+In a statement, CGI spokesperson Steve Bosic said the company was investigating a “cybersecurity incident” affecting certain CGI Advantage clients in the United States.
+
+“We have taken steps to contain the incident, and are working to investigate and restore services,” Bosic said.
+
+
+The comptroller’s office said Sunday that CGI had been working to restore its systems since taking them offline and that the office was coordinating with the Executive Office of Technology, Safety and Security to monitor the recovery.
+
+Officials have been working to minimize disruptions to vendors and other recipients of state payments, while ensuring transactions are processed accurately and securely as systems come back online. State payroll has not been affected, according to the comptroller’s office.
+
+The office and technology officials are also working with CGI to assess whether the incident posed any threat to data security. The investigation remains ongoing, and officials have not publicly confirmed that Massachusetts information was accessed or compromised.
+
+The CGI disruption comes amid a separate wave of cyberattacks targeting state unemployment insurance systems around the country. At least 17 states were reportedly targeted, with several taking unemployment websites offline as officials responded to suspicious activity involving claims and changes to account information.
+
+
+The U.S. Department of Labor and its Office of Inspector General announced Friday that they were coordinating with state workforce agencies and federal law enforcement. The inspector general is leading an active criminal investigation into the incidents. Officials have raised concerns about fraudulent claims filed in the names of deceased people and unusual changes to claimants’ email addresses and banking information.
+
+Massachusetts officials say the unemployment disruptions have not affected the state.
+
+“Based on available information, Massachusetts is not affected. However, we are aware of the situation and are actively monitoring,” said Matt Kitsos, a spokesperson for the Executive Office of Labor.
+
+The Massachusetts unemployment insurance system does not run on the CGI platform involved in the Mosaic outage, according to Sangalang. 
+
+The restoration of Mosaic would allow state agencies to resume normal access to a central system for managing financial transactions, and the comptroller’s office has said it will continue taking steps to ensure payments are handled securely as service returns.
+
+Gov. Maura Healey on Monday signed an executive order creating a Massachusetts Cybersecurity Resilience Task Force, citing a need to counter “increasingly sophisticated cyberattacks targeting government agencies and critical infrastructure around the country.” Healey also knocked the federal government for cybsecurity budget cuts and layoffs.
+
+Massachusetts already has an Executive Office of Technology Services and Security and the new task for will be housed in that secretariat and co-chaired by TSS Secretary Jason Snyder and Colby Cousins. Recommendations are due in May.
+
+Copyright 2026 Nexstar Media Inc. All rights reserved. This material may not be published, broadcast, rewritten, or redistributed.
