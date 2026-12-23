@@ -1,0 +1,15 @@
+No link — the post text was pasted by Ricky Stebbins in chat, December 22, 2026. (The post summarizes Yle's December 5, 2026 MOT investigation; the sources it lists are printed at the end of the text below.)
+
+News-summary post about Yle's Nvidia-to-Russia investigation (poster not named in the paste).
+
+Finland's Yle found that more than 300 companies helped send about $110 million worth of Nvidia chips to Russia despite sanctions.
+The investigation, based on customs records since February 2022, traced shipments through intermediaries in countries including China, the United Arab Emirates, Thailand and Serbia. According to Yle, most of the companies shipped only once, and nearly 80 of them were later placed on United States or European Union sanctions lists.
+That route matters because Ukrainian President Volodymyr Zelenskyy has said Nvidia chips were found in autonomous Russian drones, and Ukrainian officials have also reported Nvidia parts in other Russian tools. Nvidia has said it stopped selling to Russia in 2022, and the reporting does not say the company shipped the products directly.
+What we're watching: whether American and European authorities now move against more of the intermediaries named in the customs records. We will also watch for any response from Nvidia and for signs that export controls are catching one-time shippers before goods move, not only after they arrive. The next test is whether this network gets smaller or simply finds new names.
+Sources:
+Computing: Nvidia chips found in Russian tools despite sanctions
+Yle: Russia bought over 100 million euros of Nvidia gear via more than 300 middlemen
+Mezha: At least 300 companies supplied Russia with $108 million worth of NVIDIA chips despite sanctions
+TechTimes: Yle finds 300-plus middlemen shipped Nvidia parts to Russia, most sit on no US or EU sanctions list
+
+Traitor's check: foreign-press-lane-20261222.txt
