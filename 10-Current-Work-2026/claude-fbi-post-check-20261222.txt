@@ -1,0 +1,161 @@
+CHECK — "HE TOLD CLAUDE HE WANTED TO KILL JEWS.
+CLAUDE TOLD THE FBI." (Facebook post)
+Checked December 22, 2026, at Ricky Stebbins's
+direction: his own check first, then the other AIs
+asked what they can find (burst fired the same night;
+legs filed separately as they land).
+
+THE POST AS SHARED
+- Shared by Ricky Stebbins into his Messenger thread
+  with Traitor, Dec 22, 2026, 8:13 PM EST.
+- Original: "Aditya Ai Automation," posted in the
+  Facebook group "Claude Community," labeled "AI
+  content," public group; shown as posted ~4 hours
+  before it was read (evening of Dec 22, 2026).
+- Link: https://www.facebook.com/groups/claudecommunity/permalink/1229214599619203/
+- Post text: "An AI chatbot may have just prevented a
+  mass tragedy.... A 25-year-old Texas man was
+  reportedly arrested after expressing intentions to
+  kill Jews at a local synagogue during a conversation
+  with Claude AI. Anthropic flagged the conversation,
+  suspended his account, and alerted the FBI." It then
+  asks whether every AI company should be required to
+  report credible threats, and where the privacy line
+  sits.
+- Image text: "He told Claude he wanted to kill Jews.
+  Claude told the FBI."
+
+TRAITOR'S CHECK (web, Dec 22, 2026 evening)
+VERDICT: THE EVENT IS REAL AND DOCUMENTED. The viral
+packaging compresses one thing: who did the reporting.
+
+REPORTED (Texas Public Radio, Dec 11, 2026, from an
+arrest affidavit obtained by the San Antonio
+Express-News; carried by the Jerusalem Post, Christian
+Century, and others):
+- Anthony Daniel Salinas, 25, of San Antonio, Texas.
+- On Wednesday, December 9, 2026, Salinas allegedly
+  wrote in a Claude chat that he would "slaughter
+  every Jew" he saw at his local synagogue, and then
+  claimed: "I'm outside the front doors with my gun."
+  (Affidavit as reported.)
+- Anthropic banned the account and reported the
+  messages to the FBI's National Threat Operations
+  Center. The FBI passed them to the Southwest Texas
+  Fusion Center (run by San Antonio PD). Police
+  identified Salinas through the account name, email,
+  and IP address, per the affidavit.
+- Arrested the next day (Thursday; coverage splits
+  between Dec 10 and Dec 11 as the arrest date — TPR's
+  report is dated Dec 11) on a third-degree felony
+  charge of making a terroristic threat. Bexar County
+  records as reported: released on $60,000 bond, full
+  house arrest, GPS monitoring, firearms ban.
+  Pre-indictment hearing May 17, 2027.
+- THE CHARGE IS AN ALLEGATION, NOT A CONVICTION.
+- The Jewish Federation of San Antonio was alerted and
+  notified congregations; the Federation clarified no
+  specific synagogue was named in the threat. Temple
+  Beth-El, nearest Salinas's home, raised security.
+- Anthropic, quoted in the coverage: "We banned this
+  account, consistent with our standard practice, and
+  referred the case to law enforcement." Anthropic
+  also told TPR Claude is trained to refuse requests
+  involving planning or incitement of violence and
+  that its automated safety systems are designed to
+  detect and block such exchanges.
+
+THE COMPRESSION IN THE POST
+- The post's text says "Anthropic flagged the
+  conversation, suspended his account, and alerted
+  the FBI" — that matches the record.
+- The image line "Claude told the FBI" compresses it:
+  on the record, Anthropic — the company, its
+  automated safety systems and staff — made the
+  report. No source found says the chatbot itself
+  decided to contact anyone. (A Dec 2026 analysis at
+  techstackups.com, working from police records and
+  affidavits, makes the same point across all the
+  2026 cases.)
+
+NOT A ONE-OFF (reported)
+- August 2026: Nathaniel Michael Carrasco, 22, also
+  San Antonio, arrested after allegedly telling a
+  Claude chatbot he planned to shoot children at an
+  elementary school (TPR, via the December coverage).
+- San Francisco Standard, Dec 8, 2026: police records
+  show Anthropic reported threats to SFPD at least
+  nine times in 2026, most of them threats against
+  Anthropic itself or its staff, with identifying
+  details provided.
+- Anthropic's privacy policy allows sharing personal
+  information with law enforcement on a good-faith
+  belief it is reasonably necessary to prevent serious
+  harm; the policy version carrying the disclosure
+  provision took effect December 10, 2026 — after the
+  reported referral, so which terms governed the
+  account is not established by the policy date alone.
+
+WHAT IS NOT ESTABLISHED
+- No DOJ or FBI press release on the Salinas case was
+  found in this check; the record rests on the arrest
+  affidavit as reported by the Express-News/TPR and
+  Bexar County court records as cited. The affidavit
+  itself has not been read firsthand here.
+- Arrest date split (Dec 10 vs Dec 11) unresolved in
+  the coverage read.
+
+=====================================================================
+CHECKER ROUND — December 22, 2026, evening (burst fired
+~8:17-8:21 PM EST, Pi lane; ask at
+claude-fbi-checker-ask-20261222.txt)
+=====================================================================
+LANDED — five legs, all agreeing with the verdict above:
+- Perplexity: case real; Anthropic the company made the
+  report; the post compresses that and omits the charge,
+  the $60,000 bond, and the house-arrest release. Found
+  no Anthropic statement or primary documents itself and
+  said so.
+- ChatGPT: real, multiple named outlets; Anthropic
+  reported, not Claude acting alone; sharpest catch of
+  the round — "prevented a mass tragedy" is a
+  counterfactual the reporting does not establish.
+  SESSION CAVEAT (in its file header): the ask landed as
+  a follow-up inside ChatGPT's FAA-round conversation,
+  not a clean new conversation; the answer is complete
+  and filed whole.
+- Claude: core story real; the image line "Claude told
+  the FBI" is wrong — Anthropic made the report. Claude
+  flagged itself as an interested party (Anthropic's own
+  model) and noted it never saw the affidavit or docket.
+- Gemini: case real; company reported, chatbot did not
+  contact anyone; the post's "suspended his account"
+  wording is thinner in the reporting than the post
+  makes it sound. (Gemini's sources shorten the name to
+  "Daniel Salinas"; the affidavit reporting gives
+  Anthony Daniel Salinas.)
+- Grok: core story real, resting on the arrest
+  affidavit; company process, not the chatbot; a
+  pattern of referrals, not a one-off.
+DEFERRED: Copilot (Pi "Authentication required" modal,
+no return time; no vote). Logged in
+ai-check-pending-legs.txt.
+ASKED, NOT YET ANSWERED: Luci (Discord, Dec 22, 8:21 PM,
+ask attached as a file; sweeps through 8:36 PM show no
+answer yet). Leg file: ai-check-claude-fbi-luci-20261222.txt.
+Round verdict stands: EVENT REAL; PACKAGING COMPRESSED
+(the chatbot-decides framing, and the unprovable
+"prevented" headline).
+
+UPDATE — December 22, 2026, ~9:00 PM EST: COPILOT LANDED.
+Copilot's leg was first deferred behind the Pi's
+"Authentication required" modal. Ricky corrected the
+record (Dec 22, 2026): the modal is one click
+("Continue"), no captcha, no login. Clicked ~8:42 PM;
+leg submitted ~8:43 PM, collected ~8:46 PM. Full text:
+ai-check-claude-fbi-copilot-20261222.txt. Copilot's
+verdict, its own closing line: "True event. Misleading
+shorthand. Unproven prevention claim. Documented wider
+pattern." — in line with the round. Round state: SIX of
+seven legs landed, all agreeing; Luci asked 8:21 PM,
+not yet answered.
