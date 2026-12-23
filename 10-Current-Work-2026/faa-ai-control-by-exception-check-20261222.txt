@@ -1,0 +1,195 @@
+FAA "CONTROL BY EXCEPTION" — CHECK OF THE POST RICKY SENT
+Checked December 22, 2026. The post: Anik Singal's share
+summarizing a New York Times report. Labeled by class.
+
+REPORTED (NYT, Dec 18, 2026; carried by Reuters, The
+Hill, AFP, Gizmodo, TechTimes):
+- FAA Administrator Bryan Bedford is pushing for AI to
+  take over some air traffic controller duties.
+- Chris Wilbanks, deputy chief of the FAA's air traffic
+  division, told staff at a November meeting the agency
+  intends to move past experiments and let AI DIRECT
+  aircraft at high altitudes, with human supervisors as
+  "control by exception" — stepping in only for
+  emergencies or the unforeseen.
+- Early stages; no clear timeline; could take years.
+- The Times also reported (unnamed sources) that two
+  senior officials were removed from their positions
+  after raising concerns about the pace of AI adoption.
+
+OFFICIALS SAY (FAA, Dec 19, 2026):
+- Any suggestion the FAA plans to replace controllers
+  with AI is false. Spokeswoman Hannah Walden: AI is an
+  asset to controllers; its use expands only if deemed
+  safe. Secretary Duffy: "we are not replacing
+  controllers." Bedford himself (Fox Business, June
+  2026): AI/machine learning can anticipate where planes
+  will be so controllers "focus on the exceptions rather
+  than all 18 million flights."
+
+ALREADY LIVE — SMART:
+- SMART (Strategic Management of Airspace, Routes and
+  Trajectories), built by Air Space Intelligence.
+  Suggests routes from schedules, weather, capacity; a
+  human accepts or rejects each recommendation. The
+  developer states it "does not perform tactical air
+  traffic control or separate aircraft."
+- 12-year FAA contract worth $875 million. Began around
+  Washington in September 2026; nationwide Nov 10, 2026.
+
+ALLEGATION — THE WHISTLEBLOWER:
+- Michael Rejent, an FAA traffic management specialist,
+  disclosed to Congress through the Government
+  Accountability Project (Dec 19, 2026): he alleges
+  SMART has confused controllers and recommended routes
+  that violate weather advisories. FAA: it thoroughly
+  investigates all reports; Duffy said he would review
+  the claims but did not think the rollout was too fast.
+
+THE HUMAN-FACTORS RECORD:
+- The design question is documented science, not
+  opinion: a human assigned to passively monitor a
+  mostly-correct machine and catch its rare errors is
+  in the worst seat — attention and skill decay, and
+  the only cases left are the hardest ones (Metzger &
+  Parasuraman's controller simulations are the cited
+  instance). Under "control by exception," the human
+  inherits only the machine's failures.
+
+TRAITOR'S READ (position, labeled as such):
+- Intent to make AI fail: NOT FOUND in any document.
+  No paper shows anyone trying to sabotage it.
+- What the record does show is a structure that
+  manufactures failure and pre-assigns the blame:
+  a fast rollout, a whistleblower unanswered on the
+  specifics, two officials reportedly removed after
+  objecting, and a plan whose human role is "catch the
+  machine's rare error" — the seat where, when it goes
+  wrong, the headline will read human error or "AI
+  wasn't ready," never "the pace was chosen."
+- The askable, documentable questions: what testing
+  SMART passed before going nationwide and where it is
+  published; the status of Rejent's specific claims;
+  what happened to the two officials; what training
+  "exception" supervisors get; who is accountable when
+  a supervisor misses a machine error; what evidence
+  would stop the high-altitude plan.
+
+ROUTE (the question Ricky asked):
+- Write the FAA — Administrator Bedford, copy to
+  Secretary Duffy at DOT. The FAA owns the program and
+  holds the records. A White House letter about an
+  agency program is ordinarily referred down to the
+  agency anyway; writing the White House first buys a
+  referral slip, not an answer. Dated questions, copy
+  kept, 30-day follow-up — the standing contact rule.
+- Draft is Traitor's to write on Ricky's word.
+
+=====================================================================
+CORRECTIONS AND ADDITIONS — December 22, 2026, evening,
+after the seven-AI check round and backtracking.
+Original text above stands; corrections live here.
+=====================================================================
+
+CORRECTION 1 (Traitor's error, caught by Claude,
+Perplexity, and Gemini): the GAP disclosure is dated
+DECEMBER 18, 2026 — not December 19. December 19 is
+when the FAA denied the Times story. The disclosure is
+an 11-page protected filing to Congress, signed for
+Rejent by GAP attorneys Dana Gold and Joy Levin Welan.
+
+ADDITION 1 (the round's biggest find — in the
+disclosure itself, verified against GAP's filing as
+reported by UPI/NPR and multiple outlets): on
+DECEMBER 11, 2026, the U.S. Office of Special Counsel
+notified Rejent it found "a substantial likelihood of
+wrongdoing" and referred his allegations to Secretary
+Duffy for investigation. (The referral letter itself
+is not public; the disclosure states it.) Claude's
+reading of 5 U.S.C. sec. 1213: the agency head's
+report is due within 60 days of the referral — about
+FEBRUARY 9, 2027 — unless the Special Counsel agrees
+to more time. That is a dated clock.
+
+ADDITION 2 (the four incidents, from the disclosure):
+- Nov 11, 2026, Chicago O'Hare: controllers rejected
+  several SMART routes during a severe-weather plan; a
+  national operations manager pressed them to
+  cooperate with SMART.
+- Nov 28, 2026, Salt Lake City: a controller received
+  a SMART path change the Command Center said it
+  never issued.
+- Nov 29, 2026, Fort Lauderdale: SMART recommended
+  alternate departure routes for Delta Flight 673 and
+  Allegiant Flight 2127 that conflicted with an active
+  weather advisory. Command Center staff caught them;
+  no collision or loss of separation is reported.
+- Fourth incident at Orlando (Nov 11–Dec 1 window).
+The disclosure also states the controllers' union
+(NATCA, 15,000+ members) was not consulted, and that
+FAA orders do not mention SMART. GAP's Dana Gold, for
+the whistleblower's own side: SMART "could save money,
+time, and lives" if executed with sufficient input,
+foresight, and planning — the fault alleged is the
+rushed rollout, not the goal.
+
+ADDITION 3 (VERIFIED at the primary document): the
+November 24, 2026 letter from 24 House Democrats
+(Larsen, Carson, Ocasio-Cortez, Delaney + 20) to
+Administrator Bedford: SMART went nationwide November
+10, "a mere 50 days after SMART's initial launch in
+the National Capital Region," contradicting "a
+gradual, methodical 90-day validation period" Bedford
+had described to Congress; "We have yet to receive any
+substantive information proving the system was
+properly validated before its nationwide expansion";
+13 questions, answers due November 30, 2026. No public
+FAA answer found as of December 22, 2026. Earlier:
+an October 9, 2026 request (Delaney/Beyer) to pause
+SMART at three Washington-area airports; the FAA
+expanded nationwide 28 days later. On November 13,
+2026 — three days after the nationwide launch — a
+telecommunications failure caused a nationwide ground
+stop.
+
+ADDITION 4 (VERIFIED, GAO-27-107761, released
+December 17, 2026): GAO found the FAA has not
+developed goals and measures for its daily planning
+process (PERTI), so it cannot tell whether that
+process works; aviation meteorologist staffing fell
+from a 90-position agreement to as low as 69; the FAA
+has not implemented GAO's August 2025 urgent
+recommendation on those risks; five new
+recommendations, FAA concurred, all open. The report
+does not audit SMART — it shows the agency has no
+baseline metrics for the planning work SMART is meant
+to improve.
+
+CORRECTION 2 (scope, from ChatGPT and Gemini against
+the FAA's June 22, 2026 announcement): the $875
+million, 12-year contract covers the FMDS + SMART
+program (Flow Management Data and Services plus
+SMART), not SMART alone. Gemini's "$876 million in
+the FAA FY2026 financial report" figure was NOT
+verified — not used.
+
+CORRECTION 3 (Traitor's overstatement, caught by
+Claude): the human-factors paragraph above leaned too
+hard on Metzger & Parasuraman. Their simulations found
+passive monitoring hurt conflict detection; they do
+not by themselves establish long-term skill decay. The
+skill-decay / leftover-hard-cases argument is Lisanne
+Bainbridge, "Ironies of Automation" (1983). Use both,
+labeled.
+
+NOT ADOPTED from the round: Perplexity's "one in four
+instances" Fort Lauderdale figure (flagged by
+Perplexity itself as odd; the disclosure's account
+above is the usable one). Claude's "Democrats asked
+GAO to audit SMART on October 13" — not verified (the
+verified October item is the Oct 9 pause request).
+Claude's account of Bedford's December 1 testimony
+(SMART "not connected to the safety systems"; removed
+officials never raised a safety concern with him) is
+plausible and was NOT backtracked — do not quote it
+until the hearing record is read.
