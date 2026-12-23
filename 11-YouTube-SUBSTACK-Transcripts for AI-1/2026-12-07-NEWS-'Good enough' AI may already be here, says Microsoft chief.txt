@@ -1,0 +1,341 @@
+https://tech.yahoo.com/ai/copilot/articles/good-enough-ai-may-already-162124089.html
+
+
+
+
+Tech
+AI
+Copilot
+'Good enough' AI may already be here, says Microsoft chief
+
+Windows Central
+
+Follow
+Cale Hunt
+Add to Preferred Sources
+
+Mon, December 7, 2026 at 11:21 AM EST
+When you buy through links on our articles, Future and its syndication partners may earn a commission.
+
+Microsoft CEO Satya Nadella gestures as he speaks during the World Economic Forum (WEF) annual meeting in Davos on January 20, 2026.
+In an essay titled "The Two Frontiers of Intelligence," Microsoft CEO Satya Nadella outlines what he sees as a new AI race that's just getting started. | Credit: Getty Images | FABRICE COFFRINI
+Microsoft CEO Satya Nadella recently published an essay titled "The Two Frontiers of Intelligence" on X, and it largely discusses the future of AI and how it's best implemented.
+
+Nadella splits the AI frontier into two categories: building intelligence and building with intelligence. He focuses on the latter frontier in the essay, calling it "the cost-to-outcome frontier" that handles "what we can achieve with [AI] and at what cost."
+
+The objective is not to maximize the intelligence brought to bear on every task, but to match the right level of intelligence and effort to each task, so that we create the most economic value relative to cost. In other words, the question is not how much intelligence we can bring to a task, but how much intelligence the task is worth.
+
+Satya Nadella, Microsoft CEO
+
+Citing economist George Stigler's 1961 framework for information economics, Nadella notes that AI's returns are severely diminished when the improper level of intelligence is used to seek information. He is essentially saying that the real question shouldn't be how intelligent AI can get, but how much intelligence any given task is actually worth.
+
+
+Where Microsoft’s AI strategy leads next
+Everyday office tasks may not require the most advanced artificial intelligence models currently being developed. View more
+
+Can Windows 11 run AI without Copilot+?
+What changed in Microsoft Copilot?
+Why did Microsoft remove Mico?
+What is Microsoft's Copilot super app?
+Is AI already good enough for most people?
+Copilot Tasks
+Satya Nadella argues that AI is already intelligent enough to handle a lot of everyday office tasks. | Credit: Future
+Nadella notes that "we've become so focused on making LLMs more capable that it's easy to overlook the fact that many economically valuable tasks don't require open-ended, general intelligence."
+
+Expanding that line of thought, he also makes a point that AI is already good enough for a lot of everyday tasks:
+
+In fact, for much of our everyday office work, the models are already plenty capable. You don't need a model that can solve the Navier-Stokes equation or prove the Riemann hypothesis to automate a routine workflow!
+
+Satya Nadella, Microsoft CEO
+
+To me, this puts the entire AI industry in a bit of an awkward spot. Yes, Nadella explains that the first frontier (building cutting-edge AI models) is still important because it allows the second frontier (how to best use that intelligence in an economical manner) a chance to flourish. That makes sense.
+
+But when those cutting-edge models are already causing a lot of grief in terms of tech markets, cybersecurity, water consumption, and actual human existence, is it really worth spending billions of dollars to create smarter versions?
+
+That's a tough question, and I'd love to hear your opinion in the comments section below.
+
+Microsoft's core AI vision is conveniently agnostic
+Microsoft CEO Satya Nadella on a Microsoft Copilot background
+Microsoft Copilot provides access to multiple LLMs at multiple levels of intelligence. | Credit: Dimas Ardian/Bloomberg via Getty Images
+Microsoft is a company that has a lot to lose if the AI bubble ever pops, and as I mentioned, Nadella's essay doesn't argue against developing AI at the frontier.
+
+Instead, he argues that soon AI will become so powerful that access to its intelligence will no longer set you apart.
+
+He mentions Jevons paradox, noting that as intelligence gets cheaper, companies will actually use more of it on a wider range of problems, including those they couldn't previously afford to solve. What will set you (and your company) apart from others is how well that intelligence can be implemented.
+
+I'm in agreement with Nadella's dual-frontier vision, but this all seems rather convenient for a company that already lets you choose which LLM and level of intelligence you want within Copilot.
+
+Is Nadella indeed onto something here? Is the second frontier of AI already being explored within Copilot? Do you think there should be a cap on how intelligent AI can become? Is there already a natural ceiling we haven't yet hit? Let me know!
+
+Click to join us on r/WindowsCentral
+Join us on Reddit at r/WindowsCentral to share your insights and discuss our latest news, reviews, and more.
+
+
+
+
+Terms(opens in new tab) and Privacy Policy(opens in new tab)
+Privacy Dashboard(opens in new tab)
+About our ads
+
+View comments
+
+Up next
+Tech
+AI
+ChatGPT
+OpenAI researcher quits to work on making humans smarter
+
+The Independent
+
+Follow
+Anthony Cuthbertson
+Add to Preferred Sources
+1
+
+Mon, December 7, 2026 at 5:34 AM EST
+Anti-AI protesters outside of an OpenAI developers conference at Fort Mason on 29 September, 2026 in San Francisco, California (Getty Images)
+Anti-AI protesters outside of an OpenAI developers conference at Fort Mason on 29 September, 2026 in San Francisco, California (Getty Images)
+An OpenAI researcher has quit the company in order to focus on a new startup aimed at making humans more intelligent than artificial intelligence.
+
+Vie McCoy announced his departure from the ChatGPT creator in a lengthy post to X, saying that he would work full-time on his Coevolution project to improve human intelligence through technology.
+
+The decision comes amid growing unease about the pace of AI development, particularly the prospect of something known as recursive self-improvement (RSI), where AI systems are able to autonomously improve themselves.
+
+This outcome would theoretically allow AI to quickly overtake the cognitive abilities of humans, creating a new form of artificial superintelligence (ASI).
+
+McCoy claimed that humans need to make themselves smarter using neurotechnology – such as Elon Musk's brain-computer interface Neuralink – in order to make better decisions about RSI and AI development.
+
+"If we are going to build ASI, we should make ourselves superintelligent as well," he wrote. "We must grow together."
+
+McCoy's resignation note echoed previous warnings from industry figures, who claim that advanced AI poses a significant threat to humanity.
+
+OpenAI has seen a series of prominent departures from the firm's safety team, including RSI researcher Steven Adler, who said he was "pretty terrified" by the arrival of superintelligent machines.
+
+Former OpenAI and Anthropic researcher Jacob Coxon issued an even starker warning when he quit the Claude maker in September, claiming that AI "could kill us all by the end of the decade".
+
+AI researcher Jacob Coxon prepares to testify for a city council hearing in New York on 5 October, 2026 (AFP/Getty)
+AI researcher Jacob Coxon prepares to testify for a city council hearing in New York on 5 October, 2026 (AFP/Getty)
+McCoy was more measured in outlining his fears about the potential risks of ASI, though warned that humanity could become irrelevant if AI development continues without intervention.
+
+"It pains me to say this, but I suspect we are on track for permanent human disempowerment, and I started to get the feeling that my work was no longer helping to make this less likely," McCoy wrote.
+
+"This doesn't mean that I think the default case is mass extinction. Rather, I suspect our current trajectory is one that ends up with humans ruled over by machines."
+
+The researcher also called for leading AI labs to slow down the development of frontier models in order to avoid losing control of the technology.
+
+Both Anthropic and OpenAI recently revealed that they have held back the development of certain models following warnings from the US National Security Agency (NSA) about encryption.
+
+
+
+
+Terms(opens in new tab) and Privacy Policy(opens in new tab)
+Privacy Dashboard(opens in new tab)
+About our ads
+
+View comments
+(1)
+
+Up next
+Tech
+AI
+Copilot
+Microsoft Copilot can now build Windows apps without coding experience
+
+Windows Central
+
+Follow
+Sean Endicott
+Add to Preferred Sources
+
+Mon, December 7, 2026 at 3:25 PM EST
+When you buy through links on our articles, Future and its syndication partners may earn a commission.
+
+Copilot App on Windows 11.
+Credit: Windows Central
+You could already be an app developer and not even realize it. If you are a Windows Insider with the latest version of the Copilot app on Windows, you can create an app using natural language rather than code.
+
+At least, that's what Microsoft claims in its latest blog post. "No coding experience is needed, and if you do code, the code is one click away," is a bold promise, but an intriguing one. I'm eager to test Copilot's ability to create an app without having any coding experience.
+
+Windows Insiders in the United States and Canada can now try Copilot Code (Preview). Using the feature requires a personal Microsoft account with a Microsoft 365 Premium or Microsoft 365 Pro subscription.
+
+The concept of creating an app without code is not new. Just last week, I covered Microsoft CEO Satya Nadella using AI to build a task manager app. He didn't use the Copilot Code feature, but the concept is the same: AI takes natural language input and handles the technical work for you.
+
+The blog post announcing Copilot Code suggests a few prompts to help you get started:
+
+"Create a reading tracker with an Add book button and a list of books." 
+
+"Build a dashboard that tracks weekly spending by category." 
+
+"Create a website for a neighborhood event with a schedule and sign-up form." 
+
+"Write a script that sorts the files in my Downloads folder into a folder for each month." 
+
+Copilot Code also supports starting from attached files, such as spreadsheets, PDFs, documents, images, presentations, or CSV files, or opening an existing folder on your PC. For example, you could use a spreadsheet to create a quote calculator for your business.
+
+To use Copilot Code, make sure you have one of the required subscriptions and update the Copilot app to version 157.0.4341.60 or higher. Then, select Code in the tab switcher on the left side panel.
+
+The first time you open Copilot Code, the app will download about 300 MB of files.
+
+Copilot Code offers different modes that let you guide how your app is built, such as Plan, which shows you the approach Copilot Code will take before making any changes. You can also choose to have Copilot Code use a model from Anthropic, OpenAI, or leave it on Auto to switch models automatically.
+
+The promise of creating apps without coding is bold, and I'm curious to see how refined these projects will be. However, people who already know how to code can also use Copilot Code as a helper. I predict that is where the feature will truly thrive.
+
+Click to join us on r/WindowsCentral
+Join us on Reddit at r/WindowsCentral to share your insights and discuss our latest news, reviews, and more.
+
+
+
+Terms(opens in new tab) and Privacy Policy(opens in new tab)
+Privacy Dashboard(opens in new tab)
+About our ads
+
+View comments
+
+Up next
+Tech
+AI
+Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reports
+
+Reuters
+
+Follow
+Reuters
+Add to Preferred Sources
+
+Mon, December 7, 2026 at 12:31 PM EST
+The Adopt AI International Summit in Paris
+The logo of Nvidia is seen during the Adopt AI International Summit, a two-day conference on the adoption of artificial intelligence by businesses, at the Grand Palais in Paris, France, December 4, 2026. REUTERS/Benoit Tessier
+Dec 7 (Reuters) - Nvidia, Microsoft and OpenAI are forming a consortium ‌to help users exchange data between ‌different artificial intelligence agents, Bloomberg News reported ​on Monday.
+
+• The move comes as tech companies race to build AI agents that can carry out multi-step tasks, ‌but often ⁠work in isolation, with standards such as Anthropic's Model Context ⁠Protocol and Google's Agent2Agent emerging to help bridge them
+
+• The companies have ​issued a ​letter inviting ​others to join, ‌though AI software makers can improve compatibility through an application programming interface without joining, according to the report
+
+• Productivity startup Notion is also part of ‌the group, which is ​committing to expand ​support for ​new and existing standards that ‌let data and context ​be shared ​across agents, the report added
+
+• Nvidia, Microsoft, OpenAI and Notion did not ​immediately respond ‌to Reuters' requests for comment
+
+(Reporting ​by Prathik Jayaprakash in Bengaluru; Editing ​by Jonathan Ananda)
+
+
+Terms(opens in new tab) and Privacy Policy(opens in new tab)
+Privacy Dashboard(opens in new tab)
+About our ads
+
+View comments
+
+Up next
+Tech
+Computing
+Windows 27H2 takes shape as Xbox changes and Surface loses some of its spark
+
+Windows Central
+
+Follow
+Sean Endicott
+Add to Preferred Sources
+
+Mon, December 7, 2026 at 11:14 AM EST
+When you buy through links on our articles, Future and its syndication partners may earn a commission.
+
+Windows Central
+Windows 11 had a massive year and feels like it's turning a corner. New hardware launched this year as well, reinvigorating Windows 11's hardware landscape. But unlike years in the past, Surface is not at the forefront of Windows computing.
+
+Take a look at the biggest stories from last week. Surface is entirely absent. It's not just last week either. If you look back at the last few Windows Wraps or episodes of the Windows Central Podcast, you'll see a trend: Surface is not in the tech zeitgeist.
+
+Biggest News of the Week
+Satya Nadella presents on stage for RTX Spark and Microsoft in San Francisco
+As we approach the end of 2026, sites are sharing wrap-ups of the year. Apple set the tone by swinging for the fences with the MacBook Neo and iPhone Duo —the kind of bold hardware experiments that dominate headlines and spark debates. That used to be Microsoft's playbook.
+
+In the past, Microsoft captured the interest of tech enthusiasts with innovative devices that flip, detach, or create a unique way of interacting with a PC. Even if Surface sales paled in comparison to competing Apple hardware, Microsoft could stand on innovation.
+
+But in 2026, Microsoft doubled down on its efforts to make the Surface lineup basic. This year, we saw the official end of the Surface Hub. The Surface Go and Surface Laptop Go are also gone despite budget PCs being more important than ever.
+
+I used to look forward to Surface events as both a fan of tech and a journalist covering Microsoft. Now, I have basically no expectations for them.
+
+This was a strange year for Surface. Despite Microsoft launching 12 new Surface devices, it feels like a quiet year. Many of those devices are quite good, but they fail to capture headlines or people's attention.
+
+The Surface Laptop Ultra earned positive marks, though I'd argue there are better RTX Spark laptops (looking at you, ASUS ProArt P16). The latest Surface Pro and Surface Laptop are solid devices as well.
+
+But it all just feels so... bleh. So corporate. So devoid of passion.
+
+
+Microsoft doesn't seem excited about its own hardware anymore. It didn't bother to send out review units for several of its new PCs, and it didn't even hold its own event to announce the Surface Laptop Ultra, arguably the most important Surface of the year. A bunch of other devices were announced in a press release. Forget piggybacking on a different company's event; those Surface devices weren't on a stage.
+
+I used to look forward to Surface events as both a fan of tech and a journalist covering Microsoft. Now, I have basically no expectations for them. If Microsoft won't make a case for why its hardware is special, no one else will make it for them.
+
+Click to join us on r/WindowsCentral
+Join us on Reddit at r/WindowsCentral to share your insights and discuss our latest news, reviews, and more.
+
+
+
+
+Terms(opens in new tab) and Privacy Policy(opens in new tab)
+Privacy Dashboard(opens in new tab)
+About our ads
+
+View comments
+
+Up next
+Tech
+AI
+AI Deals
+The tokenomics trap: Why cheaper AI can cost you more
+
+TechRadar
+
+Follow
+Dan O’Connell
+Add to Preferred Sources
+
+Mon, December 7, 2026 at 5:38 AM EST
+When you buy through links on our articles, Future and its syndication partners may earn a commission.
+
+The letters AI in a box in the middle of a vast digital room divided by beams of line.
+Credit: Getty Images
+As businesses scale their use of AI tools, the economics become more complex. Tokenomics can give leaders visibility into how much AI they are consuming and what it costs, but consumption alone does not show whether that spending produced a successful outcome.
+
+Customer service makes that gap especially clear because the true cost of AI depends on what happens after it responds. A lower-cost AI model that gives the wrong answer, forces a customer to reach out again, or requires an employee to intervene can cost more than an initially higher-cost AI model that resolves the issue correctly the first time.
+
+As AI agents take on more responsibility, building a sustainable AI strategy will depend on how businesses match the right level of intelligence to the work, define successful outcomes, and orchestrate multiple AI agents and human expertise.
+
+The cheapest model can produce the most expensive outcome
+Growing AI usage brings greater pressure to control costs, making it tempting to route as much work as possible to the least-expensive model capable of handling the task. On paper, the economics seem straightforward. If two models can answer the same question, why pay more? The answer lies in what happens after the model responds.
+
+
+A less capable model might require multiple attempts, provide an incorrect answer, or escalate work that a stronger model could have handled independently. In customer service, those failures carry tangible downstream costs – customers come back with the same problem, resolution takes longer, and employees spend time correcting or completing work that was supposed to be automated.
+
+Those costs can add up quickly, particularly in complex B2B environments where the effort required to coordinate a customer resolution can far outweigh the time spent actually solving the problem. Finding the right people, gathering context across systems, and managing handoffs all consume resources before the underlying issue is even addressed.
+
+When AI adds to that coordination burden, the savings from a cheaper model can quickly disappear. When the AI is customer-facing, the calculation extends beyond operating costs to customer trust and retention. A frustrating experience can damage relationships and, at its worst, cost the business the customer altogether. The cheapest interaction, in other words, is not necessarily the cheapest resolution.
+
+Success is harder to measure than consumption
+Calculating that cost starts with defining what success looks like, and that can differ from business to business. In customer service, a closed conversation may look like a resolution on a dashboard even when the underlying problem remains unresolved or creates additional work down the line.
+
+Measures such as replies-to-resolution, repeat contacts, customer satisfaction, and appropriate human handoffs provide a clearer picture of whether AI actually accomplished what the business needed it to do.
+
+The standard should also reflect the work itself since different interactions warrant different levels of investment. A straightforward question asking for a tracking number carries different stakes than a complex billing dispute or an issue involving a high-value customer. The level of reasoning, investment, and human involvement should fluctuate accordingly.
+
+Businesses need to consider the complexity of the work, the value of the outcome, and the consequences of getting it wrong, then determine how much intelligence that work requires. Making those judgments across thousands of interactions is where the challenge shifts from measurement to execution, requiring businesses to coordinate when and how different AI agents, models, and people are brought into the work.
+
+Orchestration will become a competitive advantage
+Effective orchestration turns judgments into action by determining which AI agent, model, or person should handle each task, what context they need, and when responsibility should shift from one to another. That becomes more complicated as companies adopt specialized agents across teams.
+
+A customer issue might begin in Support, require action from Operations, and affect an Account Management or Success relationship, with different agents and employees involved along the way. Most businesses still lack the infrastructure to coordinate agents across systems and teams while maintaining context, ownership, and oversight. Those failures introduce costs that are easy to miss when measuring AI consumption alone.
+
+Getting that orchestration right gives businesses greater control over the economics of each outcome. It allows them to preserve context as work moves between agents, systems, and people, bring in greater reasoning or human expertise when the stakes justify the added cost, and avoid unnecessary spending caused by broken handoffs, duplicated work, or insufficient capabilities.
+
+As powerful AI models become more accessible, access to intelligence alone will become less of a differentiator. The advantage will increasingly come from how effectively businesses allocate and orchestrate intelligence across teams and workflows, balancing cost, quality, and outcomes.
+
+Customer service offers a blueprint for measuring what matters
+Customer service brings AI tradeoffs into focus, combining high volumes of repeatable work with interactions where accuracy, context, and judgment shape the outcome. Businesses can see whether a customer returned, whether work escalated, whether an employee had to intervene, and if the issue was fully resolved. That makes it possible to connect token costs with the additional work an AI interaction created or eliminated.
+
+As AI agents take on more work across other functions, leaders will need to apply the same rigor to understanding whether that work is delivering the outcomes they value and what it costs to achieve them. Companies that factor costs beyond tokens will be better positioned to make smarter decisions about where AI belongs, how much intelligence different work requires, and where human expertise remains central.
+
+The winners in AI economics will be the leaders that know where intelligence is worth paying for and can turn that investment into better outcomes for both the business and its customers.
+
+We've featured the best AI website builder.
+
+This article was produced as part of TechRadar Pro Perspectives, our channel to feature the best and brightest minds in the technology industry today.
+
+The views expressed here are those of the author and are not necessarily those of TechRadarPro or Future plc. If you are interested in contributing find out more here: https://www.techradar.com/pro/perspectives-how-to-submit

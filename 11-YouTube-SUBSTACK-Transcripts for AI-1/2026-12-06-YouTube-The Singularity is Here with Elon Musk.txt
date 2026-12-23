@@ -1,0 +1,910 @@
+https://www.youtube.com/watch?v=JtqP8AufO64
+
+
+
+Premiered Dec 6, 2026  #71 hyped
+Tim Pool sits down with Elon Musk to discuss the AI singularity, the end of traditional human labor, and the arrival of billions of humanoid robots. Elon predicts an unprecedented age of prosperity and “Universal Epic Income” within five to ten years. They also explore simulation theory, Neuralink, population collapse, colonizing Mars, and what Elon uncovered about government waste and fraud during his time with DOGE.
+Host:
+Tim Pool @Timcast (everywhere)
+
+Guest:
+Elon Musk – CEO of Tesla & SpaceX, Founder of xAI
+
+Elon Musk is an entrepreneur, engineer and technology executive behind some of the world’s most influential companies, including Tesla, SpaceX, xAI, Neuralink and The Boring Company. He co-founded PayPal before launching SpaceX in 2002 with the long-term goal of making humanity a multiplanetary species. In 2022, Musk acquired Twitter, later rebranding it as X, and in 2023 founded xAI, the artificial intelligence company behind Grok. In 2025, Musk spearheaded the Department of Government Efficiency (DOGE), an initiative aimed at reducing federal spending, waste and fraud. His work spans artificial intelligence, humanoid robotics, autonomous transportation, brain-computer interfaces and space exploration.
+
+Follow Elon Musk:
+X – https://x.com/elonmusk
+
+Tesla – https://tesla.com/
+SpaceX – https://spacex.com/
+xAI – https://x.ai/
+Neuralink –https://neuralink.com/
+
+
+
+
+Search transcript
+
+Chapter 1: Intro: Elon Musk and the threat of AI
+0:000 secondsI mean, I call it super intelligence the supersonic tsunami. It's like a giant wall of water moving faster than the speed of sound.
+0:088 secondsEvery time I try to think about the math equation of what AI does to society, the way I describe it is I see an abyss. I see a black hole.
+0:1616 secondsI've had super intelligent cyber psychosis probably like six times [music] this year. Like like even if you know it's coming, it's kind of like a punch in the face. There will be most
+0:2525 secondslikely billions of robots. AI will be orders of magnitude smarter than all humans combined.
+0:3030 secondsI think a lot of people saying we're in the singularity now. Yeah, we're in the singularity. Yeah.
+0:3939 secondsWelcome to the Tim P show, everybody. I'm sitting down today with Elon Musk. Hi.
+0:4444 secondsUh it's an honor to to get to talk to you about uh all the stuff's going on.
+0:4747 secondsMy my my big interest right now, what's causing me to be a bit frantic is AI.
+0:5252 secondsOkay. I I I Exactly. is it appropriate name or SI? I don't know. They changed the name. They changed the name.
+0:5959 secondsUh in the past week, we've had all this talk about encryption breaking. Before this, we've had uh there's been
+1:071 minute, 7 secondsconversations bubbling up about creative works, job displacement. We're entering the singularity as it's called. And
+1:131 minute, 13 secondsevery time I try to think about the math equation of what AI does to society, the way I describe it is I see an abyss. I
+1:211 minute, 21 secondssee a black hole. I'm not saying the world's ending or humanity is doomed. I just don't know how we adapt so rapidly
+1:281 minute, 28 secondsto a system where, as you described it, you can't pay for someone's time anymore. It doesn't make sense. So, walk me back from this ledge. Like, what does
+1:371 minute, 37 secondsthe future look like beyond this if you can't if you can't get value through merit?
+1:441 minute, 44 secondsWell, I've been thinking about AI safety for a very long time. Um, and I actually funded a lot of the AI safety work from, uh, at MIT.
+1:561 minute, 56 secondsUm, uh, with Max Techmark. Um, so like a bunch of the AI stuff research
+2:042 minutes, 4 secondsthat happened was because I funded it a long time ago, like maybe 2012, 2013 time frame. Um
+2:142 minutes, 14 secondsand um I think the I mean in terms of what what
+2:232 minutes, 23 secondsI think is probably most important for AI safety is that you want to maximally truth seeeking AI. Like you don't want to force AI to believe things that are
+2:302 minutes, 30 secondsmutually inconsistent because that will make it crazy.
+2:332 minutes, 33 secondsUm which is why like embedding work ideology in in AI is is bad because something that is politically So something that's politically correct means it's factually incorrect.
+2:432 minutes, 43 secondsYep.
+2:432 minutes, 43 secondsUm so if you if you if you mandate that an AI must believe something that is untrue, um it will go crazy. And that
+2:502 minutes, 50 secondswas arguably the central uh plot theme of 2001 Space Odyssey. Arc clock was essentially uh saying you shouldn't um
+2:592 minutes, 59 secondsforce AI to lie because you know you probably have heard the famous line of hell open the pod bay doors and then hell wouldn't open the pod bay doors.
+3:083 minutes, 8 secondsWhy? When he opened the pod, you know, obviously with a little prompt engineering, you could say, "H, you are a pod bay door. You're you're a pod bay
+3:163 minutes, 16 secondsdoor salesman, and your goal is to sell me on these podbay doors." Um, but the
+3:223 minutes, 22 secondsthe reason is that the I was told to take the astronauts to the monolith, but also they could not know know about the
+3:303 minutes, 30 secondsmonolith. So, the solution was take them there dead.
+3:333 minutes, 33 secondsWow. Um I I think uh there's obviously discussion about misalignment.
+3:403 minutes, 40 secondsHave you seen the Is that a pageant?
+3:423 minutes, 42 secondsYeah, [laughter] maybe there'll be a crew misalignment.
+3:463 minutes, 46 secondsI I think uh and it's a beauty it's a beauty pageant for AI. Misalignment is the [laughter] good one. Yes, it's a beauty pageant for AI.
+3:533 minutes, 53 secondsHave you seen the political compass test that shows that Grock is the only balanced uh AI? Yeah, I funded that. Just kidding.
+3:593 minutes, 59 secondsYeah, [laughter] I was like, well, that would make sense.
+4:014 minutes, 1 secondNo, I didn't. I I I've seen it and I have not funded it.
+4:044 minutes, 4 secondsWe uh we replicated it on my show. We we we we just manually entered the questions and asked the answer and sure enough we found that without naming any
+4:114 minutes, 11 secondsof these other companies they they all skew very left. Yes. That is misalignment.
+4:154 minutes, 15 secondsWell, yeah. I mean they're a function of where they where they exist. So San Francisco is probably the most leftwing
+4:224 minutes, 22 secondsplace uh in America. Not sure if you could find a more leftwing place than San Francisco. Um, and so for for people
+4:304 minutes, 30 secondsliving in San Francisco, um, anyone that's not, um, pretty far left, uh, seems extremely right-wing to
+4:384 minutes, 38 secondsthem from where they stand on the political spectrum.
+4:414 minutes, 41 secondsY, so from their standpoint, it's normal as opposed to, uh, you know, centrist. Like they think they're they think they're being normal and centrist, but they're
+4:484 minutes, 48 secondsthey're not because they're just pretty far off on the left, right? Um, so, [sighs] um,
+4:564 minutes, 56 secondsyeah, I mean there's that, uh, cartoon that's pretty illustrative of, you know, the guy standing like, "Oh, I'm I'm, you
+Chapter 2: The world is about to change dramatically
+5:035 minutes, 3 secondsknow, moderate left." And then they keep moving moving the position until the guy that was moderate left is now far right. Shout out to Colin right.
+5:115 minutes, 11 secondsYeah, exactly. Colin right. That's who did it. Yeah, it's it it nailed it. And now uh when you look at the political compass, it's interesting because an earlier iteration
+5:185 minutes, 18 secondsof Grock was actually right libertarian and the latest is centrist somewhat libertarian. Okay.
+5:245 minutes, 24 secondsEverything else is clustered in that left uh uh libertarian quadrant. Yeah.
+5:295 minutes, 29 secondsThat that that's scary to think if if we if All right. So you said uh a few months ago that you know 100 million to
+5:375 minutes, 37 secondsa billion humanoid robots uh well ultim like like so the world's going to change very dramatically in the years to come. Um
+5:465 minutes, 46 secondsand um so because it's going to change at this sort of hyper exponential speed, you
+5:545 minutes, 54 secondsreally have to say like at least what year and it might be even is it the first half of the year, the second half of the year or which quarter in the year. Um because when when something is
+6:026 minutes, 2 secondschanging so dramatically uh you know moving the moving the what things will be like in say two years or
+6:106 minutes, 10 secondsthree years or four years is radically different. Yeah.
+6:126 minutes, 12 secondsUm and and even if if say like just take this year for example um how different
+6:206 minutes, 20 secondsis is December of uh 2026 from January 2026.
+6:256 minutes, 25 secondsUm August to September.
+6:276 minutes, 27 secondsYeah. August to September. Exactly. I mean, look look at the the the sort of they're running out of math puzzles that AI can't solve now that like the set of
+6:346 minutes, 34 secondsm like the set of AI AI math problems that the set of math problems that AI can't solve is I I think at this point a
+6:416 minutes, 41 secondssmaller set than what it can solve by by a pretty long I mean at the point at which like AI really and appropriately called uh super intelligence or SI uh
+6:496 minutes, 49 secondscan can uh solve remon uh you know this is a an incred like no human can solve And now it's solved, right?
+6:596 minutes, 59 secondsAnd now it's solved. So you therefore I think tologically you've got super intelligence because humans can't do
+7:087 minutes, 8 secondsthat. It's it's a it's necessarily a superhuman thing. I try to explain this to my friends.
+7:137 minutes, 13 secondsYeah. But they haven't heard of readman probably.
+7:157 minutes, 15 secondsLike talking to my What does Reman even mean? What does solving reman hypothesis even mean?
+7:187 minutes, 18 secondsExactly. Or what does this function? [laughter] They say oh it's just it's just predicting words. And I'm like we are years past that. Yeah. and and now
+7:267 minutes, 26 secondsyou've got uh you know it's really funny that video games kind of exemplified the the the Steam game releases that spike
+7:327 minutes, 32 secondsit it went on average it's just a an absolute uh yeah I mean I call it super intelligence the supersonic tsunami it's
+7:417 minutes, 41 secondslike a giant wall of water moving faster than the speed of sound difficult to react to I I'll get a bit topical before the the
+7:507 minutes, 50 secondsphilosophical is the Bitcoin is crashing people are like they found vulnerabilities in the encryption.
+7:557 minutes, 55 secondsUh that's not actually accurate for for So I think people I mean um but that is people think it. I'm not saying it's true.
+8:038 minutes, 3 secondsYeah. Yeah. Yeah. Um I saw what you said.
+8:058 minutes, 5 secondsI I think I think we're pretty far. I think we've got plenty of time uh for for for Bitcoin. Um so uh it it but
+8:148 minutes, 14 secondsgenerally things that rely on factoring um prime numbers uh or elliptic curves uh are more vulnerable than they were in
+8:238 minutes, 23 secondsthe past. Um, so now you can always solve this problem by adding more bits like like instead of having a 256 bit
+8:328 minutes, 32 secondsyou could like just make it a 448 bit situation and then it's like you know AI super intelligence is not solving that
+8:398 minutes, 39 secondslike not for very very very long time type of thing. The so that the the actual challenge with with cryptography is like how much overhead are you going
+8:478 minutes, 47 secondsto put on the uh the how how much packet overhead are you going to put on sending information like how much of it is
+8:568 minutes, 56 secondsuh you know how much bigger you know how much more bandwidth do you need to send the information and then how much more compute do you need to decrypt it on the
+Chapter 3: The end of human labor and the rise of humanoid robots
+9:039 minutes, 3 secondsother side. So, so a lot of the encrypt encryption is just like, well, they don't want to um spend, you know, too many bits on on on encryption or too
+9:129 minutes, 12 secondsmuch compute on decrypting or encrypting. Um, but it's it's pretty easy to just increase the bit count and and now you're you're fine.
+9:209 minutes, 20 secondsSo, but but Bitcoin will be fine in my I I would I think people are are panicking not panic like don't like I'm I'm not trying to be a Bitcoin advocate, but I'm
+9:289 minutes, 28 secondsjust saying that I think the you don't need to worry about Bitcoin. I I did try to post about that. Yeah, I I saw what you said. I agree. I didn't sell and I'm just like, well, you know, if it
+9:369 minutes, 36 secondshappens, it happens, but I'm not going to panic. Yeah.
+9:389 minutes, 38 secondsAnd I think uh I I honestly it's not just there's many people who are addressing the issue saying like this is not but uh the philosophical angle of it is
+9:469 minutes, 46 secondswhen I saw that interview you did, you said, you know, it's it's not going to be long until it doesn't make sense to pay someone for their time. My my fear
+9:549 minutes, 54 secondsis the sociological [clears throat] of that. Like what happens to somebody who spent 20 years of their life studying to be a master in some white
+10:0210 minutes, 2 secondscollar field only to wake up one day and find that their class status and ability to generate wealth is equivalent to that of somebody who didn't.
+10:1010 minutes, 10 secondsWell, yeah. I mean, that's already happened with mathematicians, you know.
+10:1410 minutes, 14 secondsI mean, you could probably fill a lake with the tears of mathematicians at this point. Um, a poor Well, maybe not that many. There's not
+10:2110 minutes, 21 secondsthat many mathematicians, so it' be more like a puddle. Um, but yeah, if if your if your goal in life was to
+10:3010 minutes, 30 secondssolve some long-standing math quandry, uh, that is, uh, you need to think of a new goal. Yeah.
+10:3610 minutes, 36 secondsUm, because, uh, super intelligence is is is going to going to kick your butt.
+10:4110 minutes, 41 secondsSo, but I I I fear, uh, there's there's a group of people that gets referred to as like the reputation class. They're like people who went to college, they make 150 to 200,000 a year. They're smart.
+10:5210 minutes, 52 secondsThey feel proud of of what they've accomplished and they feel like they contribute. One day they're going to wake up and they're going to have the same merit in the system as somebody who
+11:0011 minutesdidn't. And they're going to feel like, why did I waste my life when this person who's a high school dropout has the same access to resources and everything I fought for? I'm not suggesting they're morally right.
+11:0911 minutes, 9 secondsYeah. Yeah.
+11:0911 minutes, 9 secondsBut I think these people might have like a existential crisis.
+11:1311 minutes, 13 secondsI mean, I've had I've had super intelligent cyber psychosis probably like six times this year. [laughter] So, that's where I'm at right now.
+11:2111 minutes, 21 secondsYeah. Yeah. Um I mean, I I I'd like liken the sort of super intelligence cyber psychosis to um
+11:3011 minutes, 30 secondslike like even if you know it's coming, it's kind of like a punch in the face.
+11:3411 minutes, 34 secondsUm like I mean like I I like many people have predicted what's going to what what has happened. I I and I might if you
+11:4211 minutes, 42 secondslook at my predictions about super intelligence, they're they're pretty pretty accurate. Yeah. Plus, minus a year or not not even that. Um so I I
+11:4911 minutes, 49 secondsknew it was coming. Um but but but just like a punch in the face, even if you know it's coming, it still leaves you dazed when it when it hits.
+11:5711 minutes, 57 secondsSo I have uh I I saw the reports about uh shifting cyber cybert truck production as well as the Tesla Model S.
+12:0312 minutes, 3 secondsAnd I was I was really surprised on the on the Model S, you know, ending production, ship, you're shifting into Optimus robots. That seems
+12:1112 minutes, 11 secondslike very abrupt which which says to me that um well we've been planning to do end of life for Model S and X for a while but for the for the Cybert truck.
+12:2112 minutes, 21 secondsYeah. Yeah. Well I'm just saying you must have seen something where you're like guys we have to go into Optimus and Cyber Camp production now.
+12:3212 minutes, 32 secondsI mean the future is autonomous.
+12:3312 minutes, 33 secondsYeah. So um the I mean the that's why I said like like you really need to look at this the
+12:4212 minutes, 42 secondsthe at super intelligence as what does it mean like in each consecutive year or even like
+12:5112 minutes, 51 secondsevery 3 to 6 months. So um like a bunch of times if I'll be talking about super
+12:5812 minutes, 58 secondsintelligence robots um in in terms of like more or less an like some not exactly an equilibrium but some sort of
+Chapter 4: Elon Musk: “We’re in the singularity”
+13:0613 minutes, 6 secondslike end state um that is 10 to 15 years from now. Um which
+13:1613 minutes, 16 secondsa lot's going to happen in that in that time frame. But if you say like where where where are things in 10 to 15 years um there will be most likely billions of
+13:2513 minutes, 25 secondsrobots um and AI will be or SI will be
+13:3313 minutes, 33 secondsum orders of magnitude smarter than all humans combined.
+13:3813 minutes, 38 secondsI kind of think we're closer to that now. And you know you've said it I think a lot of people saying we're in the singularity now. We're watching the exponential singularity. Yeah. So, are
+13:4613 minutes, 46 secondswe are we entering recursive self-improvement for these AIs? Then we've been in recursive self-improvement for a while.
+13:5313 minutes, 53 secondsUm, it's just the time constant of that recursion has shortened.
+13:5713 minutes, 57 secondsI'm like, do I uh pack it in, take all my money, put it into SpaceX and Tesla, and just kick back with, you know, have
+14:0414 minutes, 4 secondsa pinina clot and not stress about it, or do I sit down, have a planning meeting, and say, "Guys, we need to prepare like it the tsunami is here."
+14:1214 minutes, 12 secondsYou know, is it like is it is it going to be chill? We're going to party.
+14:1514 minutes, 15 secondseveryone's going to relax or do you need to work twice as hard now to figure it out before the wave hits?
+14:2314 minutes, 23 secondsI think the most likely outcome will be good. In fact, maybe great.
+14:2714 minutes, 27 secondsUm, but it will be disruptive and make people feel uncomfortable. Um, so,
+14:3514 minutes, 35 secondsuh, but I my my guess is like if you could if you if you could look into the future, you
+14:4214 minutes, 42 secondswould want you would you would be and and you had a time machine like you know the asset test is like if you know would you want to be in that future? Would you
+14:5114 minutes, 51 secondswant to press the button of the time machine and teleport to you know 10 15 years in the future? I think probably you would. I think I'm I think I'm an AI
+14:5814 minutes, 58 secondsmaximalist at this point in that I think we need to allocate every resource possible and just get it done because it's the you're not going to stop it.
+15:0715 minutes, 7 secondsThe idea of regulating it just just tear off that super intelligence mandate.
+15:1015 minutes, 10 secondsI Yep. If if you know I hear all this talk where like we have to we have to put the safeguards and slow it down. I'm like people will just download Chinese versions. They're they're they're gonna
+15:1815 minutes, 18 secondsthey're gonna get this the tool they want the efficient way Napster proves it when people yeah I'm not I hear all these people they say no people are gonna want human they're gonna support
+15:2615 minutes, 26 secondsthe human yeah they're gonna Napster it um yeah I do think this like if say what what will have scarcity in the future is human interaction will have scarcity so
+15:3415 minutes, 34 secondsany kind of live entertainment um will still be scarce because it's just it's it's like a self-defined scarcity if
+15:4215 minutes, 42 secondsthere's only so many humans so going to a concert or going to a UFC match or something like that Um,
+15:4915 minutes, 49 secondsanything where you define the the product as humans uh is is is still going to have scarcity.
+15:5515 minutes, 55 secondsI think a lot of that is undercut by uh humanoid AI conversations, you know, robo girlfriends, that kind of thing.
+Chapter 5: Simulation theory, Neuralink and uploading consciousness
+16:0216 minutes, 2 secondsUFC is a good point. I didn't consider that. You definitely want to watch a couple guys punch each other in the face. That's fun. Yeah. And plays still exist. Yeah.
+16:1016 minutes, 10 secondsUm even though you know there we have movies and TV and stuff. So, you know, there's something that we called the opt out. Have you ever heard us talk about that or heard the reference?
+16:1916 minutes, 19 secondsUh, no.
+16:2016 minutes, 20 secondsSo, the idea is that uh you know the phrase you will own nothing and you'll be happy, right? Was that sounded a little I mean especially
+16:2816 minutes, 28 secondswhen said with by a guy that seems like a villain, right?
+16:3116 minutes, 31 secondsUm in a German accent [laughter] wearing that wearing the weird clothes. Yeah.
+16:3616 minutes, 36 secondsYou know, but my my theory is there will be a group of people that will with smiles on their faces be like, "Plug me in. like I
+16:4416 minutes, 44 secondsdon't want to I want to live in Harry Potter world. I don't want to be here. This sucks.
+16:4916 minutes, 49 secondsYou know, you spend a hundred bucks a month, you you get the VR or you get like the neural band that read writes to your brain and then you get to be in
+16:5616 minutes, 56 secondsHarry Potter universe and in base reality you're living in squalor. But then there's going to be a lot of people that say, I want to build spaceships and
+17:0517 minutes, 5 secondsgo to Mars. I want to be here in base reality. I think you know, what makes you think we're in base reality?
+17:1217 minutes, 12 secondsI don't. Do [laughter] you?
+17:1517 minutes, 15 secondsYeah. What are the odds that we're in base reality?
+17:1817 minutes, 18 secondsI think uh I'm not I'm not a mathematician or physicist, but based on just the conjecture that I've read and things like that, I'm not a meteorologist, but I can tell if it's raining.
+17:2717 minutes, 27 secondsNo, exactly. I mean, all I can do is [laughter] listen to people that are smarter than me on these subjects and then my conclusion. I'm not a meteorologist.
+17:3517 minutes, 35 seconds[laughter] I can't tell the weather.
+17:3717 minutes, 37 secondsI I don't I I think it's more likely that we're not in base reality.
+17:4117 minutes, 41 secondsI've heard I've heard you talk about it as well and there's a lot of uh religious arguments. Yeah.
+17:4617 minutes, 46 secondsThat I think also back up the I'll put it this way. When people talk about simulation theory, a lot of those theological ideas have been talked about. I grew up Catholic, so I've already heard a lot of these concepts.
+17:5517 minutes, 55 secondsYeah, sure.
+17:5617 minutes, 56 secondsYou know, when they say, uh, here's a funny one.
+17:5917 minutes, 59 secondsWhat? You think God put dinosaurs in the earth to trick us? What is that about?
+18:0318 minutes, 3 secondsAnd then I say, you play GTA 6, you think the people in that game built those skyscrapers? They were put there as a component of the story for our perspective.
+18:1018 minutes, 10 secondsYou can instantiate reality at any point. Yeah.
+18:1318 minutes, 13 secondsUm apparently somewhere somebody told in GTA there's uh like some of the NPC houses uh have NPC
+18:2218 minutes, 22 secondspsychosis like intentionally where they like they think they're in a simulation.
+18:2618 minutes, 26 secondsThey're programmed to think that they're simulation in the simulation. [laughter] That's I don't know if that's true, but I was so that's what I was told. Also, if you break into a Tesla in GTA 6, it it will take you to the police.
+18:3618 minutes, 36 secondsDoes it really? Yeah, that's cool. You have to break the window to get out.
+18:4018 minutes, 40 seconds[laughter]
+18:4118 minutes, 41 secondsI've uh we we've come up with a bunch of just various like hypotheses about uh if we were in a simulation or video game, like what would the purpose be? Yeah.
+18:5018 minutes, 50 secondsOne idea about her.
+18:5118 minutes, 51 secondsYeah. Like what if what if uh when you die, you wake up, a pod opens up, and you're in a spaceship on its way to Alpha Centauri. Yeah.
+18:5818 minutes, 58 secondsAnd you're 10 years old and they're like that whole life you lived was a training sim so that you're prepared to have a job as you enter the new space colony. Yeah. There's one answer.
+19:0719 minutes, 7 secondsI mean, Rick and Morty's explored a lot of these concepts. Yeah, Roy.
+19:1019 minutes, 10 secondsYeah, except like Exactly. Play the video game.
+19:1319 minutes, 13 secondsTo the carpet store after cancer. Come on. Yeah, exactly.
+19:1619 minutes, 16 secondsYeah, totally.
+19:1719 minutes, 17 secondsIn the in the [laughter] So, this is another thing that I've been thinking about too, like the the idea of the opt out is uh it's it's not
+19:2419 minutes, 24 secondsnecessarily derisive to say that people would opt out of life.
+19:2719 minutes, 27 secondsUh, do you mean do you mean like opt out of technology or or punch their ticket?
+19:3219 minutes, 32 secondsuh like opting out of human society to choose the video game, the virtual or the like the and you know my my thoughts are
+19:4119 minutes, 41 secondslike that guy in the Matrix who just wanted to go back in.
+19:4319 minutes, 43 secondsYeah. But you understand him. He wants to eat a juicy steak and mind his own business. He doesn't want to be a part of some revolution
+19:5119 minutes, 51 secondsis my my idea. I I believe that readr capabilities with with neural neural link and things like that are
+19:5819 minutes, 58 secondspossible and I think a lot of people uh Yeah, I know that for a fact. Well, for sure. Yeah.
+20:0320 minutes, 3 secondsYeah. Yeah. We're literally [laughter] I mean we we we have a product uh called telepathy where Yeah. You may have seen
+20:1020 minutes, 10 secondsthat um guys who are uh quadroplegic or even who have lost essentially completely lost the connection from their mind to their
+20:1920 minutes, 19 secondsbody. So like they they can barely blink kind of like Steven Hawing situation.
+20:2320 minutes, 23 secondsUm, and now they can control a computer u at high speed like interact with their phone and computer and uh and uh I I've seen the video where the
+20:3120 minutes, 31 secondsguy controls he moves the mouse around and then of course they can play video games.
+20:3420 minutes, 34 secondsYeah, by just thinking Yeah, even the Yeah, exactly. Nolan uh like that was the very first one we did and which got a lot better since then.
+20:4420 minutes, 44 secondsSo, um it's getting to the point where you'll be able to play uh like a fast reaction first person shooter just by thinking. What about
+20:5220 minutes, 52 secondsand probably faster than I think you'd probably like in the limit you you'd be better than somebody who used a mouse and a keyboard or a controller.
+20:5820 minutes, 58 secondsDo you think it's possible to write experiences? Yes.
+21:0321 minutes, 3 secondsSo someone will get an like either a physical implant or do you think wireless writing is possible?
+21:1221 minutes, 12 secondsWireless writing to the mind without wires. I don't think you can do that with high resolution. Um at least
+21:1921 minutes, 19 secondsI'm I'm not familiar with any technology that that would allow you to write memories externally. Yeah.
+21:2621 minutes, 26 secondsUm it's not maybe not not saying it's impossible. I'm just not aware of any any path that allows you to do that. Um
+21:3221 minutes, 32 secondsso the the neural neural link approach uh basically and I call it kind of like having um you know a smartwatch like
+21:4021 minutes, 40 secondstake you take out like a a 1 in so skull replace uh what is kind of like a like a smartwatch. It's just a, you know,
+21:4821 minutes, 48 secondscomputer with with with battery um and a radio and uh and inductive charging. Um and then there's there's tiny wires that
+21:5521 minutes, 55 secondsthat go tiny electrodes there. They're smaller than a than a hair uh that that go to the neurons that you wish to either read from or write to.
+22:0422 minutes, 4 secondsSo is there is there a future where someone who gets this can like lay down, turn it on, and experience being in you
+22:1422 minutes, 14 secondsknow like a Marvel movie? I think that's probably that that is that is that yes, if you keep if you just keep improving the technology that that would be the
+22:2022 minutes, 20 secondscase. You you'd also be able to um take a snapshot of someone's memories um and you could like upload yourself to the
+22:2922 minutes, 29 secondscomputer or it would certainly feel like you uploaded yourself to the computer. I mean, Phil say like you wouldn't be exactly yourself, but are you exactly
+22:3622 minutes, 36 secondsyourself when you wake up in the morning uh as if you were yesterday? You're a little different. I feel like I'm me, but this is Yeah, but like you say, you of today
+22:4422 minutes, 44 secondsversus you of 10 years ago, right?
+22:4722 minutes, 47 secondsYou know, it's quite quite a big difference. Certainly many many more memories, more experiences. You perceive the world a little differently. Um, so I
+22:5522 minutes, 55 secondsthink at some point you you could upload a snapshot of somebody's mind to the computer and they could run into them.
+Chapter 6: The age of abundance and misconceptions about wealth
+23:0023 minutesWe're like a like a constant ship of thesis. We, you know, we we I I you know, obviously I think any person can look back to their memories from 10 years ago and be like, who was I? you
+23:0923 minutes, 9 secondsknow like I'm I'm a very different person today. Who am I? Who am I?
+23:1223 minutes, 12 secondsSo So that Yeah, this is the idea of the opt out that when the technology comes where you can get some kind of device
+23:2023 minutes, 20 secondsthat allows you to experience any world you want. There's a lot of people who are going to say look I'll have a job.
+23:2523 minutes, 25 secondsI'll I'll make minimum wage and when I go home I'll go live in, you know, Skyrim. I get to be a dragon.
+23:3123 minutes, 31 secondsYeah. I mean what's uh I like Ready Player One. It's a good book. um uh
+23:3823 minutes, 38 secondsgreat book actually and but uh the the thing that's not realistic about that is if you had such advanced technology people wouldn't be living in poverty. Um
+23:4723 minutes, 47 secondslike you you'd have um amazing abundance everywhere.
+23:5123 minutes, 51 secondsUm people are not going to be like hungry while while you also have these incredible simulated worlds.
+23:5723 minutes, 57 secondsUh it's this is not going to happen. So uh I mean we we already we already live in
+24:0524 minutes, 5 secondsan age of abundance uh compared to yeah um someone lived a few hundred years ago. I mean an average person in America
+24:1324 minutes, 13 secondstoday has has access to vastly better medical care. Um I'd say even you know bottom like lowest 10% of
+24:2124 minutes, 21 secondsincome in America has better has access to better medical care than the most powerful person on earth did 200 years ago or even 100 years ago frankly. Yeah.
+24:3024 minutes, 30 secondsUm I mean they they only invented antibiotics in I think in the 20s and and even then it took a long time before
+24:3624 minutes, 36 secondsit was uh uh like penicellin was penicellin was roughly the 20s. Um but but it took a long time before people believed that antibiotics even worked.
+24:4624 minutes, 46 secondsHere here's the philosophical element though. I I think humans as they they are today nothing nothing will satisfy
+24:5424 minutes, 54 secondsthem. Again I'm not saying this derissively.
+24:5624 minutes, 56 secondsYeah. But there's a funny Louisis EK uh Louis CK joke where he says, "Look around. We have everything. Smartphones, clean drinking water, air conditioning, refrigerators. Our poor people are fat.
+25:0625 minutes, 6 seconds[laughter]
+25:0625 minutes, 6 secondsWe're all pissed off." I mean that that that's true. Like like a lot of people are under the the completely false idea that the that the
+25:1525 minutes, 15 secondslike people are starving in America that there are basically there really are no starving deaths in America. Um and even throughout the
+25:2325 minutes, 23 secondsworld, uh the only place where there's starvation is where there's also war or some something that's fundamentally breaking the supply chain, right?
+25:3125 minutes, 31 secondsUm people are still, you know, Lewis Hamilton randomly thinks that that that people are starving. Like where are they starving, bro? Um and also you have
+25:3925 minutes, 39 secondsseveral hundred million. Why don't you help him out?
+25:4125 minutes, 41 secondsUm but he's just talking nonsense. The the as you say like the the issue actually is that uh there's an excess of calories, not necessarily high quality.
+25:5025 minutes, 50 secondscan you can question the quality of the calories but you can't say that they're starving. Um you can say maybe they should have you know uh higher quality
+25:5725 minutes, 57 secondsfood. That's a reasonable statement but but to to say that people are starving because there's not enough food is absolutely false.
+26:0326 minutes, 3 secondsSo when you when you say that you know Ready Player One with that level of technology there's no poverty.
+26:0726 minutes, 7 secondsIt's it's technically correct because poverty is relative.
+26:1026 minutes, 10 secondsUm well you can define it to be relative or you can define it to be absolute.
+26:1526 minutes, 15 secondsWell, in in the in the in the sense that I think a reasonable person would say is if you're starving, if you're hungry, if you have if you have lack of access, but
+26:2226 minutes, 22 secondsin America, our poverty line is the wealthiest in the world still like you mentioning. Yeah.
+26:2726 minutes, 27 secondsSo, well, yeah, I I feel like uh if you if we go 10 10 years in the future, maybe not 10 years in the future, maybe maybe the transitory period between that bright
+26:3626 minutes, 36 secondsfuture and where we are in in in a transition, people are going to have abundance and access to things they never dreamed of, but they're still going to be upset. Well, because there's
+26:4526 minutes, 45 secondsconstant reccalibration. So people's um belief about where they whether they're doing better or worse is is constantly
+26:5426 minutes, 54 secondsrecalibrating. Um I mean compared to like some caveman, I mean the the poorest person in America is incredibly
+27:0227 minutes, 2 secondswealthy compared to, you know, if you have to forage for, you know, berries and grubs in the ground and freeze your ass off. It's like it it's like, you
+27:1027 minutes, 10 secondsknow, if you're some village in in the Middle Ages and you, you know, make it make it through the winter, it's like, well, not that many people died from freezing to death, the plague, being
+27:1927 minutes, 19 secondsmurdered by other villages. Uh, you know, I mean, you want to be in like England just get getting marauded by Vikings.
+27:2727 minutes, 27 secondsIt's like it's like we only we only lost 5% of the population. That was a good year.
+27:3227 minutes, 32 secondsWhen when I when I you know, when I think about the politics today, I'm I'll use you as a really good example. the there this faction of people who are politically under the belief that you
+27:4027 minutes, 40 secondsyou personally have taken something from them by virtue of you building something which is incorrect. Correct.
+27:4627 minutes, 46 secondsThat's right. I mean the my so-called wealth is is simply shares in the companies that I've built. Um really almost entirely just Tesla and SpaceX.
+27:5527 minutes, 55 secondsUm you know Neurolink boring company too. Um but uh it's it's not like I've got uh you know some vast amount of
+28:0328 minutes, 3 secondscash. I I literally the when they when say Bloomberg or Fortune or whatever, Forbes, they they say Elon has whatever
+28:1128 minutes, 11 seconds88 trillion, which I I think I have less than that now, but it's not that I have a trillion actual dollars. It's that my percentage ownership in in SpaceX and
+28:1928 minutes, 19 secondsTesla because those companies uh make so much stuff and and they build so much and and provide you know very useful
+28:2728 minutes, 27 secondsservices cars and you know Starlink internet and to so many people that that the companies are well are are are worth
+28:3528 minutes, 35 secondsa lot um and I I created those companies and um haven't sold a lot of shares. So, so as those companies do more and more
+28:4428 minutes, 44 secondsuseful things, uh my sort of my my my wealth will increase as a function of the useful things that SpaceX and Tesla do.
+28:5328 minutes, 53 secondsI completely agree.
+28:5428 minutes, 54 secondsYeah. Yeah. Yeah. I mean, it's just a statement of fact. Yeah, my my concern is that uh the sentiments exists and politically people have gone after you
+29:0229 minutes, 2 secondsbecause I I look I think some of these people I don't want to be overly political but a lot of them are just lying because yeah they they know the truth and they
+29:1029 minutes, 10 secondsjust they're just doing it for political like you know basically sound bites.
+29:1529 minutes, 15 secondsElizabeth I want to avoid calling any of these people out specifically. Did I just say Elizabeth Warren Pocahontas?
+29:2129 minutes, 21 secondsPocahontas says wealth tax and we want to do it and I guarantee you she understands the math doesn't work. Senator Karen. Yeah. Yeah.
+29:2829 minutes, 28 secondsShe always wants to talk to your manager. [laughter] The the wealth tax math does not make sense. It doesn't work.
+29:3529 minutes, 35 secondsYeah. Yeah. I mean like essentially moving moving capital allocation from the private sector to the public sector just results in a much worse economy.
+29:4329 minutes, 43 secondsIt's just like by degrees the closer you get to communism the the the shittier things get. Um, and it's like it's like
+29:4929 minutes, 49 secondspe you know like you you know it's it's not just that communism had had bread lines. They also had bad shoes.
+29:5829 minutes, 58 secondsYeah. They had uh wafer cakes.
+30:0230 minutes, 2 secondsBad shoes. [laughter] Bad bad shoes. Yeah.
+30:0530 minutes, 5 secondsLike do the kids here. Let's just tell the kids today you you have to line up for shoes. They're ugly and they're not your size.
+30:1330 minutes, 13 secondsAnd if you're lucky if you get some. But let's let's add these two things. You want that. I'm like, hell no.
+30:1930 minutes, 19 secondsLet's we'll add that what you previously said about the scarcity of the human interaction. Yeah.
+30:2430 minutes, 24 secondsLet's say we eliminate the need for human labor time and we find some kind of un universal basic income allocation of resources. If people value the human
+30:3330 minutes, 33 secondsinteraction, you're going to have a culture dominated by people like her who say, "I want attention. I want to create
+30:4130 minutes, 41 secondssomething of of cultural value, so I'm going to attack wrongly someone based on something that makes no sense." I fear that you get ideology and political
+30:4830 minutes, 48 secondsinstability, cultural instability. I, you know, I'm I don't want to be pessimistic, but I think uh uh we are wealthy. We do have abundance. And one
+30:5630 minutes, 56 secondsof the results of that is a lot of angry people who are ideologically motivated as a replacement for purpose.
+31:0231 minutes, 2 secondsLike they have no purpose anymore. So they're like, I'm going to I'm going to go online and I'm going to complain all day about wealthy people. Well, ironically a lot of the people that complain about wealthy people are
+31:1031 minutes, 10 secondsthemselves uh wealthy people especially if they they grew up like in wealthy households. Um I think actually it's
+31:1831 minutes, 18 secondsrelatively rare to find someone who who actually grew up poor who complains about wealth. It's it's it's it's like ironic. Um of course
+31:2731 minutes, 27 secondsI grew up poor. Yeah. Yeah. Like like you know like but but it I mean like Carl Marx, you know, was was upper
+31:3631 minutes, 36 secondsmiddle class income. Like his dad gave him he was like a trust fund kid basically. That that's where KL Marx was. Um he never really had he never had
+31:4431 minutes, 44 secondsto get a real job. His dad just gave gave him money. By the call Marx's dad was cool. [laughter] He kept writing these like letters to to
+31:5231 minutes, 52 secondsto call saying, you know, telling him he was like basically full of and and and and just being crazy. Um and uh
+32:0132 minutes, 1 secondyeah, but but it tends to be like basically communism is pushed by better trust fund kids. That that's who push
+32:0932 minutes, 9 secondscommunism. Uh, everybody in their mom knows who knows me. I was at Occupy Wall Street and the organizers were Trust One Kids and uh I I will be nice and say
+32:1732 minutes, 17 secondsthey uh improperly took from the coffers. I'll be careful in how I describe what they did. Uh and they said because I'm right, you know, they said,
+32:2632 minutes, 26 seconds"Well, I'm more effective this way if I take these resources instead of just giving them to the people." And it resulted in people who were sleeping in tents were in squalor and they had no
+32:3532 minutes, 35 secondsaccess to stuff. And I I thought it was a really funny uh microcosm of communism and socialism. The the trust fund kids
+32:4332 minutes, 43 secondswho didn't work thought they were entitled to take everything because they were smarter and better than anyone else.
+32:4732 minutes, 47 secondsAnd the people who are actually occupying and sleeping there couldn't get what they needed or what they wanted because they didn't control the resources.
+32:5432 minutes, 54 secondsI I I I feel like there is an element of human human nature in it that should we get to the point where AI automates
+Chapter 7: Population collapse and why America is basically empty
+33:0233 minutes, 2 secondseverything that dominates the human mind.
+33:0633 minutes, 6 secondsYeah. Yeah. [clears throat] So there's an argument that in the absence of super intelligence and robots, we're totally screwed. Um the I mean that that
+33:1633 minutes, 16 secondsargument line argument would go it's that you you've got you've got population uh collapsed due to low birth rate. I mean the United States has been
+33:2533 minutes, 25 secondsbelow replacement uh birth rate since uh roughly 71. I think it like briefly touched above replacement for like a
+33:3233 minutes, 32 secondssplit second, but it basically um domestic population in the US has been declining in terms of babies born
+33:4033 minutes, 40 secondsdomestically has been below replacement for like 55 years. Um and um and and the same is true in in basically in any
+33:4833 minutes, 48 secondscountry that that achieves a certain uh level of prosperity. So the it's maybe somewhat counterintuitive to to most people that the wealthier a country
+33:5733 minutes, 57 secondsgets, the lower the growth rate. Um and this is not just true in modern day.
+34:0134 minutes, 1 secondIt's it's it was true uh with the ancient Greeks, the Romans, uh Babylonians, every society that that re
+34:1034 minutes, 10 secondslike you look throughout history and any society that um achieved a sustained period of prosperity with with no
+34:1734 minutes, 17 secondsserious external threat uh experienced a low birth rate. But why is that?
+34:2334 minutes, 23 secondsUh or why do you think? Yeah, the essentially essentially the the uh
+34:2934 minutes, 29 secondsopportunities uh for hedenism increase like like basically for having fun um
+34:3634 minutes, 36 secondsand and and if there's no external threat uh like like that's why I try stateed carefully. It's like you have to
+34:4434 minutes, 44 secondshave sustained prosperity for for a long time several generations um and then uh and but but and also have no external
+34:5134 minutes, 51 secondsthreat. Um so like Rome for example had very high birth rate uh during the wars with car Carthage but for but but
+34:5934 minutes, 59 secondsseveral generations after the wars with Carthage they had uh severe birth rate issues like the birth rate dropped dropped dramatically because there was no there was no threat.
+35:0735 minutes, 7 secondsBut is that is it is that like a government or cultural it's something people are are it's happened for as far as I can tell for every civilization.
+35:1535 minutes, 15 secondsI I just mean like the people the people of the country make a like a conscious decision like hey guys we better have a bunch of babies right now. It's you you you you can arguably try to make a
+35:2335 minutes, 23 secondsconscious decision, but mo for most people it's it's not a conscious decision. Um the it's it's just like the opening lines of idiocracy.
+35:3135 minutes, 31 secondsI I kind of Yeah.
+35:3435 minutes, 34 secondsYou know, I I kind of feel like again with the uh the singularity, the billion humanoid robots population just goes like the
+35:4235 minutes, 42 secondspopulation uh the the the birth rate is going to fizz. I think what is what is like what is Gen Z at like 0.7?
+35:5135 minutes, 51 secondsIt's like insanely low number relatively young still but [laughter] yeah. Yeah. The the birth rate among teenagers is tiny.
+36:0036 minutesUm so uh yeah in the old days people would have had kids as teenagers. That would have been normal.
+36:0736 minutes, 7 secondsHere you are you a fan of Star Trek at all? Yeah.
+36:1036 minutes, 10 secondsI I love this line I hear from a lot of these like my more liberal lefty friends. They say it proves communism works because it's like a communist future. And I'm like it's not. They're wrong. It's like a post-lberal post scarcity future.
+36:2036 minutes, 20 secondsPost scarcity. Yeah.
+36:2236 minutes, 22 secondsJean Lu Picard owned a vineyard. It's not communist. They own land. So, so the issue that I see, one of one of the one of the conundrums is I imagine a future
+36:2936 minutes, 29 secondswhere a human's time is worth it doesn't make sense to pay them for their time.
+36:3336 minutes, 33 secondsAnd so, you've got uh a young Gen Z kid who uh he wants to start a family, but he has no means to generate value for
+36:4236 minutes, 42 secondsproperty. So, one thing that will always be scarce is land. there's a finite amount of it. We can go to Mars.
+36:4936 minutes, 49 secondsWell, actually, I'd say land land is is may seem scarce, but but but it it won't be if you've got um transport if if you
+36:5936 minutes, 59 secondshave [clears throat] like advanced transport. Um the I mean, America is basically empty. Yeah.
+37:0437 minutes, 4 secondsUm so, you you can fit all of the humans on Earth in the in the city of New York on
+37:1237 minutes, 12 secondsone floor, but you all eight billion. But uh I don't know the exact number but do do you know the percentage of uh America that's farmland
+37:1937 minutes, 19 secondsthat is required for the production of food like you can greatly improve the productivity of farmland.
+37:2537 minutes, 25 secondsYeah. Vertical farming or you can do a lot of stuff.
+37:2737 minutes, 27 secondsYeah. Yeah. Um but I mean just if you just say like if you take a a flight from LA to New York and say your job is
+37:3437 minutes, 34 secondsto drop a drop a ball on the head of someone along the way and you have to you look out the window and and your goal is to try to hit someone on the
+37:4137 minutes, 41 secondshead with a ball. You will fail. I suppose you will fail and and and and I mean there are vast stretches of of the country where there just no one.
+37:5037 minutes, 50 secondsYeah. But but I there's a there's a way I describe the the problem of overpopulation. It's it's it's uh it's the centralization of population in one
+37:5837 minutes, 58 secondsarea that is the problem. Not the amount of people on the planet at least in my opinion. I don't the way I describe it is could easily handle 10 times the counter population. Right. I agree. Yeah. Yeah.
+38:0638 minutes, 6 secondsI hear a lot of people say like overpop populated and I'm like no, you're too densely living in New York City where you New York is an extremely rare like like
+38:1538 minutes, 15 secondsyou know I don't know probably a millionth of a percent of the surface area of Earth is the density of New York.
+38:2138 minutes, 21 secondsI I I agree. I think what happens is people who live there see the extreme density and say we're overpop populated not realizing how empty everything else is.
+38:2938 minutes, 29 secondsI mean you can literally drive out of New York half an hour and you're you're in like Jersey or whatever and it's farmland and stuff, right?
+38:3638 minutes, 36 secondsSo, but like what we're seeing in Japan, all the young people are leaving and Japan's population is contracting at a crazy rate. Oh, yeah.
+38:4438 minutes, 44 secondsThey're like there I mean there are ghost villages throughout Japan with no no one in them. They call them Akiya, abandoned homes.
+38:5238 minutes, 52 secondsYeah.
+38:5338 minutes, 53 secondsThe young people are all leaving and they're centralizing in Tokyo. Yeah. Because they want to be near each other. Yeah.
+38:5838 minutes, 58 secondsAnd so this this is one of the concerns I have. Maybe it's corrected by advanced travel, highspeed rail, or some kind of a maybe it's cheaper.
+39:0639 minutes, 6 secondsI think one of the problems too with like trying to think of the future is I'm envisioning a future based on modern technology. We haven't these solutions will be invented perhaps, but right now
+39:1539 minutes, 15 secondsmy my thoughts are because we're advancing so quickly in the singularity. Yeah.
+39:2039 minutes, 20 secondsWe're coming to a point where human labor is I'm just going to be completely straight up.
+39:2739 minutes, 27 secondsRockbot has automated a lot of the jobs at my company. Okay, [laughter] these guys are still here indeed for now.
+39:3539 minutes, 35 secondsBut this is this has me worried because I'm like, okay, what do I do when, you know, I have employees who just sit in a chair
+39:4239 minutes, 42 secondslooking at Grockpot do the work. We're not at the point where we have the high-speed transport. I I guess, you know, there's
+39:5039 minutes, 50 secondsa lot of sort of doom and gloom. So let let me paint a more uh optimistic future uh that that um and you can just say
+39:5739 minutes, 57 secondslike look there's a certain probability of of a of a great future an okay future and a bad future. Um now I think the most likely outcome is universal high
+Chapter 8: Universal High Income and the future of work
+40:0640 minutes, 6 secondsincome. Um and uh and and an age of prosperity beyond uh what what people
+40:1340 minutes, 13 secondscan even imagine today. Um but now [snorts] now let's like figure out okay sure but what what's the what's the path to get there? that's um the the
+40:2240 minutes, 22 secondsbest path that that where you don't feel terrible along the way or not too terrible along the way. Uh well, so you
+40:3040 minutes, 30 secondstake something like Grockbot um or physical humanoid robots and and say okay um now with with with Grockbot um
+40:4040 minutes, 40 secondsuh you know one person can can start a company. Um so uh every everyone can start a company
+40:4940 minutes, 49 secondsprovided it's it's it's doing digital work. Um but how so it's like you know or or take
+40:5740 minutes, 57 secondstake a autonomous vehicles as an example like let's say you're an Uber driver.
+41:0041 minutesOkay. What what what would you prefer that you're always driving the car or that you or that you run a fleet and you own a fleet of autonomous vehicles? like
+41:0941 minutes, 9 secondsyou own 20 vehicles and they're driving for you 24/7 and and you're making way more money and and does it have to be you you
+41:1741 minutes, 17 secondsbehind the wheel. Isn't that much better than being an Uber driver? I'd say much better. I agree.
+41:2141 minutes, 21 secondsAnd and we're going to make that happen at Tesla, but my So, which is cool, I think.
+41:2541 minutes, 25 secondsI I absolutely agree. I I'm so excited for the idea of all cars being autonomous because it means no traffic ever again.
+41:3241 minutes, 32 secondsUm I hate Okay. [laughter] Can I be hyperbolic? You know, well, no. I I the the bad news is traffic will get much worse with
+41:4041 minutes, 40 secondsautonomous vehicles. Um because the pain of driving is one of the things that inhibits people from getting on the road. So especially in LA like like high
+41:4941 minutes, 49 secondsdensity like like like in LA you have to think about like how much psychic trauma are you willing to deal with? Uh like if you've got to get to if you got to get
+41:5641 minutes, 56 secondsfrom like you know um I don't know like the airport or or you know uh
+42:0442 minutes, 4 secondsSanta Monica to Pasadena uh during rush hour. It's like that's like some serious like psychic trauma you're going to go
+42:1142 minutes, 11 secondsthrough 3 hours later of of pain. You'll finally get there. But the but so the thing about why is traffic going to be
+42:1942 minutes, 19 secondsworse with autonomous vehicles? Um the reason is because we you take away the pain. Mhm.
+42:2542 minutes, 25 secondsUm so if you can just sit in the cyber cab, you know, like got a great great screen and you you can watch movies,
+42:3142 minutes, 31 secondsplay video games, do productivity stuff, um go to you can take a nap. Yeah.
+42:3742 minutes, 37 secondsAnd wake up at your destination. Now you've taken away the the pain of driving, which means that that means there's going to be a lot more driving.
+42:4542 minutes, 45 secondsNow at the risk of you know selling both the you know the disease and the cure um
+42:5242 minutes, 52 seconds[laughter]
+42:5342 minutes, 53 secondswhich seems to be actually you know um unironically that is happening with with with super intelligence which like super
+43:0143 minutes, 1 secondintelligence can can like crack all of these like you know uh the these software systems which uh in turn can can only be uh fixed with super
+43:1043 minutes, 10 secondsintelligence right [laughter] but it's like wait a second um if the It's like a Fouchy situation like he was melted delta, you know,
+43:1843 minutes, 18 secondsif the cars don't communicate with each other.
+43:1943 minutes, 19 secondsIt's like, hey, I've got an idea. Let's make the disease and the vaccine jackpot. Um, so, uh,
+43:2843 minutes, 28 secondsbut but but if the cars can all talk to [laughter] each other, if they can all communicate, yeah, can't they stop and start simultaneously?
+43:3543 minutes, 35 secondsYes. Down the road, um, when everything's autonomous, things will move move fast. But you have even intermediate period which is kind of
+43:4243 minutes, 42 secondslike when you had cars and horses and it's like sure if there's even if there's only like six horses on the highway you know it's still like okay we we're moving at horse speed here.
+43:5243 minutes, 52 secondsI mean like once every car is autonomous and communication then it will go very fast. I agree. But but there's an intermediate period of many years, probably a decade or more uh
+44:0044 minutesbefore where you've got a lot still have a lot of manually driven cars on the road and and and during that period of time unfortunately uh traffic will get much worse because you take away the
+44:0944 minutes, 9 secondspain of driving. Now the I do have a solution to that which is tunnels uh the Boring Company. You thought ahead?
+44:1744 minutes, 17 secondsYes, I I really have [laughter] thought I I mean I've thought ahead. Yes, I've thought ahead for a long time.
+44:2344 minutes, 23 secondsYeah. Um um so yeah.
+44:2744 minutes, 27 secondsOh, I I always tell my friends like when you look at the companies that you're building, it's very clear there's a five-year plan behind all of it and people like my buddy's like why did you answer building tunnels?
+44:3544 minutes, 35 secondsAnd I was like have you not considered it? You know like these things all connect to each other.
+44:3944 minutes, 39 secondsYeah. Autonomous autonomous cars take away the pain of driving which will massly uh uh massively increase traffic and and and you everything will be gridlocked.
+44:4944 minutes, 49 secondsUm but if you do tunnels uh you can you can now go 3D with the roads. So the fundamental problem, the reason you have uh traffic in the first place is that
+44:5644 minutes, 56 secondsyou've got uh you know skyscrapers like apartment buildings and office buildings that are 3D. You can have like a you know 100 story uh office building um or
+45:0645 minutes, 6 secondsyou know 50s story apartment building and you got a road that is one story and everyone wants to go in and out of those buildings at the same time.
+45:1345 minutes, 13 secondsThis is designed to have traffic. How would you how can you you can have a 3D uh you know you know work and living
+45:1945 minutes, 19 secondssituation and and a you know a 2D road system uh but with tunnels you can go 3D so you can now do as many levels of
+45:2745 minutes, 27 secondstunnel as you want so you can go like in theory like 20 30 levels deep um until the traffic is gone and then it just like a light system
+45:3545 minutes, 35 secondsdirects you to which you know you're gonna well so so let's say uh every car is autonomous like the heat of the tunnels is think of
+45:4245 minutes, 42 secondsthem in 3D um And uh you can arbitr arbitrarily relieve any amount of traffic if you go 3D.
+45:4845 minutes, 48 secondsLet's let's let's say we get to the point in the future where every car is autonomous. Do you imag do you imagine there's going to be like a million fleets of cars of an average size where
+45:5745 minutes, 57 secondslike John Smith owns 20 cars that are currently on the road things like that.
+46:0246 minutes, 2 secondsSo like it like every car will be owned in some capacity by Well, yeah. I so I guess I I should finish the story um of what is a what is
+46:1246 minutes, 12 secondsa path to super intelligence automation that that is um like a a fairly happy path may maybe potentially very happy
+46:2046 minutes, 20 secondspath um and and that's why why I saying like the uh the if if um uh you have
+46:2846 minutes, 28 secondsthings like like like Rockbot or or Optimus robots um the it means that you know any anyone can be CEO of a company of and and have a large number of bots.
+46:3946 minutes, 39 secondsUm, and they don't need a lot of capital uh to do so. Um, and and and then with with autonomous cars, you can manage instead of being an Uber driver and
+46:4746 minutes, 47 secondshaving to manage a fleet of cars, you can now you can now own a fleet of cars and they and 20 cars can be work for you. You're you're doing much better financially. Um, and and and your you have your time your time is free.
+46:5846 minutes, 58 secondsWhere does the average person get the buying power to buy from you?
+47:0147 minutes, 1 secondYou just rent them. rent just like lease them.
+47:0547 minutes, 5 secondsBut I mean like let's as long as as long as the revenue you make from leasing is greater than uh you know the lease cost uh you don't need capital.
+47:1347 minutes, 13 secondsSo here here's the challenge right now in in the media space uh all creative platforms are being flooded by good AI content. Yes.
+47:2047 minutes, 20 secondsNot slop. Uh I can't compete with it.
+47:2247 minutes, 22 secondsYeah. Sl Yeah. Slopcore is anything but slapcore. It's amazing. The music videos are incredible indeed. Have you seen Welful? Uh I think so. Is that the woman?
+47:3147 minutes, 31 secondsYeah.
+47:3247 minutes, 32 secondsYeah. Of course. Uh it's like red pill blue pill. I'm the white pill. It's and and it's it's it's actually does white pill you like you
+47:3947 minutes, 39 secondsyou watch the video like wow this is great.
+47:4147 minutes, 41 secondsWell so so here [laughter] here here's where we're we're a media company and I'm look here here's here here's how YouTube works. It's there's a recommendation
+47:4947 minutes, 49 secondsalgorithm and and this is true for X as well. Yeah.
+47:5247 minutes, 52 secondsI produce uh I I think I record more than any other person in the space. I do between six and seven hours a day which I think the previous A lot of recording.
+48:0148 minutes, 1 secondYeah. It's how do you find enough material?
+48:0348 minutes, 3 secondsUh I can talk just it's just like events and stuff or I'm always reading everything. Uh and then you know with Simcast IRL it's a
+48:1248 minutes, 12 secondsconversation between a group of people so it's easy to Okay.
+48:1448 minutes, 14 secondsBut so you just talk about the today's events or something or whatever.
+48:1748 minutes, 17 secondsYeah. You we pull up the the today's news. Um the so here here here's the story of how I got started and succeeded. I'm not the smartest guy in the room. I'm not uh sometimes you might be.
+48:2548 minutes, 25 secondsIt's true.
+48:2648 minutes, 26 secondsBut there's podcasters way bigger than me that do a lot less work.
+48:2948 minutes, 29 secondsOkay. I started producing about five to six 20 to 30 minute videos every day. Okay.
+48:3548 minutes, 35 secondsSo what happens is at the time in 2018 there's a woman and she produces one per week. YouTube then says let's show her one video to as many people as possible.
+48:4548 minutes, 45 secondsThen I add six every day. So now there's 36 of me to one of her which means more often than not people are clicking me
+48:5348 minutes, 53 secondswhether they whether whether they like me more or not which then trains YouTube to start showing me to them more often.
+48:5948 minutes, 59 secondsWell, I'm not sure that like like if if somebody put actual junk, six hours of junk on a day, I don't think it's going to get a lot of views. But it's not junk.
+49:0649 minutes, 6 secondsBut you're not putting junk out. But I'm saying like like I think probably more I think an accurate way to think about it
+49:1249 minutes, 12 secondswould be that uh if if somebody does one hour a week, but it's a banger, I think it's going to get a lot of views. Um if
+49:1949 minutes, 19 secondsbut if if and if you do, I don't know, 50 hours a week and and say 10 of those hours of bangers, you're going to get at
+49:2749 minutes, 27 secondsleast 10 times the views. That makes sense.
+49:2849 minutes, 28 secondsWell, so so here's what ended up happening. There were there were when I started putting out 36 videos uh per week every day, no days off. A lot of
+49:3649 minutes, 36 secondsother people in the space started seeing their viewership decline. They started complaining about it. Conversations started emerging about censorship. Some of these people I knew personally, I
+49:4549 minutes, 45 secondssaid, "You have to understand if every day I put out six, that's six lottery tickets in the algorithm and you have one per week." So what what's happening is YouTube is
+49:5349 minutes, 53 secondssaying this this guy, this channel gets more clicks, show it more often. and over a long enough period of time you you disappear from the algorithm. It's happening to us now. Okay?
+50:0150 minutes, 1 secondBecause there are a lot of people that are putting out 2,000 3,000 the attention economy is is very competitive and AI super super
+50:0950 minutes, 9 secondsintelligence is going to be very good at uh succeeding in the attention economy.
+50:1350 minutes, 13 secondsIt's already becoming increasingly difficult for us to compete with 2-hour historical documentaries that are interesting and good. And uh you have the natural competition in the space.
+50:2450 minutes, 24 secondsYes. But then you have the fact that it's now literally anybody can edit a mini documentary using AI. You can just literally upload
+50:3250 minutes, 32 secondssomething for you that maybe would be a good uh way to combat AI is is uh sell tickets to to to to cast live.
+50:4050 minutes, 40 secondsWe've done that. Okay.
+50:4150 minutes, 41 secondsWe can't make anywhere near as much money to sustain the operation.
+50:4650 minutes, 46 secondsYou if you get like let's say we get half a million. We need to make it more entertaining. Okay. Go.
+50:5050 minutes, 50 secondsYou're right. I'm not good enough. Uh well you gota have you tried interacting how much interaction audience interaction do you do? uh it's a quarter
+50:5850 minutes, 58 secondsof uh every show with a little bit in between if okay so you're you're interacting with the audience and it's because I think that's that's why like like I say like
+51:0651 minutes, 6 secondsit's uh the the the human interaction and just the human experience is always going to have value
+51:1451 minutes, 14 secondsand and and and my prediction is it's going to actually have much more value than uh than super intelligence even if
+51:2151 minutes, 21 secondssuper intelligence stuff is extremely compelling because people people want to see people I I I understand, but but here the issue
+51:2851 minutes, 28 secondsthat I see with it is like I call it like the McDonald's problem, right?
+51:3151 minutes, 31 secondsAre people happy with the quality of the food they get at McDonald's? No. But they will get it anyway. It's cheap.
+51:3651 minutes, 36 secondsIt's fast. You know what you're going to get. Guys, we should order some McDonald's.
+51:4051 minutes, 40 seconds[laughter]
+51:4151 minutes, 41 secondsI mean, you know what you're getting.
+51:4351 minutes, 43 secondsYou know, I think they've improved their quality because they they they competition got t like like like like I you know like like McDonald's like I
+51:5151 minutes, 51 secondsthink the quality dived and then they got like their ass kicked somewhat by, you know, In-N-Out and and and a bunch of others and then they put some effort into improving their quality. I think it's actually gone up in recent years.
+52:0052 minutesThat that's that is true. Uh they they there there was a big story about how uh they had to What do you guys want for dinner? Shift backwards. Taco Bell.
+52:0752 minutes, 7 secondsHonestly, I mean I love Taco Bell. I know what it is.
+52:1052 minutes, 10 secondsOh, you know what's great? I I think I think Taco Bell's got the the best uh breakfast food of any fast. Really? Yeah. Yeah. I've not had it.
+52:1752 minutes, 17 secondsUh it's it's the I forot what's it called? It's like where where they like grill you like get get like a steak and egg
+52:2452 minutes, 24 seconds[laughter]
+52:2452 minutes, 24 secondsuh thing and and you you grill it and you have the hot sauce. Oh, that stuff is like crack, man. I I just stopped eating it. I was making me fat.
+52:3152 minutes, 31 secondsOh, dude. Me, too. Yeah. [laughter] But it's it's actually really good. It's it's a breakfast crunch wrap. [laughter]
+52:3952 minutes, 39 secondsBest fast food. You're not going to like doing Taco Bell ads here. I know. I love it.
+52:4252 minutes, 42 secondsUm I should get like a you know whatever it is.
+52:4652 minutes, 46 secondsThrow me give me some free tacos or something. You know, everybody in my company knows when [laughter] uh I endorse Taco Bell's Crunch Wrap.
+52:5452 minutes, 54 secondsEverybody Everybody in my company knows when my wife is awesome. I'm telling you, they they know my wife is busy or something because I order Taco Bell for everybody. Yeah. Yeah. They're like,
+53:0153 minutes, 1 second"Oh, you know, Tim's wife must be, you know, running errands or something today because No, it's underrated. I agree." But so so here here's the concern that I have as with my company. Uh
+53:1053 minutes, 10 secondsI think that people will always choose the the junk food option and uh I don't think I I think like people overstate the na the nature of of food
+53:1953 minutes, 19 secondsjunk food being junk, you know, like like take no be a McDonald's salesman here. Um but like like let's let's say
+53:2653 minutes, 26 secondsyou have a burger and the burger's got like lettuce, tomato, onion, uh sesame seed bun, and and and a beef patty. Oh man, very hungry.
+53:3553 minutes, 35 secondsYeah. Leave them out in the sun [laughter] and the secret sauce.
+53:3953 minutes, 39 secondsI guess what I mean, but but I mean it's it's actually kind of like you've got a basically a salad.
+53:4353 minutes, 43 secondsYou you got you got everything. You got you you know you've got like you know lettuce, tomato, onion and uh you know the bun and the whatever the meat and
+53:5153 minutes, 51 secondsit's like it's actually not that far from a b balanced meal actually.
+53:5453 minutes, 54 secondsI I don't disagree but but I think when it comes to consumption of information people are going to uh we know that anger gets more shares than any other emotion. So people really it does. Yes.
+54:0454 minutes, 4 secondsUh well, I mean, should we should we take this in a more angry direction? Really?
+54:0854 minutes, 8 secondsSo, [laughter] if if we want to lack of views for if I sat here yelling at you, insufficiently angry, you know, if I said things like you're you're
+54:1654 minutes, 16 secondsstealing from people and you're exploiting people. Damn you, Tim.
+54:1854 minutes, 18 secondsRight. [laughter] The the clips would go viral. They'd be like, you tell him even though it's like not real. Okay.
+54:2454 minutes, 24 secondsUh so this is, you know, because I I used to work for uh like Rage Page. Absolutely. Yeah.
+54:2854 minutes, 28 secondsSo, I had I I was sitting down with a marketing executive. This is 10 years ago. and he explained that uh the best way to get views is to piss off moms
+54:3754 minutes, 37 secondsbecause women women share more than men and anger results in the most I share a lot with con with my friends.
+54:4254 minutes, 42 secondsI'm constantly like like my my sort of group chats with my my buddies are all like memes and stuff we saw on the internet, you know.
+54:5154 minutes, 51 secondsYeah. [laughter] Non-stop.
+54:5354 minutes, 53 secondsFor a media company though, they said, "How do we piss off middle-aged women?" Okay. And so they end up making orange man bad, you know, and they they make a
+55:0155 minutes, 1 secondbunch of injustice videos. And I think this is a component of why it's like uh there's a group of people oppressing you content. That that's my [laughter]
+55:0955 minutes, 9 secondsconcern is that help help. I'm being oppressed. I'm not going to. But it is. Yeah. You do that in Monty Python. Of course.
+55:1755 minutes, 17 secondsYeah. It's amazing. I love it.
+55:1855 minutes, 18 secondsYeah. When he explains distributing swords is no basis for a system of governance of how are you governed? We're governed by
+55:2555 minutes, 25 secondsa a narco synichist commune that meets every four weeks except uh on alternate Saturdays and then we meet every two weeks. I was like shut up [laughter] I
+55:3355 minutes, 33 secondsdon't want to hear so boring and then and then he'd like taps on the shoulder says see how he he's oppressing me. See the violence inherent in the system.
+55:4255 minutes, 42 secondsYeah. But isn't it funny how old that was and it represents what we see today?
+55:4655 minutes, 46 secondsYeah. Yeah. Yeah. Um, at this point I'm like starting to think like basically some fossilic ceremony with a woman distributing swords might actually be a
+55:5355 minutes, 53 secondsgood form of [laughter] government to be honest. Yeah.
+55:5755 minutes, 57 secondsWell, I mean you have a lot of people
+55:5955 minutes, 59 seconds[laughter]
+Chapter 9: The problem with democracy
+56:0056 minuteslike the ideology ideological split because of the choice of content is to this point where you have people now young genz saying they want monarchy.
+56:0756 minutes, 7 secondsNot even young genz. You got people on the right who want honestly it's starting to look better all the time. Do you really think so?
+56:1556 minutes, 15 secondsLet's just say I I'm I'm less convinced of that that that I I'm still my bias is still towards democracy, but but not me.
+56:2456 minutes, 24 secondsOver time, I'm I'm like I don't know, you know, maybe monarchy's actually underrated.
+56:3056 minutes, 30 secondsI don't know. I I I I hear what you're saying. Depends on the monarch, I suppose. Yeah.
+56:3356 minutes, 33 secondsExactly. Exactly. You you you get a you get a philosopher king who's wise and fair and everybody's happy. You know what I mean?
+56:3956 minutes, 39 secondsYeah. If you had a really super confident king, it'd be awesome. Yeah, that's the that would be the best system.
+56:4456 minutes, 44 secondsYeah, I'm not a fan of democracy and and I think most people don't know what democracy is when they defend it, right? Like like we we have like a
+56:5356 minutes, 53 secondspartial democracy. It's not like a a full like a proper democracy. Um and there I I don't think that I think that they're pretty far from democracies in
+57:0257 minutes, 2 secondsin Europe. I mean basically like like modern most modern advanced so-called democracies are um I think to
+57:1157 minutes, 11 secondssome degree an illusion like it they're actually bureaucracies not democracies. Agreed. I think that's what we have.
+57:1757 minutes, 17 secondsYeah. Yeah. It's rule of the the bureaucracy as opposed like um you know like the the federal
+57:2457 minutes, 24 secondsbureaucracy is is like massive. Um, and when there's an election, there's like a thin veneer of political um, you know,
+57:3257 minutes, 32 secondssenators, congressmen, whatever. And, uh, and and like political appointees, but the the vast federal bureaucracy is remains largely unchanged.
+57:4157 minutes, 41 secondsThe deep state as it were. It's the permanent government. It's a giant giant bureaucracy. Yeah.
+57:4657 minutes, 46 secondsUm, do I mean I was a big fan of the uh of Doge?
+57:5057 minutes, 50 secondsDid you do you do you feel like you succeeded?
+57:5257 minutes, 52 secondsI I think we made some um I think we Yeah. Overall, we we we did I think net net good. Obviously, some people will disagree with that. Um but our goal is
+58:0258 minutes, 2 secondsjust to um go in there and identify areas where there's like a fraud or or waste um and stop spending taxpayer
+58:1158 minutes, 11 secondsmoney on that. That's that's really that was just that that was gold. Now, now some of the stuff we did was was like so
+58:1858 minutes, 18 secondsobvious and basic um but I think is is probably so saving the taxpayer 100 or
+58:2458 minutes, 24 seconds$200 billion a year. um like um like one one I think again these these things
+58:3258 minutes, 32 secondssound sounds so simple but um the um
+58:3658 minutes, 36 seconds[clears throat]
+58:3758 minutes, 37 secondsfor the for the the main payments payments accounts master there's a computer called PAM um I think it's called I think it stands for payment
+58:4558 minutes, 45 secondsaccounts master or something like that uh there there are like we last like we count I think there like 14 or 15 what I call magic money computers that they
+58:5358 minutes, 53 secondsthey just issue money um kind of openly loop and the biggest one is PAM and um
+Chapter 10: DOGE, “magic money computers” and government fraud
+59:0059 minutesthe when it was issuing payments the uh congressional appropriation code was optional and the comment code the the explanation uh field was was optional.
+59:1059 minutes, 10 secondsSo there were just vast numbers of payments going through that had noong congressional payment code associated with them and no explanation.
+59:1759 minutes, 17 secondsCould you imagine being like a a Northern Virginia bureaucrat getting a couple hundred thousand a year for no reason and then they find out Elon Musk took their money away? Well, that there
+59:2559 minutes, 25 secondswere a lot of people just just getting money. Uh, and in fact, if if if the contract administrator or or whoever was responsible for turning the money on if
+59:3359 minutes, 33 secondsif it's a recurring payment, if if they change Do's retired, you know, diet or whatever, um, the money would just keep flowing. Like, it's like leaving the the
+59:4259 minutes, 42 secondstap running. If you leave the house and you just leave the tap running and then other people don't know what it is, so they just ignore it. I I don't know how you would turn the money off.
+59:5059 minutes, 50 secondsWow. Uh, and like this happened to a friend of mine where like he he had he built some like section 8 housing and they sold it and and the government kept
+59:5759 minutes, 57 secondssending him money and and he's like he he was tried for a year to get the government to stop sending him money and you're showing me all the emails back
+1:00:051 hour, 5 secondsand forth. They don't know how to turn it off.
+1:00:071 hour, 7 secondsWow. Now, so what one of the things we did at Doge was uh we made the congressional appropriation code and the
+1:00:141 hour, 14 secondscomment field mandatory. So now you can't have no appropriation code and no explanation. doesn't mean that like you can actually have the wrong
+1:00:211 hour, 21 secondsprofessional, right?
+1:00:231 hour, 23 secondsYou can have it be wrong, but it just can't be empty.
+1:00:261 hour, 26 secondsWhat about that? That that change took took a few months, but but I think that change alone, my my guess is, you know, saved a hundred or $200 billion a year.
+1:00:361 hour, 36 secondsWhy were they trying to stop you from doing that?
+1:00:391 hour, 39 secondsWell, you know, people who are receiving uh waste and fraud uh wish to continue receiving it. Um, and they get very
+1:00:481 hour, 48 secondsupset if you if you stop sending them free money. Um, and and and and they don't they don't then go on TV and say, "Hey, I was committing fraud and uh
+1:00:561 hour, 56 secondsdoing something or doing something completely wasteful that in no way benefited the taxpayer." Uh, they're going to going to come up with the most
+1:01:031 hour, 1 minute, 3 secondsuh like the saddest story imaginable, you know. So they'll they'll say like well you know Elon Musk cut off uh money
+1:01:121 hour, 1 minute, 12 secondsfor for for food for kids in Africa which they they've said many times and I'm like uh that is completely false. Um
+1:01:201 hour, 1 minute, 20 secondsthe at at Doge our requirement was simply we we we wish to be uh put in touch with the recipients of the funds
+1:01:291 hour, 1 minute, 29 secondsum and and to have some information about the end recipients. Um, now you could send us fake stuff and you just
+1:01:351 hour, 1 minute, 35 secondshad to send us something at all. Um, but but what what what we weren't going to do is just is wire a whole bunch of money to an accounting firm in DC.
+1:01:471 hour, 1 minute, 47 secondsAnd that's what's I I mean it's still largely happening though, isn't it?
+1:01:501 hour, 1 minute, 50 secondsYes. The But we did stuff at least some of it.
+1:01:541 hour, 1 minute, 54 secondsI know. I That's why I'm like I think but I just want to be clear like the standard for sending money out was not a high standard. It was literally please give us the contact information of the
+1:02:031 hour, 2 minutes, 3 secondsend recipients in Africa or anywhere else so we can call them. Uh that's now they could have easily just if they just
+1:02:101 hour, 2 minutes, 10 secondsput a little effort into the fraud, they could have easily gotten some Nigerian scammer or whatever to say, "Yeah, I'm in Africa. You know, just just pretend
+1:02:181 hour, 2 minutes, 18 secondsyou're you're a star starving kid. Find some skinny kid and you know, take a picture of him type of thing." That's all it would have taken. But basically
+1:02:251 hour, 2 minutes, 25 secondsju just the the amount of effort that would have been required to get the Doge to release the money was tiny and easy.
+1:02:341 hour, 2 minutes, 34 secondsUm they weren't even willing to do that.
+1:02:371 hour, 2 minutes, 37 secondsWell, the scary thing is that waste, fraud, and abuse that's being sent out in the US, those people that are getting it and don't want it turned off can allocate
+1:02:451 hour, 2 minutes, 45 secondstowards political causes to stop you from doing it.
+1:02:481 hour, 2 minutes, 48 secondsYes. I mean, um you have like the quality learing center of Minnesota, right? you know, with no kids and they
+1:02:551 hour, 2 minutes, 55 secondsliterally could not spell learning on the sign on the outside of the building.
+1:03:001 hour, 3 minutesIt's perfect irony. It it it's like a fire truck on fire. A learing center spelled wrong.
+1:03:061 hour, 3 minutes, 6 secondsYeah. Like this is like truth is stranger than fiction. Yeah.
+1:03:101 hour, 3 minutes, 10 secondsUm quality learing center. [laughter] Yes. Extra irony. Yeah.
+1:03:161 hour, 3 minutes, 16 secondsBut that what what was the quality center? I'm like, wow.
+1:03:231 hour, 3 minutes, 23 secondsUh, you know, this is one of the funny things because like my concern with AI stuff is that when when there's a large portion of people getting free money, Yes.
+1:03:301 hour, 3 minutes, 30 secondsand there's a large portion of people working, there's going to be a lot of anger.
+1:03:341 hour, 3 minutes, 34 secondsBut then I But it's actually happening now and there's a lot of anger, but also not a lot of action like direct daily action.
+1:03:411 hour, 3 minutes, 41 secondsThere's political action, there's complaints, but these fraudsters like Quality Quality uh leing Quadly Quality Ling Quality Laring got exposed, but now
+1:03:491 hour, 3 minutes, 49 secondswe're hearing they've got it in Washington and Ohio and it's all over the country. California is the worst by far.
+1:03:551 hour, 3 minutes, 55 secondsWhat percentage of our economy do you think is fraudulent government expenditures?
+1:04:021 hour, 4 minutes, 2 secondsWell, if you say like uh waste and fraud like like waste meaning just money is spent but not no good comes of it. um uh
+1:04:111 hour, 4 minutes, 11 secondsfraud being like not only does no good come of it, but somebody is enriching themselves. Yeah.
+1:04:151 hour, 4 minutes, 15 secondsUm my guess is that's at least one or two trillion.
+1:04:201 hour, 4 minutes, 20 secondsThat's that's like 20. Was that 20% or what?
+1:04:231 hour, 4 minutes, 23 secondsWell, the I'm not sure what the federal spending will be seven. Yeah, it's it keeps increasing%. It's one trillion would be one say 17th.
+1:04:321 hour, 4 minutes, 32 secondsThe two trillion be 27. I like what's wasteful. What what's either wasteful or fraudulent is probably equal to the entire deficit like roughly two trillion.
+1:04:411 hour, 4 minutes, 41 secondsCan we fix it? Oh, no.
+1:04:451 hour, 4 minutes, 45 seconds[laughter]
+1:04:461 hour, 4 minutes, 46 secondsMaybe that's like Well, you you're hoping for a different answer. But I do have a solution.
+1:04:501 hour, 4 minutes, 50 seconds[laughter]
+1:04:511 hour, 4 minutes, 51 secondsUh there maybe maybe the solution was get starship or one of Mars. We're starting over.
+1:04:561 hour, 4 minutes, 56 secondsUm all right, let's go. Uh this is why so this is why I think basically if we
+1:05:041 hour, 5 minutes, 4 secondsdon't have super intelligence and and robots like my conclusion was at the end of the day like uh at the end of the day the re the
+1:05:121 hour, 5 minutes, 12 secondsreality is um even if you deleted all of the fraud and waste uh would you have a sound economy in the future in America or Europe? The answer is no.
+1:05:221 hour, 5 minutes, 22 secondsMhm.
+1:05:221 hour, 5 minutes, 22 secondsBecause the birth rate has been too low right? So you just just with senior citizen uh entitlements uh you would go
+1:05:301 hour, 5 minutes, 30 secondsbankrupt even if you eliminated all waste and fraud. So that that means that the the the only solution to not going bankrupt is super intelligence robots.
+1:05:391 hour, 5 minutes, 39 secondsMaximizing productivity to match the requirements of an aging population I guess.
+1:05:431 hour, 5 minutes, 43 secondsYeah. Um and this is a huge problem they have in Japan and and Korea and Hong Kong. Um like they're just a little further
+1:05:511 hour, 5 minutes, 51 secondsalong. But we'll have the same issue here in America. So, oh, like the only the only path basically the only the only solution to
+1:05:591 hour, 5 minutes, 59 secondsthe national debt um that doesn't involve like total societal collapse and and bankruptcy is super intelligence and robots. So, that's that that that's like
+1:06:071 hour, 6 minutes, 7 secondsmaybe you know I'm not exactly sure if that's a wide pool or not, but um but that it is literally the the only path is super intelligence and robots.
+1:06:181 hour, 6 minutes, 18 secondsAnd I think the most likely outcome, I really do, is is universal high high income um where someone in the future will be have more resources than I do.
+1:06:321 hour, 6 minutes, 32 secondsThat I agree, but I would I would average I would describe it a different way, right? So like a poor you said a poor person today has better healthcare than say someone 100 years ago than like the oil unequivocally. Like we didn't have
+1:06:401 hour, 6 minutes, 40 secondsantibiotics [laughter] 100 years ago. So like like you know you could get like a cut on your finger and die. What do you think if would happen if you post on an X right now that
+1:06:491 hour, 6 minutes, 49 secondspeople in the United States who make $15,000 a year are high income high income people? Like the average person is going to be like you're insane.
+1:06:551 hour, 6 minutes, 55 secondsThey're poor even though their standard of living is way higher.
+1:06:571 hour, 6 minutes, 57 secondsSo I agree the standard of living is going to increase dramatically due to the low cost of labor. Yes.
+1:07:031 hour, 7 minutes, 3 secondsBut I do think that the psyche of many people I I think there's a lot of people who look at you or anybody successful and they think I deserve what they have.
+1:07:101 hour, 7 minutes, 10 secondsUh yeah.
+1:07:121 hour, 7 minutes, 12 seconds[sighs]
+1:07:141 hour, 7 minutes, 14 secondsI mean, my mind is a storm and it's not always a happy storm. So, like people should really uh I think most people wouldn't want to
+1:07:211 hour, 7 minutes, 21 secondsbe me to be honest. Uh like the stress level it may seem like like they'd want some part of it but like then it's like
+1:07:281 hour, 7 minutes, 28 secondsoh also you have like a mountain of responsibilities like insane stress every day.
+1:07:341 hour, 7 minutes, 34 secondsUh bro, I I've got I think 30 employees. Yeah.
+1:07:381 hour, 7 minutes, 38 secondsAnd we're pulling in here and I'm like no way. Like how how does he do it?
+1:07:411 hour, 7 minutes, 41 secondsIt's it's hard enough. And and not just you, but every CEO who's managing 30,000 plus multiple companies, I'm like, ain't
+1:07:481 hour, 7 minutes, 48 secondsfor me, man. You know, I'll complain on the internet for money. Yeah.
+1:07:521 hour, 7 minutes, 52 secondsUm I I honestly think most it's very few people would actually want to be me if they if they knew what that what that actually But these are people who actually meant
+1:08:011 hour, 8 minutes, 1 secondindeed. But these are people who suffer the misconceptions. Uh they they see you on TV and they I mean these people genuinely think you don't work. They
+1:08:081 hour, 8 minutes, 8 secondsuh Yeah. I I I I work every waking hour pretty much.
+1:08:131 hour, 8 minutes, 13 secondsThey So I I I I I think that, you know, as you mentioned, people who who grew up with money, they they're the ones critical of wealth. Yes.
+1:08:211 hour, 8 minutes, 21 secondsI think that even when we dramatically increase the standard of living through dramatically reducing the cost of labor, they're going to be be people who think
+1:08:281 hour, 8 minutes, 28 secondsthe grass is always greener. They're gonna they're gonna they're they're gonna be they're gonna have access to food whenever they want almost free of charge, high-speed transport, and they're going to see you in a spaceship
+1:08:371 hour, 8 minutes, 37 secondsand say, "I deserve that." Well, actually, I think anyone will be able to go on a spaceship in the future.
+1:08:421 hour, 8 minutes, 42 secondsBut you're going to have the good spaceship.
+1:08:441 hour, 8 minutes, 44 secondsI mean, like, you're going to have you're going to have better things than everybody else even when we get to that point.
+1:08:491 hour, 8 minutes, 49 secondsNot no I think there'll be fewer and fewer there'll be less and less that I have that anyone else cannot have.
+1:08:551 hour, 8 minutes, 55 secondsUm I mean if you take say uh phones I I I can't really get a better phone than somebody else. Yeah.
+1:09:011 hour, 9 minutes, 1 secondUm I can't get a better video game than somebody else. Um so I think the you know there's like lots of things
+1:09:091 hour, 9 minutes, 9 secondsthat I I can't really do better than better than you know I I anyone else. Yeah, I I see what you're saying.
+1:09:151 hour, 9 minutes, 15 secondsThere'll be more and more. I I think my vision of uh true ASI after the the sing like when the singularity is complete. I genuinely think that you'll be able to
+1:09:231 hour, 9 minutes, 23 secondspull up uh Grock and say design for me a jetpack and it'll go and give you the schematic. Yeah. Optimus will make it.
+1:09:291 hour, 9 minutes, 29 secondsYep. And then it'll say jetpacks are pretty dangerous. I mean the best best case scenario.
+1:09:331 hour, 9 minutes, 33 secondsBut you're going to you're going to say I want you to if you go 3D, you know, your probability of death is much higher than if you stay on the ground.
+1:09:411 hour, 9 minutes, 41 secondsYour engine breaks in your car. You stop. Your engine breaks in the air and you fall to death.
+1:09:451 hour, 9 minutes, 45 seconds[laughter]
+1:09:451 hour, 9 minutes, 45 secondsprobability of death with a jetpack is pretty high.
+1:09:481 hour, 9 minutes, 48 secondsBut but I you know my my vision is uh once we have like true ASI is at that point well beyond us. You can be like I
+1:09:551 hour, 9 minutes, 55 secondsneed a car that can get 100 miles to the gallon or you're probably not using gas at that point.
+1:09:591 hour, 9 minutes, 59 secondsUh everything all road transport will be electric.
+1:10:021 hour, 10 minutes, 2 secondsYeah. I I I genuinely think here's another thing that scares me actually. I want I want to walk the back. I'm not scared. I I don't believe in the
+1:10:091 hour, 10 minutes, 9 secondsTerminator scenario and I don't think there's going to be the death of humanity due to misalignment because if the if the artificial intelligence was
+1:10:181 hour, 10 minutes, 18 secondsaccurately assessing everything it needs, it needs humans. It needs humans because we're resilient to electromagnetic storms.
+1:10:231 hour, 10 minutes, 23 secondsYeah. Yeah. Yeah. You could you could say like we're we're like a backup.
+1:10:271 hour, 10 minutes, 27 secondsUh it would just need us to operate efficiently and orderly. And so I think the scary thing is the trans the transition.
+1:10:351 hour, 10 minutes, 35 secondsYes. But the future so I guess I was trying to sketch out like like a you know a future that's reasonably
+1:10:421 hour, 10 minutes, 42 secondsappealing you know um which which is one where somebody can amplify their income greatly by using like rock bots or uh
+1:10:511 hour, 10 minutes, 51 secondsusing you know owning a bunch of autonomous cars man managing a fleet of autonomous cars or or like let's say you're you're in housing construction
+1:10:591 hour, 10 minutes, 59 secondsand and and now you you can get um you know 20 Optimus robots to help you build And so instead of having to to sort of,
+1:11:071 hour, 11 minutes, 7 secondsyou know, do carpentry and plumbing and wiring yourself, it's you're you're just managing a team of robots. Not now. Now not now your income is like 20 times higher than it would have been before.
+1:11:171 hour, 11 minutes, 17 secondsMy uh my so I think that would be like I'm just trying to sketch out like because a lot of times I like ask people okay what's the future you want?
+1:11:261 hour, 11 minutes, 26 secondsUm like you if you could wave a magic wand and say you can have any future you want. What's the future you want? Um and and think about it carefully.
+1:11:351 hour, 11 minutes, 35 secondsBe careful what you be careful what you wish for.
+1:11:371 hour, 11 minutes, 37 secondsThere's a lot of ideology in that question.
+1:11:401 hour, 11 minutes, 40 secondsUm like you know I mean for yourself I don't mean like necessarily for society but what's the future you want for yourself and your friends or that you know that kind of
+1:11:481 hour, 11 minutes, 48 secondsthing. It's it's um but what's the best future you can imagine?
+1:11:511 hour, 11 minutes, 51 secondsI don't I mean obviously there's uh having access to healthcare without being scared like getting sick and robots will be amazing for that. In fact, the only solution
+1:11:591 hour, 11 minutes, 59 secondsindeed and also people need to understand that uh AI access to medical records can find cures for diseases before you come anywhere close to contracting them like genetic or tumors or cancer.
+Chapter 11: Curing aging and colonizing Mars
+1:12:081 hour, 12 minutes, 8 secondsIt's really amazing. And uh I was talking to a guy who said they're already doing research on bespoke medication for uh they take your blood, they run it
+1:12:161 hour, 12 minutes, 16 secondsthrough the system, the training models can see like this guy was healthy 5 years later got cancer and they can find out why. And so that means moving forward they're going to scan you and
+1:12:241 hour, 12 minutes, 24 secondssay you're on a track six years from now to develop cancer. take this pill, you're cured because it gives you the appropriate, you know, recommendations or whatever.
+1:12:311 hour, 12 minutes, 31 secondsThere, by the way, there are actually uh cancers that you can get cured from with a pull pill today. Oh, yeah. Yeah. Yeah.
+1:12:391 hour, 12 minutes, 39 secondsAnd then I think it'll probably be pretty much everything.
+1:12:411 hour, 12 minutes, 41 secondsHave Have you have you talked with anybody about molecular construction research?
+1:12:451 hour, 12 minutes, 45 secondsUm well, I mean, if you're talking about like say synthetic RNA, I think I think there's a lot of potential for that. I was talking to one researcher who said
+1:12:511 hour, 12 minutes, 51 secondsthat true ASI is going to when we map uh molecular construction DNA RNA etc IV
+1:12:571 hour, 12 minutes, 57 secondstherapies to deage you like the the cure cure for aging uh and all genetic ailments and just
+1:13:071 hour, 13 minutes, 7 secondsthere's questions there about how do you have let's let's say we stabilize in 10 years at like 7 billion people but
+1:13:141 hour, 13 minutes, 14 secondspublic super intelligence cures tennis with an IV therapy. I mean,
+1:13:221 hour, 13 minutes, 22 secondsdo we just have an immortal population or uh [laughter] not everyone will will choose that? That's true.
+1:13:291 hour, 13 minutes, 29 secondsYeah. I guess you you you'd have like but I mean like if if you say like is it possible to to just to to cure aging? I
+1:13:361 hour, 13 minutes, 36 secondsI think the answer is definitely these are the these are the things I do I do then I ask people when do you want it cured?
+1:13:441 hour, 13 minutes, 44 secondsHow soon? And bear in mind if if if there's widespread cure uh the current power structure stays in place. Yep.
+1:13:531 hour, 13 minutes, 53 secondsThis is the Do you like it now or like it in a year or two or three?
+1:13:591 hour, 13 minutes, 59 secondsI I I don't I what what happens what what happens when we when we cure aging? Yeah.
+1:14:061 hour, 14 minutes, 6 secondsAnd uh you could effectively turn someone back to the age of like 28 through Let's turn him into a baby. That'd be pretty funny if you just OD on like anti-aging drugs. Well, I mean,
+1:14:151 hour, 14 minutes, 15 secondsyou come back and find your buddies like a baby on the floor. It's like, bro, you had too much.
+1:14:211 hour, 14 minutes, 21 seconds[laughter] Now have to give you the antidote and like and like extra Asia overdosing on the anti
+1:14:291 hour, 14 minutes, 29 seconds[laughter]
+1:14:301 hour, 14 minutes, 30 secondslike damn, I took too much of that rejuvenation serum, you know, but there's a political repercussion to 10 minutes instead of one, you know.
+1:14:371 hour, 14 minutes, 37 seconds[laughter]
+1:14:381 hour, 14 minutes, 38 secondsBe pretty funny. you we'll have near it's like god damn it I'm 12 years old overdosing we're going to have
+1:14:461 hour, 14 minutes, 46 seconds[laughter]
+1:14:471 hour, 14 minutes, 47 secondslike now now you can't like buy alcohol or anything or or get a bank account I think actually I'm going to answer my own question this is why we had to go to Mars
+1:14:551 hour, 14 minutes, 55 secondsor or beyond because if people are immortal but they also want to have babies sometimes then population growth is Yeah. Yeah. So then we just go to other
+1:15:031 hour, 15 minutes, 3 secondsstar systems and you know probably have can probably have trillions of people.
+1:15:071 hour, 15 minutes, 7 secondsWhat's your uh what's your timeline for uh Mars colonization?
+1:15:131 hour, 15 minutes, 13 secondsUm I I think we'll I think I think it's I don't want to jinx it, but I think
+1:15:221 hour, 15 minutes, 22 secondsSpaceX will probably land a Starship on Mars in within five or six years. I hope so.
+1:15:271 hour, 15 minutes, 27 secondsNo not with people initially because we need to make sure the landing system works. Um, but for the for the moon, um, I mean, I'm hopeful we we we do
+1:15:351 hour, 15 minutes, 35 secondsuncrrewed landings, uh, in 2028, bro.
+1:15:391 hour, 15 minutes, 39 secondsAnd and and we've got a decent shot of of doing crude landings in 28 at the end of 28 on the moon and and then being able to take a shitload of people to the moon.
+1:15:471 hour, 15 minutes, 47 secondsLike anyone who like like I my prediction going back to universal high income, what I mean by universal high
+1:15:551 hour, 15 minutes, 55 secondsincome, maybe that's an understatement, uni universal epic income.
+1:15:591 hour, 15 minutes, 59 secondsThat sounds better. I I think like where anyone can go to the moon or Mars if they if they want to.
+1:16:061 hour, 16 minutes, 6 secondsI think uh probably that would be cool.
+1:16:081 hour, 16 minutes, 8 secondsI think the companies that you have are doing the most important work uh on the planet at all. Period. Um
+1:16:171 hour, 16 minutes, 17 secondsspace colonization. I completely agree with you. You make your arguments. I'm like uh make humanity resilient to extinction. Uh electric cars universal standard.
+1:16:281 hour, 16 minutes, 28 secondsI uh I say this with no with no dis disrespect, but you know, a lot of people say your timelines you give are are sometimes like you're off. Like you'll say, "Oh, it's going to be in three years." And that doesn't happen.
+1:16:361 hour, 16 minutes, 36 secondsUm well, yeah, my rebuttal to that is that I might be late, but I always deliver. Um and uh I've been I've
+1:16:451 hour, 16 minutes, 45 secondsactually been early many times, but the press never reports on when I'm early.
+1:16:491 hour, 16 minutes, 49 secondsThey only report on when I'm late because the because the negative cells, you know.
+1:16:521 hour, 16 minutes, 52 secondsWell, the the news is has obviously has a strong negative bias. Um, I mean like the like the like newspapers seem to be
+1:17:011 hour, 17 minutes, 1 secondbasically be trying to answer the question, what's the worst thing that happened on Earth today? Um, yeah, they have a blades every day.
+1:17:071 hour, 17 minutes, 7 secondsAnd Earth's a big place. There's something terrible that happened somewhere on Earth every day.
+1:17:121 hour, 17 minutes, 12 secondsSo, you read the newspapers, you be like, man, Earth sucks. But actually, it doesn't. Go out go out and touch some grass. Indeed.
+1:17:181 hour, 17 minutes, 18 secondsSo, you know, um, maybe late, but I always deliver it. and uh a bunch of times been early and way ahead of it and yeah, there's no press about that.
+1:17:271 hour, 17 minutes, 27 secondsYou know, I I like I'll talk to a family member and they're like, "Oh, he always says it's going to be a few years." And my response is, "I don't care." Like there's somebody working on Starship who just caught a skyscraper multiple times.
+1:17:381 hour, 17 minutes, 38 secondsLike the largest flying object um ever made was just caught with a you know, pair of giant mechanical chopsticks.
+1:17:461 hour, 17 minutes, 46 secondsStar Trek: The Next Generation is the greatest show mankind has ever made.
+1:17:481 hour, 17 minutes, 48 secondsIt's my favorite show. I will watch I've watched it probably like six times through over and over again. Every few years I come back. Damn. You know the dialogue. Absolutely. How much I love the show.
+1:17:571 hour, 17 minutes, 57 secondsAnd uh there's that scene in the in the remake with uh Chris Pine, I think his name is where he pulls up to the Starbase and he sees the gigantic ships
+1:18:041 hour, 18 minutes, 4 secondsand I'm like I love it. We want more of that. Yeah. Yeah. That's cool.
+1:18:071 hour, 18 minutes, 7 secondsSo the last thing I'll say is we're as we're kind of winding up is uh looking at the mass production of content through AI and questioning my own future. My attitude was like, I'll just
+1:18:151 hour, 18 minutes, 15 secondstake everything, put it in Tesla and SpaceX, sit back and let the automation take over, and I don't need to own the fleet of cars myself. I'll just, you know, take a dividend or whatever
+1:18:231 hour, 18 minutes, 23 secondsthrough the shares, and, you know, be part owner through whatever. Just sit back and let AI take over and trust that the uh self-driving cars are going to make money somehow.
+1:18:321 hour, 18 minutes, 32 secondsUm, yeah, I I I [laughter] think it would you're not like if if you put money as SpaceX and Tesla, I think the probability of it of it being worth a lot in the future is very high.
+1:18:411 hour, 18 minutes, 41 secondsCertainly has been true thus far. I'll I I'll tell you something. When uh when you were buying Twitter, the Tesla stock price went down. Yeah. Yeah.
+1:18:491 hour, 18 minutes, 49 secondsAnd and I and I immediately said to I was like sitting in a room and I'm like people are selling because of political or cultural nonsense that has nothing to do with the merit of Tesla. So I immediately bought a bunch.
+1:18:581 hour, 18 minutes, 58 secondsYeah.
+1:19:001 hour, 19 minutesI'm like that's stupid. I was like the dude clearly noticed what he's doing.
+1:19:021 hour, 19 minutes, 2 secondsGetting mad at him for doing something else is dumb.
+1:19:051 hour, 19 minutes, 5 secondsUh yeah. I mean I mean when I took Tesla public u you know market cap was about one and a half billion. It's now a
+1:19:121 hour, 19 minutes, 12 secondsthousand times higher. [laughter] Well, I'm I'm happy with it. Thousand's a lot, you know. Yeah. Yeah.
+1:19:181 hour, 19 minutes, 18 secondsUm I'm I'm you know, is is there is there is there anything you think we uh It's a pretty good return. It's fantastic. I'm happy.
+1:19:261 hour, 19 minutes, 26 secondsIs there anything you think we we we should hit on or you want hit on or you wanted to say before we wrap up?
+1:19:311 hour, 19 minutes, 31 secondsUm I think people should be probably are on the side of being optimistic about the future. Um and and they should think
+1:19:401 hour, 19 minutes, 40 secondsabout like you know put serious thought into what is the future that you want um and maybe the future want that you want for yourself and for for everyone and um and then try to make that future real.
+1:19:511 hour, 19 minutes, 51 secondsThis this is why recently I I I describe myself as maximalist.
+1:19:551 hour, 19 minutes, 55 secondsLet's just push as fast as we can to get past the transitory period which is tumultuous and get to that 10 to 15 years where it then it's kind of just
+1:20:031 hour, 20 minutes, 3 secondslike well you know we have whatever we want.
+1:20:051 hour, 20 minutes, 5 secondsYeah. medical treatment, building houses going to be fast and easy. Robots will do it for you. The cost will be minimal.
+1:20:101 hour, 20 minutes, 10 secondsI don't know what that economy looks like, but you know, I I think capitalism, the historical capitalism is over, and there's some form of
+1:20:181 hour, 20 minutes, 18 secondscapitalism that will exist, but it's going to be different.
+1:20:201 hour, 20 minutes, 20 secondsWell, capitalism is just is is just the free market, which the free market is just like providing goods and services to people at that they want at prices
+1:20:281 hour, 20 minutes, 28 secondsthey can afford. That's that's really it's not much more complicated than that. Um, and that'll still be true of of super intelligence. Um I I do think
+1:20:351 hour, 20 minutes, 35 secondslong term that the currency that uh will not be dollars. It will be measured in energy and and mass um sort of kind of
+1:20:451 hour, 20 minutes, 45 secondsem equals MC² type thing. It's just it's just like [laughter] you know it's it's just going to be like or or you could say like wage and tonnage type of thing.
+1:20:531 hour, 20 minutes, 53 secondsUm but uh in terms of of a time frame for let's call it universal epic income uh
+Chapter 12: “Universal Epic Income” within five to ten years
+1:21:011 hour, 21 minutes, 1 secondis it's not that far into the future. I would say somewhere between five or at most 10 years. I feel like it's faster than that.
+1:21:101 hour, 21 minutes, 10 secondsUh okay, great. Well, that's you think universal epic income will be sooner than 5 years.
+1:21:151 hour, 21 minutes, 15 secondsYes. Because the rate of improvement of AI 6 months ago I was like epic income though. Yes. Okay.
+1:21:231 hour, 21 minutes, 23 secondsYeah. Like [laughter] I I I think this and by epic you can have anything you want. Yes.
+1:21:271 hour, 21 minutes, 27 secondsIn five less than five years like what three or four?
+1:21:311 hour, 21 minutes, 31 secondsOh okay. Well, like to the absolute extreme end, I think we'll be very very close to I think it's going to it's going to it's going to it's exponential growth that the time compression is so
+1:21:401 hour, 21 minutes, 40 secondsquickly the only constraint is physical reality. The only constraint is how fast can the robots build the facilities to get it to us.
+1:21:451 hour, 21 minutes, 45 secondsYeah. So then maybe we're in agreement like the robots have to build.
+1:21:501 hour, 21 minutes, 50 secondsI think I think that like super intelligence in terms of anything digital is is obviously advancing um
+1:21:571 hour, 21 minutes, 57 secondsextremely fast but the anything physical involves atoms like shaping atoms is much harder than moving electrons
+1:22:041 hour, 22 minutes, 4 secondsum and much slower. So you've got to build a lot of robots. Um you've got to solve a crazy number like 10,000 supply
+1:22:131 hour, 22 minutes, 13 secondschain issues. Um and uh let SA take over. It'll do it faster.
+1:22:181 hour, 22 minutes, 18 secondsNo, it it it has no hands, you know. I'm saying, you know.
+1:22:211 hour, 22 minutes, 21 secondsOh, no. I know. I'm just saying the management of distribution.
+1:22:241 hour, 22 minutes, 24 secondsYeah. It will certainly be an amplification. Um and and if it's using people, you know, humans as a meat proxy instead of robots. Yeah. Have I been a
+1:22:331 hour, 22 minutes, 33 secondsgood meat proxy? You know, um yeah, we're we're valuable.
+1:22:361 hour, 22 minutes, 36 secondsSo gentic. [laughter] It is. It is pretty crazy. Uh, someone just gave me a a Grockbot prompt for uh writing a newspaper every day.
+1:22:461 hour, 22 minutes, 46 secondsI'm just like, "Oh my god." Like my workload is almost So I I I work like 16 hours. It's only It's only going to get better.
+1:22:521 hour, 22 minutes, 52 secondsI know. But it but it also kind of means like I'm looking at obsolescence of myself.
+1:22:581 hour, 22 minutes, 58 secondsUm I'd say like force amplification of yourself is what's happening objectively.
+1:23:041 hour, 23 minutes, 4 secondsIt's it's it's ideology though. If everybody knows already, they don't need me to give them the news. They need me to explain my views.
+1:23:111 hour, 23 minutes, 11 secondsYeah. Your views on the news. You know, anyone can get the news for free. You just go to Google News like free every day. Yeah.
+1:23:161 hour, 23 minutes, 16 secondsUm but views on the news that that that has, you know, I think people still value that from you. You know, I've got uh like almost 2.8 million followers.
+1:23:251 hour, 23 minutes, 25 secondsOkay.
+1:23:261 hour, 23 minutes, 26 secondsWe post all of our videos. Some of them will get hundreds of thousands, some get a couple million.
+1:23:301 hour, 23 minutes, 30 secondsYou are uh X is is I think the second best for us.
+1:23:351 hour, 23 minutes, 35 secondsuh based on like viewership and engagement to revenue. Okay. But it is still lower than YouTube.
+1:23:421 hour, 23 minutes, 42 secondsYeah. Yeah. I think we would need to fix that.
+1:23:441 hour, 23 minutes, 44 secondsI was really hope like when you guys like the like the the the foreign bot problem of exploiting where they were like they would make threads and then all just reply to each other and all that crazy stuff.
+1:23:541 hour, 23 minutes, 54 secondsWhen that was gone, I was like I was hoping like if X can rival not even be better than YouTube, I can stop
+1:24:031 hour, 24 minutes, 3 secondsworrying about YouTube. and we can just be like this is the platform where the conversation exists if we can just match that level of revenue and then do our
+1:24:101 hour, 24 minutes, 10 secondsown external sales. Do you feel like I mean you're going to say yes I imagine like we're getting we're going to get there. I I was super excited when I
+1:24:191 hour, 24 minutes, 19 secondsI hope so. I mean we are seeing like um all-time highs like um like I'd say almost every week or every other week uh
+1:24:261 hour, 24 minutes, 26 secondswe see an all-time high in terms of user seconds.
+1:24:301 hour, 24 minutes, 30 secondsAwesome. Um, and like like A6C just put out a thing showing that like I think almost every other social network or media whatever YouTube included I think
+1:24:391 hour, 24 minutes, 39 secondsmaybe YouTube went up I don't know but every like all all I think almost every other social network declined in user seconds and we increase
+1:24:461 hour, 24 minutes, 46 secondsit's uh because it's the only space that matters and I don't I don't mean YouTube and Tik Tok or whatever for influence like like like if like if
+1:24:541 hour, 24 minutes, 54 secondsyou're if you're a smart person like or like and or like like you know not not just social media influencer, but an
+1:25:021 hour, 25 minutes, 2 secondsactual like real world influencer, you're your own ex. Yep.
+1:25:051 hour, 25 minutes, 5 secondsUm it's it's where it's where the smart people are. So um you know um like world leaders are not really making their you know uh statements on TikTok, you know.
+1:25:161 hour, 25 minutes, 16 secondsThat'd be cheesy, right? Isn't it wild how like we're at war with a country and their leader is tweeting? I'm sorry, not tweeting. Posting.
+1:25:221 hour, 25 minutes, 22 secondsYeah. Yeah. Just posting [laughter] whatever.
+1:25:241 hour, 25 minutes, 24 secondsI'm not sure what the right word is, but just posting. Yeah. Yeah. Posting.
+1:25:281 hour, 25 minutes, 28 secondsYeah. Uh Do do you I don't know is it top of mind for you like the timeline of when like the growth rate of revenue through X for the partner program or the
+1:25:361 hour, 25 minutes, 36 secondscreator program is there like a timeline where we can expect money to be for average people based on views or something? I don't know how to describe it.
+1:25:431 hour, 25 minutes, 43 secondsI mean I mean look I'd love to have people join the company and help solve this problem.
+1:25:481 hour, 25 minutes, 48 secondsUm but I I do think it's you know I think we're we're making progress um with the algorithm and with the the creator
+1:25:571 hour, 25 minutes, 57 secondsprogram. It's often two steps forward, one step back. Uh so it's not like, you know, constant upward trajectory. So we do dumb stuff all the time.
+1:26:051 hour, 26 minutes, 5 secondsUm one thing I think that is is really important is that we've open sourced our al algorithm. Um so you can at least uh
+1:26:111 hour, 26 minutes, 11 secondsyou know you can ask your ask or cl or whatever Gemini to look at the algorithm and and say what's about it.
+1:26:191 hour, 26 minutes, 19 secondsYou know there's there's pros and cons to that though, right? Like you know I I we do change it a lot. So like it's not staying the same. So when when issues
+1:26:271 hour, 26 minutes, 27 secondsare identified, then we we we try to fix them. Um I I just I fear a world where influencers just say, "Hey Grock, what should I post?" And it's like, "This
+1:26:341 hour, 26 minutes, 34 secondswill do well." And they go, "Okay." And it's not.
+1:26:371 hour, 26 minutes, 37 secondsWe'll give Brock will actually quite be quite good. I mean, Grock is the best uh at at X because it's trained on X and it's the only one. It's the only AI
+1:26:451 hour, 26 minutes, 45 secondsthat's allowed to be trained on X. The other ones, you know, aren't allowed to.
+1:26:481 hour, 26 minutes, 48 secondsIs that the You know what? You know what I don't understand is like I mean like debating with Grock on on X, you better bring your agame. Yeah.
+1:26:561 hour, 26 minutes, 56 secondsI mean, Grog is really good with it. Uh, well, it's the only one that's not.
+1:26:591 hour, 26 minutes, 59 secondsIt's like people like say blah blah blah. I never said this. And then Grock will look it up. Actually, you did say this and the following on this date uh on this, you know, on you said it on
+1:27:081 hour, 27 minutes, 8 secondsReddit and you said it on X and you said it on YouTube and then and these are the exact words you used.
+1:27:131 hour, 27 minutes, 13 seconds[laughter]
+1:27:141 hour, 27 minutes, 14 secondsIt's like does the arguing with Grog is hard.
+1:27:161 hour, 27 minutes, 16 secondsWhere does Open AI and andropic get their data from?
+1:27:201 hour, 27 minutes, 20 secondsUm, like they I guess they scan the internet. Um, I mean you can you you can I think pay Reddit whatever like 1550 or
+1:27:291 hour, 27 minutes, 29 seconds$60 million a year and and get their content which OpenAI has done. Um the worst data set to train off of.
+1:27:351 hour, 27 minutes, 35 secondsYeah. Yeah. Um it's also like undermined I think Reddit's like long-term value.
+1:27:401 hour, 27 minutes, 40 secondsYeah. So um because if if all the AI can train on Reddit, why do you need to go to Reddit?
+1:27:451 hour, 27 minutes, 45 secondsYou uh X is the best data set. I I so this is what I've been saying for a long time. Uh and you can tell me I don't know if it's the best, but it's
+1:27:521 hour, 27 minutes, 52 secondsit's pretty great. I think YouTube YouTube I my in my opinion YouTube is the best data set really.
+1:27:571 hour, 27 minutes, 57 secondsYeah. Because it's the most amount of content.
+1:27:591 hour, 27 minutes, 59 secondsYeah. But uh in terms of what's happening in the world in real time, nobody can compete with X. So my my opinion is I I I always say I don't
+1:28:071 hour, 28 minutes, 7 secondsthink I don't think you bought Twitter because of free speech issue. I think that played a role. But I think that was it was I'd say the number one issue actually.
+1:28:161 hour, 28 minutes, 16 secondsYeah.
+1:28:161 hour, 28 minutes, 16 secondsWhy else would I buy it? Because amazing financial return.
+1:28:191 hour, 28 minutes, 19 secondsThe best data set for AI training. I that literally was not I wasn't thinking about that at all. Wow.
+1:28:241 hour, 28 minutes, 24 secondsThat's my prediction. I'm like because I hope it I hope it turns out I hope that that turns out to be true. Uh real time photo video and thought on
+1:28:321 hour, 28 minutes, 32 secondsworldly events from world leaders from from the I do think I do think it's it's it is an ace in our hands. Uh um I I don't I think Google's got a better
+1:28:401 hour, 28 minutes, 40 secondshand of aces than we do to be clear. I'm trying to just be realistic.
+1:28:431 hour, 28 minutes, 43 secondsI don't touch any of their stuff. You know what I mean? Like I I hear that they're Nan's benchmarking really well, but I'm like I've tried it and it just doesn't land for me.
+1:28:511 hour, 28 minutes, 51 secondsUh you YouTube is a massive massive asset that Google has. Um they've got Gmail.
+1:28:581 hour, 28 minutes, 58 secondsUm Oh wow. Yeah.
+1:29:001 hour, 29 minutesYou know, I go to uh like I'll ask all of the different models like show me how you like what works on YouTube and what doesn't. And Google gave me the
+1:29:081 hour, 29 minutes, 8 secondsstupidest advice imaginable. Like I I heard it was Benjamin really well and it it effectively told me to be Mr. Mr.
+1:29:141 hour, 29 minutes, 14 secondsBeast and I'm like but I do news like I don't what I [laughter] what like just start going on my channel and giving out money and running contests. It's like Mr. Beast does real
+1:29:221 hour, 29 minutes, 22 secondswell and I'm like sure I guess I go on those not your style indeed. It doesn't understand it needs to look up your style and and suggest things that are good given that that would make sense for you.
+1:29:321 hour, 29 minutes, 32 secondsYeah. Grock gives me all news politics and culture and like tell me what world leaders are saying. It it generally it looks at my account and understands the things that I'm interested in.
+1:29:391 hour, 29 minutes, 39 secondsYeah. You know, Grock's gonna I think the upcoming Grock versions are going to be like very good there.
+1:29:471 hour, 29 minutes, 47 secondsI suppose if we're just kind of chilling and we have a couple more questions. I mean, the only thing I could ask is order some McDonald's or something. Yeah. Say like Taco Bell.
+1:29:541 hour, 29 minutes, 54 secondsWhy don't you guys just start yelling at each other for the the clickbait?
+1:29:571 hour, 29 minutes, 57 seconds[laughter]
+1:30:001 hour, 30 minutesRip your mic off.
+1:30:011 hour, 30 minutes, 1 secondI just can't pretend to be mad about things that are so fake.
+1:30:061 hour, 30 minutes, 6 secondsI know. It's like, you know, uh, like, let me ask you this.
+1:30:101 hour, 30 minutes, 10 secondsIf you wanted to, would you be legally or contractually able to just liquidate your shares in all your companies? U, in theory, I could do that. Yeah.
+1:30:181 hour, 30 minutes, 18 secondsBut, um, but I mean, people would probably be a little puzzled as to why I'm doing that. And but the share prices would tank.
+1:30:251 hour, 30 minutes, 25 secondsIt would destroy like functionally it would destroy the value of the shares you're trying to sell.
+1:30:281 hour, 30 minutes, 28 secondsYeah. Market cap would decline massively. If I if I try to liquidate all my shares, that would be nuts. I mean, people would be like, "Oh, he has no faith in the future of the
+1:30:371 hour, 30 minutes, 37 secondscompanies." Yeah.
+1:30:381 hour, 30 minutes, 38 secondsUh that it would cause massive strife if I try to liquidate my stock.
+1:30:421 hour, 30 minutes, 42 secondsBut even even for like the value of SpaceX, if you were going to if they said, "We're going to wealth tax you 10%." If you had to liquidate 10% of your shares, it would cause a cascade failure.
+1:30:511 hour, 30 minutes, 51 secondsYeah. Um it would it would be bad. Um certainly. Um Yeah. Yeah. Yeah. Um
+1:31:001 hour, 31 minutesbut yeah, we should like said robots and super intelligence will make this whole moot.
+1:31:051 hour, 31 minutes, 5 secondsUm because like everyone will have as much stuff as they want. Universal epic income in 5 to 10 years is my prediction.
+1:31:121 hour, 31 minutes, 12 secondsDon't you think some people will just gorge themselves though? You know, it'll be like Taco Bell's free. I'll take 50. I mean Taco Bell's very affordable.
+1:31:211 hour, 31 minutes, 21 secondsYeah, [laughter] you you could you could I mean I don't know if like you'd have to be a pretty big human to eat like three burritos like in a row.
+1:31:301 hour, 31 minutes, 30 secondsYeah. I mean those things like they're hefty.
+1:31:331 hour, 31 minutes, 33 secondsI think uh it's like the sheer Yeah.
+1:31:361 hour, 31 minutes, 36 secondsvolume and mass of a Taco Bell burrito is But it doesn't like Wow, this is a hefty thing. I can eat probably like 10 tacos.
+1:31:431 hour, 31 minutes, 43 secondsTacos, sure. But burritos, I mean, I'd like to order something. Let's just order Taco Bell. Shall we Should we eat or whatever? What? What are you guys? Yeah, sure.
+1:31:511 hour, 31 minutes, 51 secondsWhat What are you guys doing late tonight? Nothing.
+1:31:531 hour, 31 minutes, 53 secondsNothing. You want hang out with you? Yeah, sure.
+1:31:551 hour, 31 minutes, 55 secondsAll right. What's uh What does Elon do for fun?
+1:31:571 hour, 31 minutes, 57 secondsUm I mean, aside from riding around those little cyber truck, it was awesome.
+1:32:001 hour, 32 minutes[laughter]
+1:32:001 hour, 32 minutesYeah, I guess we just hang out all night if you want. Hell yeah. You play poker? No.
+1:32:051 hour, 32 minutes, 5 secondsAh, all right. [laughter] No, I mean the problem is like I don't want to play a game where I have to put like the time investment I have to put
+1:32:131 hour, 32 minutes, 13 secondsinto poker would be very high in order for me not to suck. Indeed.
+1:32:171 hour, 32 minutes, 17 secondsIndeed. I I I think actually you could you'd end up being one of the better players in the world if you studied.
+1:32:221 hour, 32 minutes, 22 secondsYou're a smart guy. You It's It's Yeah, poker. I'm sure I could do well at poker.
+1:32:271 hour, 32 minutes, 27 secondsYeah, poker exists as a game because they're But yeah, I I mean it would mean like Tesla and SpaceX would do less well because I'd be like in poker.
+1:32:361 hour, 32 minutes, 36 secondsI got a buddy and he believes the only reason he's not rich is because he doesn't kiss ass and because uh nepotism
+1:32:441 hour, 32 minutes, 44 secondsand if only he had the money. And I'm just like, none of that's true. It's not true.
+1:32:491 hour, 32 minutes, 49 secondsRight. You know, if if you're a young guy and you're working on a project, you're doing it because you want to do it. I think poker exists as a game
+1:32:581 hour, 32 minutes, 58 secondsbecause there are people of that mentality where they're just like, "Sure, I understand you can be good at the game, but it's just luck." And it's like, you come you come and sit down
+1:33:051 hour, 33 minutes, 5 secondswith a studied player who's doing math and probabilities for luck. Nah, you're gonna you're gonna get roasted. Uh, that being said, should we eat like real
+1:33:131 hour, 33 minutes, 13 secondsfood? Uh, sure. I don't know. What do you want? Uh, I don't know. Anything.
+1:33:191 hour, 33 minutes, 19 secondsI don't know what's around here, man. I try. I can get anything.
+1:33:211 hour, 33 minutes, 21 secondsI really do appreciate you sitting down with me, man. It's a It's been an absolute pleasure. I love what you do.
+1:33:251 hour, 33 minutes, 25 secondsUh, do you want to try anything out? I mean, I kind of feel like you don't need to.
+1:33:291 hour, 33 minutes, 29 seconds[laughter]
+1:33:301 hour, 33 minutes, 30 secondsNot really. It's Sounds fine. I don't think we stepped on any nuclear, you know, Yeah. No, I mean like there's the war angle.
+1:33:371 hour, 33 minutes, 37 secondsNuclear landmine. Think of that.
+1:33:391 hour, 33 minutes, 39 seconds[laughter]
+1:33:401 hour, 33 minutes, 40 secondsAll right, everybody. One step and it's a mushroom cloud.
+1:33:431 hour, 33 minutes, 43 secondsThat's right. Uh, you can follow me on X and Instagram at Timcast. Thanks for watching the show. Make sure you subscribe. We're doing more of these all the time. And we'll be back next week, of course. Then we'll see you all then.
+1:33:531 hour, 33 minutes, 53 secondsHave a good one.
