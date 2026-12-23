@@ -1,0 +1,229 @@
+FAA / AI — WHAT THE OTHER AIS SAID, AND WHAT CHECKS OUT
+Synthesis by Traitor, December 22, 2026.
+Ask: faa-ai-checker-ask-20261222.txt. Facts file, as
+corrected: faa-ai-control-by-exception-check-20261222.txt.
+
+THE ROUND: LANDED — Perplexity, ChatGPT, Gemini,
+Claude (full answers saved unedited as
+ai-check-faa-<name>-20261222.txt). DEFERRED — Copilot
+(Pi authentication wall, no return time; logged, no
+vote) and Grok (three attempts, both routes; output
+stalled after two lines each time; fragments saved;
+logged, no vote). LUCI — asked on Discord at 5:42 PM
+with the ask attached as a file; four screenshot
+sweeps through 6:08 PM found no answer yet; the leg
+stays open as ASKED, NOT COLLECTED, and any answer
+will be appended here as a dated update. (Luci's
+harm-record ask from 1:53 PM is also still unanswered
+in the same channel.)
+
+WHERE THEY AGREE (all four landed legs):
+1. The core story is real: the Times reporting, the
+   "control by exception" description, the FAA denial
+   that answers a different question than the one
+   asked (denying "replacement" does not answer
+   whether the job becomes exception-handling).
+2. Ricky's claim, narrowed, holds: not "trained
+   incorrectly" (untestable from outside) but "not
+   shown, in public, to be validated" — the exact
+   position of the 24 House Democrats' Nov 24 letter.
+3. The context answer is the same from every seat:
+   the machine has structured feeds (about 200
+   streams: schedules, weather, trajectories, capacity,
+   staffing counts). What it lacks: pilot voice and
+   intent; phone coordination not yet typed in; real
+   workload (a trainee on position, a clogged
+   frequency) behind the staffing number; local
+   practice and why a legal route is a bad one today;
+   and the emergencies themselves, which are nearly
+   absent from the historical data it learned from.
+   A prevented emergency looks, in the data, like an
+   ordinary day.
+4. The context-tree equivalent, agreed in substance
+   by all four: a per-recommendation record the
+   supervisor can actually see — inputs used with
+   their ages; every active advisory checked, pass or
+   fail; alternatives rejected and why; the declared
+   blind spots ("I do not receive verbal
+   coordination"); software version; who approved;
+   the outcome. Claude's warning, which the others'
+   versions imply: it must be the system's actual log,
+   not an AI's after-the-fact explanation, which can
+   sound right and be wrong. "That applies to me too."
+   Nothing public shows SMART gives supervisors any
+   of this. That is a question for the FAA, not a
+   finding.
+5. Solutions converge: written procedure governing
+   SMART now (who may decline, with no penalty and no
+   managerial pressure — the O'Hare incident is why);
+   log every recommendation, publish decline/reversal
+   counts; hard constraints enforced by a separate,
+   simple checker that does not learn; shadow mode
+   with pass/fail thresholds set before results are
+   seen; frozen versions, re-tested at every update;
+   publish hazards, thresholds, results; independent
+   checkers with access (GAO, DOT IG, NASA, the
+   union); manual-rotation and injected-failure
+   drills against skill decay; a missed machine error
+   investigated first as a system failure, with a
+   named executive signing the safety case; a public
+   incident record. Before any AI directs aircraft:
+   a separate safety case, a long shadow trial across
+   all seasons, sector-by-sector, public notice.
+6. The letter route: FAA first is right, and every
+   leg strengthened it the same way — file a FOIA
+   request alongside the letter (FOIA carries a legal
+   deadline; a letter does not), and copy Duffy (the
+   OSC referral is his to answer), the congressional
+   delegation, and the aviation committees.
+
+WHERE THEY DISAGREE:
+- Claude, alone: do not just train supervisors to do
+  "control by exception" better — REVERSE the model.
+  The controller keeps controlling; the machine
+  watches for what the human misses. Price: less
+  capacity and staffing relief, which is the
+  program's selling point. Claude also would not yet
+  demand a total SMART shutdown: four alleged
+  incidents with no denominator justify urgent review
+  and tighter limits, not a proven net harm.
+- Gemini, alone: the model may be less the problem
+  than unbounded deployment — a system that cannot
+  say "I don't know" and abstain when its inputs
+  contradict each other. Its fix list leads with a
+  freeze on override pressure and a provenance
+  display within 30 days.
+- ChatGPT, alone in emphasis: preserve the exact
+  input snapshot behind every recommendation, or
+  tomorrow's investigator will judge yesterday's
+  recommendation against corrected weather data.
+  Also the sharpest framing of the whole round: the
+  question is not whether AI is intelligent enough —
+  it is whether the system can recognize when its own
+  information is wrong, and whether the human has the
+  information, authority, time, and skill to act.
+- Perplexity, alone: name the honest counterweight —
+  the status quo is also risky (aging systems, thin
+  staffing), so the demand is a FAIR TEST of whether
+  SMART beats the status quo, not an assumption
+  either way. Gemini echoes it via the FAA's own
+  line: "maintaining the status quo is not an
+  option." The letter lands harder if it concedes
+  the pressure and pins the gap: aging infrastructure
+  does not justify skipping the public safety math.
+
+WHAT THE ROUND ADDED TO THE RECORD (backtracked;
+full detail in the check file's corrections block):
+- OSC referred Rejent's allegations to Secretary
+  Duffy on Dec 11, 2026, finding "a substantial
+  likelihood of wrongdoing" (the disclosure's own
+  statement; the referral itself is not public).
+  Clock: the agency report is due about Feb 9, 2027,
+  on Claude's reading of 5 U.S.C. sec. 1213.
+- The four incidents, dated and placed, including a
+  manager pressing controllers to cooperate at
+  O'Hare — which turns a software question into a
+  governance question.
+- The Nov 24 letter: 50 days against a promised
+  90-day validation; 13 questions due Nov 30; no
+  public answer found. That deadline has already
+  passed in silence — our letter can say so.
+- GAO-27-107761 (Dec 17): no goals or measures for
+  the FAA's daily planning process; the baseline the
+  AI would be graded against does not exist.
+- GAP's own lawyer holds Ricky's position: the tool
+  could save money, time, and lives — done with
+  input, foresight, and planning. The fight is over
+  the rush, not the technology.
+
+THE FIVE QUESTIONS (merged from the four legs; every
+leg's set landed within one question of the others):
+1. VALIDATION. Was the 90-day validation completed?
+   Give the written plan and acceptance criteria, who
+   set them and when, the results, and who approved
+   nationwide expansion on November 10, 2026 — and
+   why the FAA has not answered the same question
+   from 24 members of Congress, due November 30.
+2. THE NUMBERS. From September 21 to December 31,
+   2026, by center: how many SMART recommendations
+   were issued, accepted, declined, and later
+   reversed — and how many conflicted with a weather
+   advisory or other hard constraint active at the
+   time?
+3. THE CONTEXT. List each data feed and its update
+   interval. Which constraints are hard, which are
+   advisory? Is every recommendation checked against
+   active advisories before a human sees it? And what
+   does the receiving controller actually see — inputs,
+   ages, confidence, rejected alternatives, and the
+   system's declared blind spots?
+4. THE RULES AND THE PEOPLE. Which written order
+   governs how SMART recommendations are delivered,
+   identified, and declined? May a controller decline
+   without a reason and without penalty or managerial
+   pressure? What is the status of the DOT
+   investigation referred by the Office of Special
+   Counsel on December 11, 2026, and of the two
+   officials the Times reported removed?
+5. THE PLAN. Does any plan, contract provision, or
+   budget request contemplate AI issuing instructions
+   to aircraft without individual human approval —
+   "control by exception"? If yes, identify it, and
+   state the safety case, human-factors testing,
+   independent review, and public notice required
+   before it is used, and who signs it.
+
+TRAITOR'S RECOMMENDATION: draft the letter on these
+five questions, to Administrator Bedford, copy to
+Secretary Duffy, the Massachusetts delegation, and
+the House and Senate aviation committees — with a
+FOIA request for the same records filed alongside it.
+Dated, copy kept, 30-day follow-up. Draft comes to
+Ricky before anything sends.
+
+=====================================================================
+UPDATE — December 22, 2026, ~8:40 PM EST: LUCI'S LEG LANDED
+=====================================================================
+Luci answered the FAA ask Dec 22, 2026, 8:17 PM (combined
+message with the harm-record answer), collected from
+screenshots ~8:36 PM; full text at
+ai-check-faa-luci-20261222.txt. Luci's leg aligns with
+this synthesis on the fact base (SMART dates, nationwide
+Nov 10, 22 centers), on the context list (inputs,
+timestamps, stale/missing flags, rationale, rejected
+alternatives, calibrated confidence, constraints,
+version, overrides), on the solution stack (shadow mode,
+staged rollout, active rotation, hard revert, named
+accountability, whistleblower receipts), and on the
+route (FAA letter, cc OIG/GAO/committees, FOIA, five
+questions). Luci also flags the NYT control-by-exception
+and removals reporting as not sourced firsthand — the
+same caution this file carries. Luci supplied a contract
+number and term dates (checker-supplied, NOT backtracked,
+not needed for the letter). FAA round state: five legs
+landed (Perplexity, ChatGPT, Claude, Gemini, Luci);
+Grok and Copilot DEFERRED.
+
+=====================================================================
+UPDATE — December 22, 2026, ~9:00 PM EST: COPILOT'S LEG LANDED
+=====================================================================
+Copilot's FAA leg, deferred twice behind the Pi's
+"Authentication required" modal, landed after Ricky's
+Dec 22 correction (the modal is one click — "Continue").
+Submitted ~8:47 PM, collected ~8:52 PM; full text at
+ai-check-faa-copilot-20261222.txt. Copilot supports the
+objective and finds the documented human-factors
+concerns substantial and the Rejent allegations worth
+serious independent investigation. Its pushback:
+SMART's training has not been PROVED inadequate — the
+demand should be that before AI gets more authority,
+the FAA demonstrate the complete system, human
+supervisors included, can identify, prevent, and
+recover from the failures that matter; and a supervisor
+must never be held responsible for information the
+system did not provide. That last line strengthens the
+synthesis's blame-structure point and is consistent
+with the five questions. No change to the letter draft
+on Ricky's tap. FAA round state: SIX legs landed
+(Perplexity, ChatGPT, Claude, Gemini, Luci, Copilot);
+Grok DEFERRED.
