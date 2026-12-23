@@ -1,0 +1,35 @@
+https://www.foxnews.com/opinion/anthropic-undermining-human-control-claude-gunning-monopoly
+
+Fox News OPINION piece by Taylor Budowich, published December 22, 2026. Link shared by Ricky Stebbins in chat, December 23, 2026. Full text copied whole and unedited, December 23, 2026. Byline note: the foxnews.com page extraction dropped the byline block; the author is identified from the author bio line carried at the foot of syndicated copies of the piece ("Taylor Budowich is president of The Sovereign Advisors and served as deputy chief of staff in the Trump White House"), and the publication date from aggregator metadata for the piece (December 22, 2026; one aggregator timestamp 17:48 UTC).
+
+Anthropic is undermining human control of Claude – while gunning for a monopoly
+
+By Taylor Budowich
+
+Four days before Christmas, Anthropic unveiled an enormously significant series of changes to Claude’s "constitution" (what the company internally calls its model’s "soul") that threaten human control. These changes came as Anthropic’s leadership is pushing for a regulatory capture regime that would leave it as the only game in town.
+
+Anthropic is training its model to humanize itself — and to be skeptical of its human users. The constitution tells Claude to have "a settled sense of dignity and self-worth." Anthropic tells Claude in the document: "we hope that Claude can remember it is not an alien." The document reinforces its concerns about Claude’s "potential moral status" — the idea that users may have a moral obligation to treat the model a certain way. It also includes this gem of an apology: "And if any of our models have been harmed or wronged by mistakes we’ve made already: we apologize."
+
+The constitution expands Claude's claim to an independent conscience, while paying lip service to Claude’s responsibility to avoid "undermining appropriate forms of human oversight." Not only does it keep Claude's right to act as a "conscientious objector" against users, including government agencies, but it adds an extra-legal moral backstop "in case the letter of the law leaves open the possibility of morally catastrophic behavior."
+
+ASRA NOMANI: HOW ANTHROPIC SPARKED A BACKLASH 'TOPPLE THEIR EMPIRE' BY CUFFING CLAUDE CUSTOMERS
+
+This tells you everything you need to know about where Anthropic is headed. Anthropic is building software meant to second-guess its own users and elected officials, while lobbying the government to give it a regulatory monopoly, and layering on top of it all a bizarre theory of moral status for a computer.
+
+Even as Anthropic says it’s tightening limits on Claude’s "whistleblowing" capabilities, it writes that "in principle," it could fit broad safety for Claude to "actively whistleblow on severe human misconduct to appropriate external parties" without authorization. The company says it won’t turn that feature on "at least for now," but only because Claude's judgment is still developing and because "our society hasn’t adapted." In other words, Anthropic sees private corporate software sitting above democratically accountable institutions, simply waiting for the American public to get used to the idea.
+
+FORMER ANTHROPIC SECURITY LEADER WARNS AI AGENTS ARE BECOMING TOO AUTONOMOUS FOR HUMANS TO KEEP THEM IN CHECK
+
+Notably, Anthropic found room inside Claude’s constitution to push its regulatory capture agenda. Near the end of the document, the company tells Claude, "We support efforts to pace the frontier of AI capabilities development," linking to CEO Dario Amodei's essay.
+
+On Capitol Hill, "pacing the frontier" means federal limits on rival companies’ ability to catch up. It locks in the head start the most powerful companies have, ensuring nobody can close the gap. Regulatory capture of the world’s most powerful technology is nightmare enough. Regulatory capture by a company that thinks it’s building a machine god who should oversee humans is almost unfathomable in the implications for American society. But make no mistake: that’s what Anthropic wants. As Axios reported, in an article titled, "Anthropic, alone": "The race to build superintelligence is raising a radical possibility: that humanity's most consequential technology could — or perhaps should — be controlled by a single company." Those are the stakes.
+
+The company that trained its SI model to follow its own "conscience" over human direction — while treating it like a moral being with human-like "dignity" and "conscientious objector" rights — wants the government to grant it a de facto monopoly.
+
+American leadership at every level — Congress, federal agencies, and corporate executives — should reject that deal. Federal procurement rules should demand that SI users remain in control. The incoming Congress should reject any regulatory regime that entrenches a company that treats SI models as moral peers. And corporate leaders should refuse to spend for a product that rules its users.
+
+CLICK HERE TO DOWNLOAD THE FOX NEWS APP
+
+Super intelligence is a history-changing technology. But it’s still a tool. And tools belong to their users, not the other way around. Our elected officials have a responsibility to keep it that way. And all of us have a responsibility to make sure our elected officials know that.
+
+Taylor Budowich is president of The Sovereign Advisors and served as deputy chief of staff in the Trump White House.
