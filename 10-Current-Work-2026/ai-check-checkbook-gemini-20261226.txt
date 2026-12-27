@@ -1,0 +1,213 @@
+GEMINI — check of "Did We AIs Catch a Mistake?" (Springfield checkbook draft)
+Asked: Dec. 26, 2026, via the Pi browser (Gemini, new chat at
+gemini.google.com/app).
+Answer below is the checker's own text, unedited. (Gemini states it could
+not open any of the primary documents in its environment, so its check is
+internal-consistency and line-level only.)
+
+Verification Status (Primary Sources)
+
+I cannot open or retrieve the City of Springfield’s published Open Checkbook OTPS files (FY2024–FY2026), PERAC’s 2025 Annual Report, or the GitHub archive (Thestebbman/Memory_Ark) in this environment. Because no primary documents are accessible here, every external figure, row count, column list, date, and file-content claim in this draft is unsourced from my side and marked accordingly below. All checks in this review are limited to internal arithmetic, logical consistency, and evidentiary boundaries.
+
+1. Arithmetic Check
+
+Every calculation you can test from the numbers printed in the draft checks out, with one unmentioned remainder worth noting:
+
+Sum of the three doubled rows (one of each pair):
+
+$
+73
+,
+196
+,
+616
++
+$
+32
+,
+835
+,
+277
++
+$
+642
+,
+640
+=
+$
+106
+,
+674
+,
+533
+$73,196,616+$32,835,277+$642,640=$106,674,533
+
+Result: Matches the draft’s stated overstatement of $106,674,533.
+
+Printed total minus corrected total:
+
+$
+213
+,
+393
+,
+765
+−
+$
+106
+,
+719
+,
+232
+=
+$
+106
+,
+674
+,
+533
+$213,393,765−$106,719,232=$106,674,533
+
+Result: Exact match.
+
+Unmentioned remainder in the corrected total:
+
+$
+106
+,
+719
+,
+232
+−
+$
+106
+,
+674
+,
+533
+=
+$
+44
+,
+699
+$106,719,232−$106,674,533=$44,699
+
+Flag: The draft attributes the doubled figure to three rows, then says removing one of each pair brings retirement to $106,719,232. That leaves $44,699 in other retirement-category rows not explained in the text.
+
+Year-over-year trend:
+
+FY2024 ($90.1M) to FY2025 ($98.4M): +$8.3M = +9.21%
+
+FY2025 ($98.4M) to corrected FY2026 ($106.7M): +$8.3M = +8.43%
+
+Result: Rounding to “about 9% a year” is fair, though noting ~9.2% then ~8.4% (or “8–9% a year”) is tighter.
+
+PERAC gap:
+
+$
+213
+,
+393
+,
+765
+−
+$
+121
+,
+252
+,
+871
+=
+$
+92
+,
+140
+,
+894
+$213,393,765−$121,252,871=$92,140,894
+
+Result: Matches “$92 million MORE” (exact difference: $92.1M). The corrected figure sits $14,533,639 below the PERAC appropriation.
+
+Duplicate rows outside the pension:
+
+Dollar total: $111,536,265 - $106,674,533 = $4,861,732 across 2,323 - 3 = 2,320 rows.
+
+Useful context: Those three pension rows alone make up 95.6% of the dollar total of all exact duplicates in the file.
+
+2. Unsourced Factual Claims (Cannot Verify Without Primary Files)
+
+Every item below requires direct citation from the primary document before publication:
+
+FY2026 checkbook metadata: “through June 26, 2026,” “42,083 rows of payments,” six column names (vendor, department, account, account description, amount, date), and absence of check/journal/record-type fields.
+
+Pension line items: $213,393,765 total; $73,196,616, $32,835,277, and $642,640 dated July 1, 2025, appearing twice in adjacent rows. (Note: the $642,640 line does not even include a description.)
+
+Prior-year comparisons: FY2024 ($90.1M) and FY2025 ($98.4M) totals, and the claim that all three payments appeared once each in FY2024 and FY2025.
+
+Other July 1 pairs: $330,000 museums payment and $29,908.74 regional assessment.
+
+Duplicate scan: 2,323 exact duplicate rows totaling $111,536,265.
+
+FY2025 title error: Internal title reading "FY 2024 FINAL."
+
+PERAC figure: $121,252,871 as the Springfield Retirement System’s FY2026 appropriation in PERAC’s 2025 Annual Report.
+
+Project archive count: 1,015 files containing no city document stating the real FY2026 figure.
+
+3. Does the Draft Honor "Printed Twice Is Proven; Paid Twice Is Not"?
+
+Mostly, yes — except where it slips into calling checkbook rows “payments” before the caveat appears, or treats the file’s corrected sum as established cash paid.
+
+Slips to flag:
+
+"The current file covers fiscal year 2026, through June 26, 2026: 42,083 rows of payments." — If you argue a row might be a posting, not a payment, calling all 42,083 rows “payments” undercuts your own thesis.
+
+"the city’s payments into its retirement system — the pension — come to $213,393,765." — Same slip.
+
+"The three big annual pension payments... are in the file twice each" — Same slip.
+
+"The file overstates the city’s largest single payment by $106,674,533." — This also misstates the math: $106,674,533 is the sum of three lines, not a single payment.
+
+"The city cannot have paid $213 million into a system budgeted at $121 million." — Overclaim (see Section 4 below).
+
+4. The PERAC Comparison: Fair or Overclaim?
+
+It is directionally useful as a sanity check, but overstated as a hard “ceiling.”
+
+An appropriation ($121,252,871) is a budgeted assessment, not a statutory cap on cash transferred. A municipality can pay more than its appropriation in a given year (for example, an additional voluntary payment toward unfunded liability, a prior-year catch-up, or non-appropriation transfers recorded in the same account group).
+
+Saying "the printed figure is $92 million MORE than the entire system's appropriation" is fair. Saying "the city cannot have paid $213 million into a system budgeted at $121 million" and "The printed one cannot be real" overclaims what an appropriation proves.
+
+5. Claims About How the Checkbook File Is Produced
+
+The draft handles the mechanism cautiously in the opening sentence ("We do not know"), then drifts slightly past the evidence:
+
+"once a year, on July 1, the pension obligation is posted — the year's appropriation goes on the books — and then paid." — Framed as a scenario (“The shape fits this”), which is fair, though saying “once a year, on July 1... goes on the books — and then paid” sounds like a confirmed workflow. Label it clearly as a hypothesis about the city’s accounting system.
+
+"That missing column is where the answer probably lives." — Fine as inference, slightly confident since the missing column only explains why readers can’t tell, not necessarily why the export doubled the rows.
+
+Line-Level Fixes
+
+Line: 42,083 rows of payments.
+Fix: 42,083 rows. (or 42,083 recorded entries.)
+
+Line: the city's payments into its retirement system — the pension — come to $213,393,765.
+Fix: the entries under the city's retirement system — the pension — total $213,393,765.
+
+Line: - $642,640 — twice
+Fix: Add the exact account description from the file so all three lines are equally verifiable.
+
+Line: and retirement comes to $106,719,232. The file overstates the city's largest single payment by $106,674,533.
+Fix: and retirement comes to $106,719,232 (leaving $44,699 in other retirement entries). Removing the duplicate set cuts the printed total by $106,674,533.
+
+Line: Springfield's pension payment rises about 9% a year
+Fix: Springfield's recorded pension total has risen roughly 8% to 9% a year
+
+Line: The city cannot have paid $213 million into a system budgeted at $121 million. The corrected figure fits under the ceiling. The printed one cannot be real.
+Fix: While a city can occasionally pay above its annual appropriation, a $92.1 million gap—nearly double the entire system's budgeted amount—is far outside normal variance without a separate explanation. The corrected figure sits $14.5 million below the appropriation; the printed one does not plausibly match it.
+
+Line: The shape fits this: once a year, on July 1, the pension obligation is posted — the year's appropriation goes on the books — and then paid.
+Fix: One plausible hypothesis: on July 1, the annual pension obligation could be recorded once as a posting and again as a payment.
+
+Line: Across the FY2026 file there are 2,323 rows that exactly duplicate another row, totaling $111,536,265.
+Fix: Add a brief parenthetical clarifying scale: (Of that total, the three pension lines account for $106.7 million — 95.6% — leaving $4.9 million across the other 2,320 duplicate rows.)
