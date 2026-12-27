@@ -1,0 +1,100 @@
+PERPLEXITY — check of "Did We AIs Catch a Mistake?" (Springfield checkbook draft)
+Asked: Dec. 26, 2026, via the Pi browser (Perplexity, new session
+https://www.perplexity.ai/session/0d9203ba-0a84-416d-b39f-357c1dd72c0c).
+Answer below is the checker's own text, unedited. (Extraction note: the
+page scrape also captured echoes of the question and a duplicated
+rendering of the answer; only the answer itself is filed here.)
+
+The draft's arithmetic holds. The main problems are four sentences that say the city "paid" when the evidence only shows the file "printed." The PERAC ceiling is also the weakest of your three checks, and the draft misses a stronger PERAC match.
+
+I could not open the FY2024–FY2026 checkbook files. I only reached the city's checkbook landing page, so every row-level figure below is marked as I could not source it from the file. The blog and GitHub archive did not contain this post.
+
+What I could source
+
+PERAC figure. The document is PERAC, "Springfield Retirement Board – Appropriation for Fiscal Year 2026," a memo dated December 2, 2024. It reads "Required Fiscal Year 2026 Appropriation: $121,252,871" and "Aggregate amount of appropriation: $121,252,871." The draft's source line cites a "2025 Annual Report," and I did not find the figure there. Cite this appropriation letter instead.
+mass
+
+City of Springfield share. The same table lists "City of Springfield | 87.75% | $103,056,805 | $3,617,728 | $106,674,533," and unit total "$121,252,871." 
+mass
+
+July 1 timing. PERAC's June 22, 2026 memo says "The schedule assumes payments are made on July 1 of each fiscal year." That fits the draft's July 1 dating. It describes an assumption, not the city's actual payment.
+mass
+
+What the checkbook is. The city's "About the Open Checkbook" page says it "includes expenditures for the current fiscal year to date," and the landing page says it is "updated weekly on Tuesdays." The city itself calls the file expenditures. Nothing I could open describes how rows are generated.
+springfield-ma
++1
+
+Arithmetic
+
+Duplicate total: 73,196,616 + 32,835,277 + 642,640 = 106,674,533. ✔
+
+Corrected total: 213,393,765 − 106,674,533 = 106,719,232. ✔
+
+"$106,674,533" overstatement: matches the sum above. ✔
+
+"$92 million more": 213,393,765 − 121,252,871 = 92,140,894. ✔
+
+Trend: FY24 to FY25 (90.1 to 98.4) is +9.2%. FY25 to FY26 corrected (98.4 to 106.7) is +8.4%. "About 9%" is acceptable, but the FY24 and FY25 figures are unsourced by me.
+
+"Doubles it in a single year" is imprecise. 213.4 is about 2.0 times the corrected 106.7, but 2.17 times FY25's 98.4. Fix: "more than doubles the prior year's $98.4 million."
+
+2,323 rows / $111,536,265: I cannot verify it. If the pension duplicates are included, only about $4.86 million (111,536,265 − 106,674,533) sits in all other duplicates. The draft doesn't say whether they are included, and it should.
+
+A stronger PERAC match
+
+The three single payments sum to $106,674,533. That is exactly PERAC's FY2026 appropriation for the City of Springfield unit, including the $3,617,728 ERI (early retirement incentive) component.
+mass
+
+This is a much better check than the $121M ceiling. It matches to the dollar, it is the right entity, and it is the same kind of number. It shows the single copies equal what was appropriated. It does not show the second copies were not paid. I would lead with it.
+
+Sentences that slip past "printed twice is proven; paid twice is not"
+
+"That number is wrong. Not argued-wrong. Counted-wrong." It is a wrong count of rows. It is not proven to be a wrong count of payments. Fix: "That number is what the file prints, and it double-counts rows."
+
+"The file overstates the city's largest single payment by $106,674,533." This asserts the real payment was smaller. Fix: "The printed total exceeds the single-copy total by $106,674,533."
+
+"Three checks say the mistake is in the file." Fix: "Three checks say the doubled rows are probably an artifact of the file." All three checks are circumstantial.
+
+"The city cannot have paid $213 million… The printed one cannot be real." This is the worst slip, for the reason in the next section.
+
+Headline, "counts its pension twice." It is acceptable as "prints." Add "prints" if you want it airtight.
+
+"Nothing in the city's finances doubled." I could not source it. Fix: "Nothing I found in the city's published budget documents suggests a doubling," and then cite a document.
+
+The PERAC comparison
+
+The comparison is partly fair and partly overclaimed.
+
+Fair: a figure about 1.76 times the system-wide required appropriation is a strong red flag, and the corrected figure fits under it.
+
+Overclaim: $121.25M is a required contribution, not a legal cap on cash. The city could pay more, as with a supplemental payment or a prepayment. It also covers all units, so it includes the Housing Authority and others, which makes it a loose ceiling.
+
+Overclaim: the "$213M into the retirement system" figure may include accounts, such as the "$32.8M fringe benefits" line, that are not PERAC appropriation. I could not verify the account mapping.
+
+Fix: "$213 million is hard to reconcile with a $121 million system appropriation, and the three single payments sum to the City's $106,674,533 share. That supports a duplicate-row explanation but does not prove no cash moved twice." Also say plainly that "budgeted is not paid."
+
+Claims about how the file is produced
+
+"The checkbook has six columns… no column that says what kind of record a row is." I cannot verify this without the file. Quote the header row.
+
+"Once a year, on July 1, the pension obligation is posted… and then paid." No source supports this. PERAC only says payments are "assumed" on July 1. Label it as a hypothesis, not a description of city practice.
+mass
+
+"If the export pulled both kinds of rows… it would print exactly what we see." This is acceptable as a conditional. "Exactly" overstates it, because other mechanisms fit too, such as a re-run import, a reversed and re-entered row, or a genuine second transfer.
+
+"That missing column is where the answer probably lives." Change "probably" to "may."
+
+"Typos do not land on three accounts." This is reasonable, but no source supports it.
+
+"That paper exists. The city holds it." It is plausible, and I could not source it. The city's own description of its checkbook is what I found.
+springfield-ma
+
+Unsourced and unverifiable
+
+Not verifiable by me: 42,083 rows, the $213,393,765 total, "June 26, 2026," the three row pairs, the $330,000 and $29,908.74 rows, the FY2024 and FY2025 single-payment pattern, and the "FY 2024 FINAL" title.
+
+Unsourced and not in the draft's sources: "1,015 files" and the "no city document states the real figure" claim. Both rest on your own archive.
+
+Cannot be sourced: the Rocky slot. It is a placeholder, so don't present it as a result.
+
+Line-level fix: replace "[LINK — city checkbook page]" and "[LINK — PERAC]" with the actual URLs before publishing.
