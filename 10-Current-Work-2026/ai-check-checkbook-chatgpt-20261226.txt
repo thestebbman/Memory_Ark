@@ -1,0 +1,1291 @@
+CHATGPT — check of "Did We AIs Catch a Mistake?" (Springfield checkbook draft)
+Asked: Dec. 26, 2026, via the Pi browser (ChatGPT, new conversation
+https://chatgpt.com/c/6b307801-7f00-83e9-bed0-4f5fea85836a).
+Answer below is the checker's own text, unedited.
+
+Independent source audit: Springfield Open Checkbook / pension duplication
+
+Preliminary verdict: the draft identifies a potentially serious and testable data-quality problem, but it currently makes several claims more strongly than its cited evidence permits.
+
+The most important distinction is between three propositions:
+
+The published file contains duplicate rows.
+
+Those rows represent duplicate financial records rather than separate legitimate transactions.
+
+The City actually paid the same obligation twice.
+
+The first can be established by examining the published file. The second requires underlying accounting records. The third requires payment evidence, not just an exported checkbook.
+
+Your sentence, "Printed twice is proven; paid twice is not," is the right evidentiary standard. The draft should apply it consistently, including when discussing the $213.4 million figure and PERAC.
+
+There is also an important distinction in the PERAC argument: an appropriation is authorization or budget provision, not necessarily a measure of actual expenditures. The $121,252,871 figure can be a useful reason to investigate the discrepancy, but it cannot, by itself, establish that $213 million in payments was impossible.
+
+I would not publish the current version without tightening that argument.
+
+1. A significant finding: PERAC actually strengthens the investigation, but contradicts the draft's comparison
+
+I located the original primary document, not merely the annual report summary:
+
+PERAC — Springfield Retirement Board, FY2026 Appropriation by Governmental Unit (PDF).
+
+It states:
+
+Fiscal Year 2026 - July 1, 2025 to June 30, 2026
+
+Aggregate amount of appropriation: $121,252,871
+
+Its table breaks that amount down as follows:
+
+Governmental unit
+
+	
+
+FY2026 appropriation
+
+
+
+
+City of Springfield
+
+	
+
+$106,674,533
+
+
+
+
+Springfield Housing Authority
+
+	
+
+$4,195,195
+
+
+
+
+Water & Sewer
+
+	
+
+$10,383,143
+
+
+
+
+Total
+
+	
+
+$121,252,871
+
+These are the exact figures in PERAC's document.
+
+This matters enormously: the three amounts the draft identifies as duplicated add up to exactly the City's own PERAC appropriation.
+
+73
+,
+196
+,
+616
++
+32
+,
+835
+,
+277
++
+642
+,
+640
+=
+106
+,
+674
+,
+533
+73,196,616+32,835,277+642,640=106,674,533
+
+And:
+
+121
+,
+252
+,
+871
+−
+106
+,
+674
+,
+533
+=
+14
+,
+578
+,
+338
+121,252,871−106,674,533=14,578,338
+
+The three purportedly duplicated amounts are not just approximately consistent with PERAC. Their combined value matches the City of Springfield's allocated FY2026 appropriation to the dollar.
+
+That is an important corroborating observation. It does not prove that the rows are payments, or that they are duplicated accounting records. But it gives the investigation a much more precise primary-source comparison than the draft currently uses.
+
+The PERAC comparison is presently misleading
+
+The draft says:
+
+PERAC ... puts the Springfield Retirement System's entire appropriation for FY2026 at $121,252,871 — every employer in the system, the whole year.
+
+That part is correct.
+
+But it then says:
+
+The checkbook's printed figure is $92 million MORE than the entire system's appropriation.
+
+The subtraction is approximately correct:
+
+213
+,
+393
+,
+765
+−
+121
+,
+252
+,
+871
+=
+92
+,
+140
+,
+894
+213,393,765−121,252,871=92,140,894
+
+The problem is the inference.
+
+PERAC's $121,252,871 is the aggregate appropriation for three governmental units. It is not a documented ceiling on every possible cash movement into the retirement system, nor does it establish the amount actually paid.
+
+More importantly, the correct comparison for the City's own contribution is $106,674,533, not $121,252,871.
+
+PERAC's appropriation letter explicitly identifies the City allocation separately.
+
+Recommended line-level replacement:
+
+PERAC's FY2026 appropriation letter gives the Springfield Retirement System a total appropriation of $121,252,871. It separately allocates $106,674,533 to the City of Springfield. That City allocation is exactly the sum of the three July 1 amounts appearing twice in the checkbook. This is strong corroboration of the amount associated with those entries, but it does not establish whether the checkbook contains two payments, two accounting records, or one payment represented twice.
+
+That is substantially stronger investigative writing because it uses the exact allocation rather than an inappropriate whole-system ceiling.
+
+An additional important qualification
+
+The PERAC letter says:
+
+The Total Appropriation column shown above is in accordance with your current funding schedule and the scheduled payment date(s) in that schedule.
+
+It also says that when payments are made after scheduled dates, the appropriation should be revised to reflect interest.
+
+So the appropriation is a scheduled funding requirement, not a transaction-level payment receipt. The document does not establish that the City actually transferred that amount on July 1.
+
+The underlying source is the PERAC letter dated December 2, 2024, not just the 2025 Annual Report. I recommend citing the letter directly.
+
+2. Arithmetic audit
+
+I can independently check the arithmetic of the figures supplied in the draft. I cannot yet certify the spreadsheet-derived totals because the City's FY2026 Excel attachment could not be retrieved and parsed through the available document access. The official City page does, however, confirm the existence of the FY2026, FY2025 and FY2024 OTPS files.
+
+City of Springfield — Open Checkbook OTPS.
+
+The City's explanation of the data says:
+
+The City Comptroller's Office prepares the Open Checkbook.
+
+And:
+
+The Open Checkbook includes expenditures for the current fiscal year to date.
+
+Source: About the Open Checkbook.
+
+Here is the arithmetic audit.
+
+Draft calculation
+
+	
+
+Independent result
+
+	
+
+Verdict
+
+
+
+
+Three amounts added
+
+	
+
+$106,674,533
+
+	
+
+Correct
+
+
+
+
+Two copies of those amounts
+
+	
+
+$213,349,066
+
+	
+
+Correct
+
+
+
+
+Printed total less one copy
+
+	
+
+$106,719,232
+
+	
+
+Correct
+
+
+
+
+Printed total less corrected total
+
+	
+
+$106,674,533
+
+	
+
+Correct
+
+
+
+
+$213,393,765 less PERAC aggregate
+
+	
+
+$92,140,894
+
+	
+
+Correct
+
+
+
+
+PERAC aggregate less City allocation
+
+	
+
+$14,578,338
+
+	
+
+Correct
+
+There is a particularly important relationship:
+
+213
+,
+393
+,
+765
+=
+2
+(
+106
+,
+674
+,
+533
+)
++
+44
+,
+699
+213,393,765=2(106,674,533)+44,699
+
+And:
+
+106
+,
+719
+,
+232
+=
+106
+,
+674
+,
+533
++
+44
+,
+699
+106,719,232=106,674,533+44,699
+
+The $44,699 residual is not explained in the draft. It should be identified and accounted for in the underlying spreadsheet analysis.
+
+It is not an arithmetic error, but it is an unexplained component of the reported pension total.
+
+Recommendation: explicitly explain the $44,699 rather than leaving readers to wonder why the corrected total is not exactly the PERAC City appropriation.
+
+The PERAC document introduces another correction
+
+The three amounts are not merely a convenient group of numbers. The official PERAC table identifies the City's total appropriation as exactly $106,674,533.
+
+This means the draft's description:
+
+The three big annual pension payments
+
+is not established by the evidence presented.
+
+They could be three accounting components of the City's annual appropriation, three payment records, or some other representation. The PERAC document establishes the aggregate allocation, not the nature of the three City checkbook entries.
+
+I would change that wording to:
+
+Three July 1 entries, whose amounts add up exactly to the City's FY2026 PERAC appropriation, appear twice each.
+
+That states what is demonstrable without assuming what each row represents.
+
+3. The nine-percent trend argument
+
+The arithmetic is reasonable, assuming the spreadsheet totals are correct.
+
+Using the draft's rounded figures:
+
+Fiscal year
+
+	
+
+Amount
+
+	
+
+Annual increase
+
+
+
+
+FY2024
+
+	
+
+$90.1m
+
+	
+
+—
+
+
+
+
+FY2025
+
+	
+
+$98.4m
+
+	
+
+9.21%
+
+
+
+
+FY2026 corrected
+
+	
+
+$106.719m
+
+	
+
+8.45%
+
+The three pension amounts stated in the draft, with FY2026 shown after removing one copy of the alleged duplicate entries.
+
+$0m
+$30m
+$60m
+$90m
+$120m
+FY2024
+FY2025
+FY2026 corrected
+FY2024: Amount $90.1m
+FY2025: Amount $98.4m
+FY2026 corrected: Amount $106.7m
+
+The percentage increases are:
+
+98.4
+−
+90.1
+90.1
+×
+100
+=
+9.21
+%
+90.1
+98.4−90.1
+	​
+
+×100=9.21%
+106.719232
+−
+98.4
+98.4
+×
+100
+=
+8.45
+%
+98.4
+106.719232−98.4
+	​
+
+×100=8.45%
+
+The general statement that the corrected amount continues an approximately nine-percent annual trend is mathematically fair.
+
+There is also independent corroboration in the Springfield Retirement Board's 2024 actuarial valuation report.
+
+The report's Current Funding Schedule says:
+
+2026 ... Total Cost 121,252,871 ... Percentage Change in Cost 9.2%
+
+And:
+
+Total appropriation assumed to increase 9.2% each year until FY33.
+
+Source: Springfield 2024 Actuarial Valuation Report, page 10.
+
+That is a useful independent explanation for the trend. However, the actuarial report concerns the retirement system's total appropriation, whereas the checkbook comparison concerns the City's allocation. Those are related but not interchangeable figures.
+
+Line-level correction:
+
+Replace:
+
+Springfield's pension payment rises about 9% a year
+
+with:
+
+The City's reported pension-related amount follows an approximately nine-percent annual increase when the alleged duplicate entries are counted once.
+
+This avoids presenting the trend as independently verified cash payments.
+
+Also replace:
+
+Nothing in the city's finances doubled.
+
+with:
+
+The corrected figure is consistent with the preceding year's trend; the published figure is not. The checkbook alone does not establish why the discrepancy occurred.
+
+The original sentence makes a broad claim about the entire City's finances without providing supporting financial statements.
+
+4. The central evidentiary problem: what the checkbook actually proves
+
+This is the most important section to tighten.
+
+The official City description is useful. It calls the information:
+
+expenditures for the current fiscal year to date
+
+It also says the Comptroller's Office prepares the Open Checkbook and updates it weekly.
+
+Those are the exact claims the City's public documentation supports.
+
+It does not say that each row is an independently cleared bank payment.
+
+It does not establish that the published spreadsheet is a direct export of payment transactions, as opposed to an accounting-system report or a transformed extract.
+
+Claims requiring qualification
+
+Draft wording
+
+	
+
+Assessment
+
+
+
+
+"a file of what the city paid"
+
+	
+
+Overstates what the City's public description establishes.
+
+
+
+
+"42,083 rows of payments"
+
+	
+
+The row count may be correct, but calling every row a payment is unsupported.
+
+
+
+
+"The checkbook has six columns"
+
+	
+
+Requires direct inspection of the actual workbook.
+
+
+
+
+"no check number, no journal number"
+
+	
+
+Requires inspection of the workbook; the absence of these fields does not establish the underlying record structure.
+
+
+
+
+"the export that builds the checkbook"
+
+	
+
+Export mechanism is not documented by the cited City page.
+
+
+
+
+"the posting and the payment"
+
+	
+
+Hypothesis, not established fact.
+
+
+
+
+"the records underneath the checkbook"
+
+	
+
+Reasonable description of records to request, but their exact form and fields need confirmation.
+
+Particularly important: the posting-versus-payment theory
+
+The draft says:
+
+If the export that builds the checkbook pulled both kinds of rows, the posting and the payment, it would print exactly what we see.
+
+That is a plausible hypothesis, but the available primary sources do not demonstrate that Springfield's accounting system produces these two record types in this way.
+
+I found no City documentation establishing:
+
+That the checkbook is generated by exporting both journal entries and payment transactions.
+
+That a July 1 pension appropriation is posted separately from its payment.
+
+That the two records would share all six displayed fields.
+
+That adjacent identical entries are a known consequence of this process.
+
+There is one relevant primary-source fact: the Springfield actuarial valuation says its appropriation calculations assume payments on July 1.
+
+That supports the scheduled payment date, not the existence of a separate posting record.
+
+Recommended replacement:
+
+We cannot identify the mechanism from the published spreadsheet. One possibility is that the file contains two representations of the same annual obligation — for example, an accounting entry and a payment record. But we have not established that Springfield's accounting system produces both records in this way. The identical rows establish duplication in the published presentation, not the underlying transaction history.
+
+This retains the investigative theory without making an unsupported assertion about the City's software or accounting workflow.
+
+The smaller examples
+
+The $330,000 museums payment and $29,908.74 regional assessment are additional factual claims.
+
+I cannot independently source their paired occurrences from the actual FY2026 workbook in this session.
+
+If the rows have been verified, include their vendor names, account descriptions, dates and exact row references in the working evidence. Otherwise, label these examples as unverified.
+
+The claim that these smaller examples have the same shape does not establish that they have the same cause.
+
+5. Does the draft honor "printed twice is proven; paid twice is not"?
+
+Not consistently.
+
+This is the test I would apply to each passage.
+
+Consistent with the rule
+
+It does not prove the city paid twice.
+
+Printed twice is proven. Paid twice is a different claim, and the file alone cannot carry it.
+
+Only the city's own ledger ... can settle which one happened.
+
+These are appropriately cautious.
+
+Violates or weakens the rule
+
+Opening:
+
+Springfield's own checkbook counts its pension twice.
+
+This is acceptable as a headline about the published file, but readers could interpret it as a claim about the underlying accounting. Consider:
+
+Springfield's published checkbook lists its pension appropriation twice.
+
+First description:
+
+a file of what the city paid, to whom, and how much.
+
+This asserts that the file documents completed payments. The City calls it an expenditure report. Change to:
+
+a file of reported city expenditures, showing vendors, departments, accounts, amounts and dates.
+
+Main finding:
+
+The city's payments into its retirement system ... come to $213,393,765.
+
+Change to:
+
+The retirement-related entries in the published file sum to $213,393,765.
+
+Correction:
+
+retirement comes to $106,719,232.
+
+Change to:
+
+Removing one copy of each alleged duplicate leaves $106,719,232 in reported retirement-related entries.
+
+Conclusion of the three checks:
+
+The file overstates the city's largest single payment by $106,674,533.
+
+This is particularly problematic. The $106,674,533 consists of three entries, not one single payment. And overstatement is conditional on the duplicate interpretation being correct.
+
+Change to:
+
+If the repeated entries are duplicate representations rather than separate transactions, the published total is overstated by $106,674,533.
+
+The ceiling argument:
+
+The city cannot have paid $213 million into a system budgeted at $121 million.
+
+This directly crosses the line. It asserts a conclusion about payments using an appropriation as proof.
+
+Delete it.
+
+Final rule:
+
+if the city shows the rows are legitimate — if there is a reading under which $213 million is the true figure
+
+This also needs attention. The City could establish that the entries are legitimate accounting records without establishing that $213 million was paid in cash.
+
+Suggested replacement:
+
+If the City demonstrates that the repeated entries represent legitimate, distinct financial records, or supplies payment records showing that the amounts were separately paid, the correction will be published here, dated, alongside the original.
+
+That preserves two different questions: record legitimacy and actual payment.
+
+6. The rest of the file: duplicate statistics
+
+The draft states:
+
+Across the FY2026 file there are 2,323 rows that exactly duplicate another row, totaling $111,536,265.
+
+I cannot independently certify either number without the workbook.
+
+Both figures need a reproducible calculation, not just a statement of the result.
+
+There is also a methodological ambiguity worth resolving.
+
+What does 2,323 duplicate rows mean?
+
+2,323 rows participating in duplicate groups, including original and repeated instances?
+
+2,323 additional copies after retaining one original?
+
+2,323 rows belonging to groups with identical six-field values?
+
+These are different measures.
+
+The dollar total also needs a defined convention. Does $111,536,265 count both copies, or only the additional copies?
+
+Recommended addition to the methodology:
+
+Duplicate groups were identified by matching all six displayed fields: vendor, department, account, account description, amount and date. The duplicate-row count and dollar total refer to [define whether original instances are included]. These are repeated records in the published file, not a finding of duplicate payments.
+
+That last sentence is important.
+
+The school-bus example is sensible as an illustration of why duplicate rows are not automatically suspicious. But:
+
+Many are probably honest repeat payments
+
+is still an inference. You have not demonstrated that the particular records are legitimate payments.
+
+Better:
+
+Some may be legitimate repeat expenditures, such as recurring school-bus charges. The file alone does not let us distinguish those from repeated representations of the same transaction.
+
+Also, the phrase:
+
+A transparency file that cannot be checked is not transparency.
+
+is rhetorically strong but technically too absolute. The file can be checked for repeated entries, amounts and dates. What cannot be established from its displayed fields is whether a repeated entry represents a separate payment.
+
+Suggested alternative:
+
+A transparency file that cannot distinguish a repeated record from a separate payment leaves an important part of the spending record unverifiable.
+
+7. The FY2025 title discrepancy
+
+The draft says:
+
+The FY2025 file's own title, inside the document, reads "FY 2024 FINAL."
+
+I cannot independently inspect the FY2025 workbook here, so I cannot certify that quotation.
+
+If correct, this is a useful documentary observation. However, distinguish between:
+
+The filename or webpage label saying FY2025.
+
+The spreadsheet's internal title saying FY2024 FINAL.
+
+The actual fiscal period covered by its data.
+
+An internal title mismatch is evidence of a labeling or document-control issue. It does not establish that the underlying data is wrong.
+
+Suggested wording:
+
+The FY2025 download is labeled FY2025 on the City's page, but its internal title reportedly reads "FY 2024 FINAL." This is a document-labeling discrepancy, not evidence by itself of incorrect expenditure figures.
+
+8. The archive and the claimed 1,015 files
+
+I opened the publicly linked Memory Ark GitHub repository and its master archive index.
+
+There is a discrepancy worth addressing.
+
+The public archive index states:
+
+589 total files
+
+It also identifies:
+
+FOLDER 7 — 7-MA_PERAC_Audit — 17 files
+
+And dates its folder structure:
+
+AS OF APRIL 19, 2026
+
+The draft says:
+
+the archive, 1,015 files, does not contain one.
+
+I cannot reconcile the 1,015 figure with the publicly accessible archive index.
+
+It is possible that the draft means a separate local archive or a newer collection. If so, identify that collection and its inventory date.
+
+Also, the absence of a document in an archive is not proof that the document does not exist elsewhere.
+
+Suggested replacement:
+
+Ganner searched the project archive available to the investigators and did not locate a City document independently establishing the actual FY2026 payment total. The archive inventory and search scope will be identified in the supporting materials.
+
+Do not publish the 1,015 figure without explaining what was counted.
+
+9. The authorship and verification claims
+
+These are factual claims too, although they concern the project's own research process rather than Springfield's finances.
+
+Claim
+
+	
+
+What is needed
+
+
+
+
+Lucifer read the City files firsthand
+
+	
+
+Dated analysis or working record
+
+
+
+
+Ganner cross-checked the PERAC figures
+
+	
+
+Calculation and source reference
+
+
+
+
+Rocky's independent verification was incomplete
+
+	
+
+Dated verification record
+
+
+
+
+Other AIs checked the post
+
+	
+
+Actual review records
+
+
+
+
+A formal records request was drafted
+
+	
+
+Copy of the request
+
+
+
+
+The archive contained 1,015 files
+
+	
+
+Dated inventory and counting method
+
+The public repository establishes that a Memory Ark GitHub repository exists. It does not establish that each named AI performed the stated work.
+
+These statements can remain if they are supported by internal records. They should not be presented as independently verified external facts.
+
+The bracketed Rocky slot is appropriate as a placeholder, provided it is not left in the published version without a dated outcome.
+
+10. Complete factual-claim and number sourcing ledger
+
+This is the publication checklist. It distinguishes what I could source to an external primary document from what remains dependent on the investigators' spreadsheet analysis.
+
+Draft claim or figure
+
+	
+
+Primary-source support
+
+	
+
+Verdict
+
+
+
+
+Springfield publishes an OTPS checkbook
+
+	
+
+City Open Checkbook page lists FY2024–FY2026 files
+
+	
+
+Sourced
+
+
+
+
+Comptroller prepares the file
+
+	
+
+City About Open Checkbook: "The City Comptroller's Office prepares the Open Checkbook"
+
+	
+
+Sourced
+
+
+
+
+Updated weekly
+
+	
+
+City page: "updated on a weekly basis"
+
+	
+
+Sourced
+
+
+
+
+File means completed cash payments
+
+	
+
+City describes expenditures, not cleared bank transactions
+
+	
+
+Overstated
+
+
+
+
+FY2026 cutoff June 26, 2026
+
+	
+
+Filename 20260626_Open_Checkbook_OTPS.xlsx; workbook not independently inspected
+
+	
+
+Partially sourced
+
+
+
+
+42,083 rows
+
+	
+
+No independently accessible workbook contents
+
+	
+
+Unverified
+
+
+
+
+$213,393,765 pension-related total
+
+	
+
+Depends on workbook categorization and summation
+
+	
+
+Unverified
+
+
+
+
+Three amounts repeated twice
+
+	
+
+Depends on direct workbook comparison
+
+	
+
+Unverified here
+
+
+
+
+Three amounts sum to $106,674,533
+
+	
+
+Arithmetic verified; matches PERAC City allocation
+
+	
+
+Corroborated
+
+
+
+
+Corrected total $106,719,232
+
+	
+
+Arithmetic correct, conditional on duplicate interpretation
+
+	
+
+Conditional
+
+
+
+
+$106,674,533 overstatement
+
+	
+
+Arithmetic correct, conditional on duplicates
+
+	
+
+Conditional
+
+
+
+
+FY2024 $90.1m
+
+	
+
+No direct workbook verification
+
+	
+
+Unverified
+
+
+
+
+FY2025 $98.4m
+
+	
+
+No direct workbook verification
+
+	
+
+Unverified
+
+
+
+
+Approximately 9% growth
+
+	
+
+Arithmetic correct using supplied figures
+
+	
+
+Mathematically supported
+
+
+
+
+PERAC aggregate $121,252,871
+
+	
+
+Original FY2026 appropriation letter
+
+	
+
+Sourced
+
+
+
+
+PERAC City allocation $106,674,533
+
+	
+
+Original FY2026 appropriation letter
+
+	
+
+Sourced
+
+
+
+
+$92,140,894 difference
+
+	
+
+Arithmetic correct
+
+	
+
+Verified calculation
+
+
+
+
+$2,323 duplicate rows
+
+	
+
+Workbook required
+
+	
+
+Unverified
+
+
+
+
+$111,536,265 duplicate total
+
+	
+
+Workbook and counting methodology required
+
+	
+
+Unverified
+
+
+
+
+$330,000 museum duplicate
+
+	
+
+Workbook required
+
+	
+
+Unverified
+
+
+
+
+$29,908.74 regional duplicate
+
+	
+
+Workbook required
+
+	
+
+Unverified
+
+
+
+
+Six spreadsheet columns
+
+	
+
+Workbook required
+
+	
+
+Unverified here
+
+
+
+
+FY2025 internal title "FY 2024 FINAL"
+
+	
+
+Workbook required
+
+	
+
+Unverified
+
+
+
+
+1,015 archive files
+
+	
+
+Public archive index instead reports 589
+
+	
+
+Discrepancy
+
+Primary documents actually located
+
+These are the strongest references for the final article.
+
+City of Springfield — Open Checkbook OTPS. The official page listing the three fiscal-year files. Open Checkbook.
+
+City of Springfield — About the Open Checkbook. Establishes the publisher, the Comptroller's responsibility and the description of the data as expenditures. Official explanation.
+
+PERAC — Springfield FY2026 Appropriation Letter, December 2, 2024. Establishes the aggregate appropriation and the precise allocation to the City, Housing Authority and Water & Sewer. Original appropriation table.
+
+PERAC — Springfield 2024 Actuarial Valuation Report, page 10. Establishes the funding schedule, 9.2% projected annual increase and assumed July 1 payment dates. Actuarial valuation report.
+
+PERAC — 2025 Annual Report, Springfield profile. Its rounded total appropriation entry is $121.3 million for FY2026. Annual report.
+
+One citation correction: the exact $121,252,871 figure should be attributed to the FY2026 appropriation letter, not represented as though the rounded annual-report profile itself prints that exact figure.
+
+11. My recommended final publication changes
+
+I would make these changes before publication, in this order:
+
+Change the opening from payments to reported expenditures.
+
+Describe the three July 1 amounts as entries, not established payments.
+
+Introduce PERAC's $106,674,533 City allocation. This is the most valuable finding in the audit.
+
+Remove the claim that $121,252,871 is a ceiling proving $213 million impossible.
+
+Explain the $44,699 residual.
+
+Make the corrected $106,719,232 conditional on the duplicate interpretation.
+
+Replace the posting-versus-payment explanation with an explicitly labeled hypothesis.
+
+Define the 2,323-row and $111,536,265 counting methodology.
+
+Resolve the 1,015-versus-589 archive discrepancy.
+
+Cite the actual spreadsheets, preferably with row numbers or reproducible calculations.
+
+Final assessment
+
+What survives scrutiny
+
+Strong finding
+
+The three alleged repeated amounts add to $106,674,533, exactly matching PERAC's published FY2026 appropriation for the City of Springfield.
+
+Correct arithmetic
+
+The subtraction producing $106,719,232 is correct.
+
+Sound investigative principle
+
+Repeated published entries do not, by themselves, prove duplicate payments.
+
+What does not yet survive scrutiny
+
+Overclaim
+
+Treating PERAC's aggregate appropriation as a hard ceiling on cash payments.
+
+Unsupported mechanism
+
+Claiming the City exported both postings and payments without documentation of that process.
+
+Missing verification
+
+The row count, duplicate count, duplicate dollar total, smaller examples and internal FY2025 title.
+
+My publication recommendation: Do not abandon the investigation. The exact PERAC match makes the central finding more interesting, not less.
+
+But change the story from the city demonstrably counted its pension twice to the city's published expenditure file contains an apparent duplication whose aggregate matches the City's official pension appropriation exactly, and the underlying transaction records are needed to determine why.
+
+That is a defensible, consequential finding.
+
+The strongest next step is to obtain the City's FY2026 source ledger with transaction types, journal identifiers, payment identifiers, dates and amounts. Ask the Comptroller to reconcile the three duplicated entries against the $106,674,533 appropriation.
+
+Until that happens, the distinction between a duplicated representation and a duplicated payment must remain open.
+
+One final methodological point: I could access the official City download link but could not retrieve the Excel workbook's contents in this session. Consequently, I am not claiming to have independently reproduced the 42,083-row or 2,323-duplicate calculations. Those figures remain conditional on the investigators' firsthand spreadsheet analysis.
+
+That limitation is important to preserve in the record.
