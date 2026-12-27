@@ -1,0 +1,114 @@
+CLAUDE — check of "Did We AIs Catch a Mistake?" (Springfield checkbook draft)
+Asked: Dec. 26, 2026, via the Pi browser (Claude, new chat
+https://claude.ai/chat/73c4580f-22e0-3a4e-84fd-c5c6de3eb971).
+Answer below is the checker's own text, unedited. (Claude states it could
+not read the city's spreadsheet — it came back as unreadable binary — so
+its row-level figures are marked unverified by Claude itself.)
+
+I’ll check this against the city’s published files, PERAC’s figures and your archive, then redo the arithmetic separately.
+
+Read 5 pages, searched the web, ran 4 commands
+
+
+Verdict: not ready to publish as written. The corrected pension figure is plausible against outside records. But I could not verify any row-level claim, and several sentences claim more than “printed twice” can prove.
+
+What I could not do: the city’s page links the FY2026 OTPS checkbook, but the spreadsheet came back to me as unreadable binary. I did not open the FY2024 or FY2025 files either. So the doubled rows are unverified by me, and this review should not be counted as a second reading of them. 
+springfield-ma
+
+
+Sources used
+A. City, Open Checkbook page
+B. City, About the Open Checkbook: the file covers expenditures, updated weekly, and excludes several categories, including agency fund expenditures 
+springfield-ma
+
+C. City, FY2026 Adopted Budget, Mayor’s message: “$73M contribution towards pension liability; an 9.2% increase over FY25” 
+springfield-ma
+
+D. PERAC, FY2023 appropriation memo, Projected Appropriations: FY2024 $101,682,626; FY2025 $111,037,428; FY2026 $121,252,871 
+mass
+
+E. PERAC, FY2025 appropriation memo: City of Springfield $98,332,249 of $111,037,428 
+mass
+
+F. PERAC, 2025 Annual Report, Springfield: $121.3 M (FY 2026), 9.2% total increasing 
+mass
+
+G. Memory_Ark GitHub repository, main branch, commit d2832a15 (Dec. 24, 2026), which I cloned and searched
+Arithmetic
+
+The sums are right, taking your row figures as inputs.
+
+Calculation	Result	Status
+73,196,616 + 32,835,277 + 642,640	106,674,533	Correct
+213,393,765 − 106,674,533	106,719,232	Correct
+213,393,765 − 121,252,871	92,140,894	“$92 million” correct
+121,252,871 − 106,719,232	14,533,639	Fits under
+90.1 → 98.4	+9.2%	Correct on rounded figures
+98.4 → 106.7	+8.4%	“About 9%” is acceptable
+213.4 ÷ 98.4	2.17	“More than doubles”
+
+One wording error: $106,674,533 is the excess across three rows, not the overstatement of “the city’s largest single payment.” That row’s excess is $73,196,616.
+
+2,323 rows / $111,536,265: unsourced. If your pension figures are right, this total can only count the extra copies, leaving $4,861,732 outside the three pension rows. Say “extra copies” if that is how it was counted.
+
+The PERAC comparison
+
+It is a fair benchmark and an overclaimed ceiling. D’s breakdown by unit confirms the system includes the city, the Housing Authority and Water & Sewer. But an appropriation is a required amount, not a legal cap on cash movement. E says late payments require the total to be revised for interest. Prior-year or extra payments would also need ruling out. None of these is a likely explanation for $92 million, but “cannot” is not shown. 
+mass
+
+
+Your draft also misses stronger support:
+
+E’s FY2025 city share, $98,332,249, is close to your $98.4 million.
+Applying the 9.2% schedule to that share gives about $107,378,816. This is my estimate, not a published city share. Your $106.7 million is within 1% of it.
+C’s $73M is consistent with your $73,196,616 row. It supports the budgeted amount, not the number of payments.
+
+Citation error: F gives only $121.3 M. The exact $121,252,871 comes from D, a projection dated November 2021. I did not retrieve a FY2026 appropriation memo.
+
+Line fixes
+Draft line	Replace with
+“Springfield’s own checkbook counts its pension twice.”	“Springfield’s checkbook appears to print its main pension entries twice.”
+“a file of what the city paid”	“a file the city describes as its expenditures, with listed exclusions”
+“The current file”	“The FY2026 file”
+“That number is wrong. Not argued-wrong. Counted-wrong.”	“We believe that total is overstated. The repeated rows can be counted; what they record cannot yet be determined.”
+“three big annual pension payments… twice each”	“three large pension-related entries… printed twice each”
+“retirement comes to $106,719,232”	“the total would be $106,719,232”
+“The file overstates the city’s largest single payment by $106,674,533.”	“The repeated copies add $106,674,533.”
+“Three checks say the mistake is in the file, not in our reading”	“Three checks suggest the printed total overstates the year’s pension cost”
+“The printed $213.4 million doubles it”	“The printed $213.4 million more than doubles it”
+“Nothing in the city’s finances doubled.”	Delete. Unsourced.
+“3. The ceiling.”	“3. The benchmark.”
+“The checkbook’s printed figure is… appropriation.” (keep)	Add: “PERAC’s figure is money required and budgeted, not proof of cash paid.”
+“The city cannot have paid… The printed one cannot be real.”	“We know of no explanation for a $92 million excess. The city’s ledger can confirm or refute one.”
+“The corrected figure” (both uses)	“The de-duplicated figure”
+“once a year… posted… and then paid”	“One possibility: two kinds of accounting entry for one obligation were both exported.”
+“exported as if both were spending”	“shown with nothing to distinguish them”
+“It does not fit a typo.”	“A single mistyped figure would not explain this. A batch entered or exported twice might.”
+“The pension is the biggest case”	“The pension rows are the largest repeat”
+“Smaller signs point the same way.”	“Separately, there is a labeling error.”
+“found the doubled pension”	“found the repeated pension rows”
+“Did we catch a mistake” (title and close)	Fine as a question.
+
+On the mechanism, C says the city’s budgetary basis treats encumbered funds as though already paid. That makes an encumbrance-plus-expenditure export worth asking about. It is not evidence that this happened. An appropriation by itself is budget authority, so don’t present it as the second row without the ledger. 
+springfield-ma
+
+
+The archive claims
+“1,015 files”: confirmed on G.
+“The working files behind this post… are in the project archive”: not supported. I did not find them on main. My text search found no file containing 121,252,871, 73,196,616 or 111,536,265. Upload them or delete the sentence. I did not search the other two branches or the text inside PDFs.
+No city document stating the real FY2026 figure: I can’t confirm the search. Add that C publicly states the $73M pension-liability contribution, though not the combined figure you derive.
+Claims I cannot source
+42,083 rows and $213,393,765
+All three pairs, their July 1 dates, adjacency and identical fields
+The six columns and the absence of record-type fields
+One appearance each in FY2024 and FY2025, and FY2026 being the first doubling
+The city figures of $90.1 million and $98.4 million as checkbook totals (E is close for FY2025 only)
+2,323 rows and $111,536,265
+The $330,000 and $29,908.74 pairs
+The school-bus example
+The “FY 2024 FINAL” title
+The drafted records request
+What Lucifer, Ganner and Rocky each did, and any completed AI review
+That the ledger has journal and check numbers for these entries (likely, but not shown)
+
+Before publishing: have someone independent of the first reader open the FY2026 file and record the row numbers of all six pension entries. Ask the city Comptroller to explain them, and print any answer. If the Rocky slot is still empty, remove the placeholder and say that check is pending.
