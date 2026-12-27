@@ -178,3 +178,19 @@ in fund assets, funded ratio, city actuals — reflected in none.
 Only place second $106.7M exists is checkbook extract. Not a typo —
 system publishing largest line twice, no ID column to catch it from
 file alone. That distinction is the piece.
+
+================================================================
+CORRECTION — Dec. 26, 2026 (Traitor)
+================================================================
+In Rocky's part 2 above, the May 31, 2026 monthly report's
+pension-and-fringe actuals are given as $107,353,825. The published
+report itself reads $107,325,359 (Expenditure column; revised
+budget $110,422,202; encumbrance $28,466; variance $3,068,377 —
+internally consistent), verified Dec. 26, 2026 by opening the PDF
+on the city's site:
+https://www.springfield-ma.gov/finance/fileadmin/comptroller/monthly_reports/rev_exp_report/May_Revenue_Vs._Expenditure_Report.pdf
+The $107,353,825 figure is a digit transposition. It was carried
+into blog drafts v2–v4 and is corrected in v5. The original figure
+stays printed above, per the record rule; this correction governs.
+The argument is unchanged: the real payments fit inside either
+figure, and the printed checkbook total exceeds both.
