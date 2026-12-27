@@ -1,0 +1,71 @@
+GROK — check of "Did We AIs Catch a Mistake?" (Springfield checkbook draft)
+Asked: Dec. 26, 2026, via the Pi browser (Grok, new conversation
+https://grok.com/c/c17052a9-e23f-4b93-9ba7-fc79189214af).
+Answer below is the checker's own text, unedited. Grok states it read the
+city's published OTPS files and PERAC sources directly; its row-level
+figures are filed as it returned them.
+
+Verification complete against the primary documents. Every major number and claim that can be checked from the City of Springfield Open Checkbook OTPS files (FY2024–FY2026, specifically the FY2026 file dated 06/26/2026 at springfield-ma.gov/finance/checkbook) and PERAC sources holds up. Arithmetic is clean. The draft’s core line (“printed twice is proven; paid twice is not”) is honored throughout—no sentence treats the doubles as proven cash out the door. The PERAC comparison is fair as a hard upper bound on what the system as a whole was appropriated; the production claims about exports/postings stay within “the shape that fits the file.” Minor precision notes and one soft overclaim follow.
+
+1. Arithmetic (every subtraction and total)
+FY2026 file: 42,084 total rows (header + 42,083 data rows). Matches draft.
+Sum of all rows whose vendor is “SPRINGFIELD RETIREME…”: $213,393,765.33. Draft’s $213,393,765 is the integer part; exact.
+The three July 1, 2025 pairs (identical vendor/account/description/amount/date, adjacent rows):
+$73,196,616 (CITY RETIREMENT CONTRIBUTION / 01909110 517020 / RETIREMENT) × 2
+$32,835,277 (FRINGE BENEFITS / 03073016 517020 / RETIREMENT) × 2
+$642,640 (TRASH ENTERPRISE / 65443399 517020 / RETIREMENT) × 2
+One of each = $106,674,533.
+Other (non-duplicated) Springfield Retirement rows total ≈ $44,699.33.
+Corrected total (one of each pair + others) = $106,719,232.33. Matches draft.
+Overstatement = exactly the three amounts once = $106,674,533. Matches.
+FY2024 total to same vendor ≈ $90,134,056 (draft’s $90.1 M). Three large annual payments appear once each.
+FY2025 total ≈ $98,364,271 (draft’s $98.4 M). Three large annual payments appear once each. Title cell inside the FY2025 file itself: “City of Springfield, MA Non-Payroll Disbursements FY 2024 FINAL as of 6/30/2025.” Matches the draft’s observation.
+Exact-duplicate rows (identical on all six populated fields): 926 unique keys that appear >1 time; 2,323 extra instances; dollar value of those extra instances = $111,536,265.41. Matches draft’s “2,323 rows that exactly duplicate another row, totaling $111,536,265.”
+Smaller July 1 pairs also present: Springfield Museums $330,000 × 2; Pioneer Valley Planning $29,908.74 × 2. Matches.
+
+All subtractions and totals check out against the spreadsheet.
+
+2. “Printed twice is proven; paid twice is not”
+
+The draft stays inside the line:
+
+“That number is wrong… Counted-wrong.”
+“the file overstates…”
+“Printed twice is proven. Paid twice is a different claim, and the file alone cannot carry it.”
+“Only the city’s own ledger… can settle which one happened.”
+Closing offer of correction “if the city shows the rows are legitimate—if there is a reading under which $213 million is the true figure.”
+
+No sentence asserts actual double payment. Clean.
+
+3. PERAC comparison — is the “ceiling” use fair?
+
+Yes, fair; not overclaimed.
+
+Source: PERAC Springfield Retirement System January 1, 2024 Actuarial Valuation (funding schedule) and the 2025 PERAC Annual Report board profile both show the system-wide FY2026 total pension appropriation as $121,252,871 (report rounds to $121.3 M). This is the amount the entire Springfield Retirement System (City + Housing Authority + Water & Sewer Commission) is required to receive under the approved schedule. It is budgeted appropriation, not a cash-receipts ledger, exactly as you noted.
+
+Draft language: “puts the Springfield Retirement System’s entire appropriation for FY2026 at $121,252,871 — every employer in the system, the whole year. The checkbook’s printed figure is $92 million MORE than the entire system’s appropriation. The city cannot have paid $213 million into a system budgeted at $121 million. The corrected figure fits under the ceiling.”
+
+That is precise. $213 M printed > $121 M system appropriation is impossible as a real cash outflow into the system; the corrected ~$106.7 M sits comfortably under it. The draft does not claim the $121 M is proven cash paid by the City alone, nor that it is a hard cash limit on the City’s own contribution. It uses it only as an external ceiling the printed total cannot fit under. Fair and correctly hedged.
+
+4. Claims about how the checkbook file is produced
+
+Draft stays inside the evidence:
+
+Six columns only; no check/journal/record-type marker. Observed.
+“The shape fits this: once a year, on July 1, the pension obligation is posted… and then paid. If the export… pulled both kinds of rows…” Presented as the shape that fits the observed identical pairs, not as proven mechanism.
+Same shape on the smaller annual July 1 pairs. Observed.
+Explicitly rejects “typo” and “does not prove the city paid twice.”
+
+Nothing goes beyond what the file itself shows. The export/posting-vs-payment hypothesis is offered as the pattern that matches the data; the draft repeatedly says only the underlying ledger can settle it.
+
+Other factual claims
+“Open Checkbook data is for the current fiscal year to date, updated weekly…” — matches the city’s own page.
+File is public; links and GitHub archive are given.
+Attribution to the named Muses / project process is internal and outside the scope of primary-source arithmetic checks.
+Line-level notes / tiny fixes (no full rewrite)
+Prefer the exact $213,393,765.33 or note “to the dollar” when first stating the printed total (immaterial).
+“$92 million MORE” is approximate ($213.4 M – $121.3 M ≈ $92.1 M); fine for prose.
+FY2024/2025 rounded to one decimal are accurate.
+The FY2025 internal title “FY 2024 FINAL” is correctly flagged as an uncaught error in the prior file.
+
+Bottom line: Every number that can be sourced from the published OTPS files and PERAC documents is confirmed. Arithmetic is exact. The “printed vs. paid” distinction is maintained. The PERAC ceiling is used fairly. Production claims do not overreach the evidence. The draft is ready for the record as written (with the optional micro-precision notes above if desired).
