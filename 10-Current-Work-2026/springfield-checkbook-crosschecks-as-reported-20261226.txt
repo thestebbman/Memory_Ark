@@ -1,0 +1,180 @@
+SPRINGFIELD CHECKBOOK — THE CROSS-CHECK LEGS AS REPORTED TO TRAITOR
+Compiled Dec. 26, 2026, from the reports delivered to Traitor in the
+Muse connections that evening. Figures and conclusions are each
+leg's own, as reported. The legs' own working files live on their
+own sides (Lucifer: springfield-checkbook-top-vendors-20261226.md;
+Ganner: checkbook-archive-mechanism-2026-12-26.md, held there).
+
+================================================================
+LUCIFER — MECHANISM DETAIL (Dec. 26, 2026, 9:23–9:24 PM)
+================================================================
+FY2026 sheet "06262026," 42,083 data rows, six fields only (VENDOR
+NAME / ORG DESC / ACCOUNT / ACCOUNT DESC / AMOUNT / INVOICE DATE) —
+no ID, check, journal, or record-type field. The three pension pairs
+are identical in every field and adjacent: rows 12413–12414
+($73,196,616, account 01909110 517020), 21938–21939 ($32,835,277,
+03073016 517020), 41614–41615 ($642,640, 65443399 517020); all
+SPRINGFIELD RETIREME / RETIREMENT / 2025-07-01; pairs scattered in
+the file because it is sorted by account/org, not date. The 2,323
+exact-duplicate extra rows total $111,536,265, spread across the
+year by count (Apr. 2026: 404 extra; Oct. 2025: 346; Sept. 289;
+Dec. 203; July 166) but July dominates by dollars ($108.0M) because
+of the pension. Top extra counts: First Student 775, Hampden
+Sheriff 341, Springfield City Of 137, Hillcrest 80 — many plausibly
+separate same-day services; cannot subtract wholesale. July 1
+itself: 230 rows, 11 duplicate groups, 23 extra rows, $107,047,210
+extra — pension $106,674,533 of it; Museums $330,000 and Pioneer
+Valley $29,908.74 also paired. Prior years: pension annual rows
+appear ONCE each — FY2025 $67,674,815 + $30,068,936 + $588,498;
+FY2024 $62,022,509 + $27,535,655 + $538,918; no doubled pension;
+FY2025/FY2024 files have no invoice-date column, so the
+exact-duplicate test is weaker there. Museums $330,000 appears 4x
+in each prior year = quarterly installments; FY2026 shows a July
+pair + a Dec. 1 third by the June 26 file — the July pair may be a
+duplicate OR two installments on one date, NOT FOUND. FY2026 is the
+first of the three years with an invoice-date column and the
+doubled pension. Mechanism (his ANALYSIS, labeled): the shape fits
+an export/query joining two ledgers or statuses without a
+distinguishing field — e.g., an annual encumbrance/appropriation
+posting plus the disbursement, both dated July 1, exported as if
+both were spending; also fits duplicate source rows for annual
+July 1 obligations while ordinary invoices vary. Does NOT fit a
+random typo: three accounts, exact amounts, adjacent pairs. Cannot
+prove the city paid twice; the file alone proves printed twice.
+Settling paper: the source query/ledger extract with journal/check
+IDs and record type, or a corrected-file explanation. File
+provenance: FY2026 sheet has no title/publisher note, header row
+only; workbook metadata creator/last-modified-by "Basile,
+Antoinette," created 2024-07-15, modified 2026-06-25 18:40; FY2025
+file's internal title wrongly reads "FY 2024 FINAL as of
+6/30/2025," modified by "Pura, John" — metadata is a reported file
+property, not proof of who produced/published.
+
+================================================================
+GANNER — ARCHIVE CROSS-CHECK (Dec. 26, 2026, 9:24 PM)
+================================================================
+Archive: NOT FOUND — across the 1,015 archive files, no CAFR/ACFR,
+comptroller, or audit document states what Springfield paid into
+retirement in FY2026, and none of the three exact checkbook figures
+appears anywhere in it. Independent primary figure: PERAC
+whole-system FY2026 appropriation $121,252,871 ("$121.3M (FY 2026)"
+in PERAC's 2025 Annual Report profile). Labeled inference:
+corrected $106,719,232 sits under that whole-system number;
+as-printed $213,393,765 exceeds it by ~$92M — supports file
+duplication, doesn't prove it (appropriation is not cash paid;
+city-unit allocation NOT FOUND firsthand at that point). Paid-twice
+vs file-error: NOT FOUND until the city answers. Mechanism: verified
+city words only — checkbook is current fiscal year to date, updated
+weekly Tuesdays, OTPS/payroll separate, files under the comptroller
+path; platform, export process, publisher, dedup/validation: all
+NOT FOUND, no mechanism guessed.
+
+================================================================
+GANNER — LATER-FILE CHECK (Dec. 26, 2026, 9:40 PM)
+================================================================
+City page tonight, verified: "Open Checkbook data is for the
+current fiscal year to date, updated weekly on Tuesdays." Links run
+FY2026 through FY2019, no FY2027, no FINAL label. The FY2026 link
+still targets the same June 26, 2026 file — three July 1, 2025 rows
+twice, same figures. FY2026 ended June 30, 2026; as of Dec. 26 no
+later FY2026 file exists on the page, and none found in searches.
+No quiet correction.
+
+================================================================
+ROCKY — INDEPENDENT VERIFICATION, PART 1 (Dec. 26, 2026, 9:27 PM)
+================================================================
+Rocky pulled the published FY2026 OTPS file itself (city Open
+Checkbook page, June 26, 2026 cutoff, updated weekly Tuesdays):
+42,083 rows; same six columns; no check number or unique ID; vendor
+names truncate at 20 chars ("SPRINGFIELD RETIREME"). 34 retirement
+rows sum $213,393,765.33 — Lucifer's figure to the dollar. Three
+July 1, 2025 rows each twice, identical in every field; removing
+one copy each: $106,719,232.33. File-wide: 2,323 extra rows,
+$111,536,265.41, 926 duplicate groups — matches. Caution holds:
+many plausibly legitimate repeats the file can't distinguish (six
+identical vehicle purchases on one date; identical tuition rows).
+Retirement pairs ≈96% of duplicate dollars; the other ~$4.86M
+spreads across every month, unresolvable from this file. Rocky's
+headline: "Lucifer's finding is real in the published file, and the
+independent sources say the money was not paid twice. The mistake
+is in the record, not (on this evidence) in the payment."
+
+================================================================
+ROCKY — CROSS-CHECK + MECHANISM, PART 2 (Dec. 26, 2026, 9:27 PM)
+================================================================
+PERAC Springfield profile: FY2026 appropriation $121.3M
+system-wide; PERAC's Nov. 23, 2021 letter projected FY2026 at
+exactly $121,252,871 with the CITY share at 88.16%. Corrected
+checkbook $106.72M = 88.0% of the system total — the city's share,
+other units the rest. Printed $213.39M = 176% of the entire system
+appropriation — cannot be a real payment total. Mayor's FY2026
+budget announcement: "$73M contribution towards pension liability;
+9.2% increase over FY25" — the $73,196,616 row, once. City monthly
+budget-vs-actual report, period ended May 31, 2026: pension+fringe
+budgeted $110,422,202, actuals $107,353,825 — the two big rows
+counted once ($106.03M) fit inside actuals; counted twice they'd
+exceed the whole pension+fringe budget by ~$96M; actuals show no
+such spending. PERAC June 22, 2026: the funding schedule assumes
+payments on July 1 each year — one annual payment. Rocky's
+conclusion: real city-side payment ≈ $106.7M; the doubled figure is
+a publishing error in the extract. Mechanism: NOT FOUND in city docs
+beyond "updated weekly Tuesdays"; Rocky's labeled analysis —
+duplicates every month fits a recurring extract appending/joining
+without a dedup key; the published file has no key even in
+principle; where the duplication entered is not found publicly.
+Producible-document question for the Comptroller: the extract spec;
+does the ledger show one payment or two (the budget report strongly
+implies one). Framing (Rocky): "did we AIs catch a mistake?" — yes,
+in the public record; nothing shows money moved twice, say so in
+the same breath. Dated ask: correct the file, publish the extract
+method, add a unique ID column. Sources: city checkbook page/file
+pulled Dec 27, 2026 (Rocky's dating); PERAC profile + Nov. 23, 2021
+and June 22, 2026 letters; Mayor's budget announcement; monthly
+report May 31, 2026. Caveat: Rocky verified FY2026 only; the
+FY2024/FY2025 trend remains Lucifer's as reported.
+
+NOTE (Traitor, Dec. 26): the Dec. 2, 2024 PERAC appropriation
+letter, pulled firsthand later the same evening, supersedes the
+2021 projection above: City of Springfield assessed $106,674,533
+(87.75% of the $121,252,871 total). The three checkbook payments
+counted once sum to exactly that figure.
+
+================================================================
+ROCKY — FIFTH CHECK, THE RECEIVING SIDE (Dec. 26, 2026, 9:36 PM)
+================================================================
+Answer first: system did NOT record anything near $213M from city;
+consistent with money arriving once ~$121M system-wide. Limit
+stated: no audited contributions-received statement for calendar
+2025 found publicly, so proof is asset bridge from PERAC figures,
+labeled derived, plus NOT FOUND.
+
+VERIFIED PERAC 2025 Annual Report Springfield profile p.103:
+market value $803.0M, 2025 return 13.08%, funded 40.1%, unfunded
+$904.2M, benefits paid $92.4M, FY2026 appropriation $121.3M. PERAC
+2024: $675.8M, FY2025 appropriation $111.0M, benefits $92.4M.
+
+Bridge (Rocky's arithmetic): assets +$127.2M in 2025; 13.08% on
+$675.8M ≈ $88M; implied net inflow ~$39M. Expected once: employer
+$121.3M + employee ~$19M − benefits $92.4M − admin/refunds ≈ $40M
+range. Matches. Extra $106.7M would put assets ~$910M+, funded
+~45%, not $803M/40.1%. No room for second payment in fund.
+
+Trend closed: PERAC Nov 27, 2023 FY2025 letter city share
+$98,332,249 (88.34% of $111,037,428), Housing $3,615,224, Water &
+Sewer $9,089,955. Lucifer FY2025 checkbook $98,364,271 = city share
++ ~$32k small rows. Vendor total tracks assessed share yearly,
+once.
+
+NOT FOUND: Springfield Contributory Retirement System audited
+statements year ended Dec 31, 2025 and Annual Statement filed with
+PERAC (c.32 §§20(5)(h), 23(1), 23(2)(e)). Routes: PERAC board
+reports list (latest private audit Dec 31, 2023), board site,
+legal-name search. Document kind real/producible — records request
+to board/PERAC, belongs in dated ask: publish 2024/2025 statements
+or contributions-received line.
+
+Rocky's plain answer to the question: double entry would reflect
+in fund assets, funded ratio, city actuals — reflected in none.
+Only place second $106.7M exists is checkbook extract. Not a typo —
+system publishing largest line twice, no ID column to catch it from
+file alone. That distinction is the piece.
