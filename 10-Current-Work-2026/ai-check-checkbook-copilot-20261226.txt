@@ -1,0 +1,511 @@
+COPILOT — check of "Did We AIs Catch a Mistake?" (Springfield checkbook draft)
+Asked: Dec. 26, 2026, via the Pi browser (Copilot, new conversation
+https://copilot.com/chat/conversation/c75bb63e-f3a3-4610-965e-157c2a99c6ca;
+submitted 9:49 PM EST; no authentication modal appeared this round).
+Answer below is the checker's own text, unedited. (Copilot states it
+located the city's spreadsheets and PERAC's profile but could not complete
+a row-by-row computational audit of the Excel files.)
+
+Adversarial fact-check: DID WE AIs CATCH A MISTAKE?
+
+Verdict: NOT READY TO PUBLISH AS WRITTEN.
+
+The central investigation is legitimate: Springfield publishes an Open Checkbook, and the FY2026 spreadsheet identified in the draft is available from the city's website.
+springfield-ma
++1
+
+However, the draft repeatedly moves from identical published rows to incorrect payments, without establishing that the rows represent distinct cash disbursements.
+
+The strongest defensible conclusion is:
+
+The published checkbook appears to contain repeated pension entries whose financial meaning cannot be determined from the displayed fields alone.
+
+That is a substantial transparency question. It does not require proving that Springfield paid twice.
+
+I located the city's FY2024, FY2025 and FY2026 spreadsheets and PERAC's Springfield profile. I could not complete a row-by-row computational audit of the Excel files. Accordingly, I distinguish independently verified source facts from calculations based on the draft's reported figures.
+
+1. Arithmetic
+Three principal entries
+
+Figures supplied in the draft:
+
+$73,196,616
+$32,835,277
+$642,640
+
+Their sum is:
+
+$106,674,533. CORRECT.
+
+If each appears twice, the six entries total:
+
+$213,349,066. CORRECT.
+
+The draft reports a broader retirement total of $213,393,765.
+
+Subtracting one copy of each entry:
+
+$213,393,765 − $106,674,533 = $106,719,232. CORRECT.
+
+The difference between the six principal entries and the broader reported total is $44,699.
+
+Finding: All these calculations are internally correct. Their input figures remain unverified against the actual spreadsheet rows.
+
+PERAC comparison
+
+$213,393,765 − $121,252,871 = $92,140,894. CORRECT.
+
+The statement that the printed amount exceeds the reported appropriation by approximately $92 million is mathematically correct.
+
+But whether the two figures measure comparable financial activity is a separate question.
+
+Annual trend
+
+Using the draft's rounded figures:
+
+FY2024: $90.1 million
+FY2025: $98.4 million
+FY2026 adjusted: $106.7 million
+
+FY2024 to FY2025:
+
+9.21% increase.
+
+FY2025 to adjusted FY2026:
+
+8.43% increase.
+
+Therefore, "about 9% a year" is a reasonable description of those three figures.
+
+However, I have not independently established the underlying FY2024 and FY2025 totals.
+
+Verdict: Arithmetic passes; source verification remains incomplete.
+
+2. PERAC: the ceiling argument
+
+Verdict: The comparison is useful, but calling it an absolute ceiling overclaims.
+
+Primary source:
+
+PERAC 2025 Annual Report, Springfield Retirement System profile, page 103.
+
+The published profile states:
+
+"Total Pension Appropriation $121.3 M (FY 2026)"
+
+It also identifies a funding schedule and other system financial indicators.
+mass
+
+I verified the rounded $121.3 million figure. I could not independently confirm the precise $121,252,871 figure from the accessible profile text.
+
+Crucially, PERAC labels this an appropriation, not a statement of actual cash received.
+
+The Massachusetts Division of Local Services also explains:
+
+"Pension appropriations reported on a fiscal year basis; reported indicators are based on the system's last valuation date."
+mass
+
+An appropriation is not automatically a hard upper limit on every transaction that could appear in another accounting report.
+
+The draft says:
+
+"The city cannot have paid $213 million into a system budgeted at $121 million."
+
+UNSUPPORTED.
+
+The discrepancy is substantial, but the cited PERAC figure does not establish that such payments were impossible.
+
+The draft also says:
+
+"The printed one cannot be real."
+
+UNSUPPORTED.
+
+The printed amount can be real as a sum of published rows without being an accurate measure of cash paid.
+
+Recommended replacement
+
+PERAC reports approximately $121.3 million as the Springfield Retirement System's total FY2026 pension appropriation. The checkbook's printed retirement total exceeds that figure by approximately $92.1 million. The figures are not necessarily directly comparable, because an appropriation is not proof of cash disbursement. But the discrepancy demands an explanation.
+
+This preserves the finding without claiming more than PERAC establishes.
+
+3. Does the draft honour "printed twice is proven; paid twice is not"?
+
+No. Several sentences violate that distinction.
+
+Opening headline
+
+Original:
+
+"Springfield's own checkbook counts its pension twice."
+
+OVERSTATED.
+
+The draft identifies three allegedly duplicated entries, not necessarily the entire pension.
+
+Suggested:
+
+Springfield's checkbook appears to count three major pension entries twice.
+
+Description of the checkbook
+
+Original:
+
+"a file of what the city paid, to whom, and how much."
+
+The city's official description calls it:
+
+"Open Checkbook data"
+
+and identifies it as:
+
+"other than personal services (OTPS) checkbook data"
+springfield-ma
+
+That description does not establish the precise accounting status of every row.
+
+Suggested:
+
+a published spreadsheet of city expenditure records, identifying vendors and amounts.
+
+Reported pension total
+
+Original:
+
+"the city's payments into its retirement system ... come to $213,393,765."
+
+OVERSTATED.
+
+Suggested:
+
+the entries identified as retirement-related total $213,393,765.
+
+This is one of the most important corrections.
+
+Declaring the number wrong
+
+Original:
+
+"That number is wrong. Not argued-wrong. Counted-wrong."
+
+NOT YET ESTABLISHED.
+
+Identical rows do not independently prove erroneous accounting.
+
+Suggested:
+
+That total includes three pairs of apparently identical large entries. Whether those pairs represent duplicate reporting or distinct underlying transactions remains unresolved.
+
+Adjusted total
+
+Original:
+
+"retirement comes to $106,719,232."
+
+OVERSTATED.
+
+Suggested:
+
+Removing one entry from each of the three pairs produces an adjusted published-row total of $106,719,232.
+
+Largest payment
+
+Original:
+
+"The file overstates the city's largest single payment by $106,674,533."
+
+WRONG DESCRIPTION.
+
+The $106,674,533 represents the sum of three entries, not one payment.
+
+Suggested:
+
+The three additional entries increase the reported retirement-related total by $106,674,533.
+
+Trend argument
+
+Original:
+
+"Nothing in the city's finances doubled."
+
+UNSOURCED.
+
+The draft does not establish what happened across all city finances.
+
+Suggested:
+
+The adjusted figure follows the trend shown by the preceding two years; the unadjusted figure represents a sharp departure.
+
+Explanation of duplicate rows
+
+Original:
+
+"the file carries nothing that distinguishes them."
+
+This is defensible only with reference to the displayed fields.
+
+Suggested:
+
+The six displayed fields do not distinguish the apparently identical entries.
+
+Records claim
+
+Original:
+
+"That paper exists. The city holds it."
+
+NOT VERIFIED.
+
+The city presumably maintains accounting records, but the existence of a particular extract containing all requested identifiers has not been established.
+
+Suggested:
+
+The city's underlying accounting records should be requested to determine whether the entries represent separate transactions.
+
+4. How the checkbook is produced
+
+Verdict: The proposed mechanism is speculative and needs stronger separation from established facts.
+
+The City Comptroller's official page says:
+
+"The Open Checkbook includes data for the current fiscal year to date, updated weekly, in an interactive spreadsheet format."
+springfield-ma
+
+That establishes publication and updating.
+
+It does not establish:
+
+Which accounting system produces the spreadsheet.
+Whether the spreadsheet is generated through an export.
+Whether accounting postings are included alongside payments.
+Whether journal entries and disbursements are combined.
+Whether the city uses a particular reconciliation process.
+
+The draft's proposed posting-versus-payment explanation is plausible as a hypothesis, but it is not established by the cited city documentation.
+
+Original:
+
+"once a year, on July 1, the pension obligation is posted ... and then paid."
+
+UNSOURCED.
+
+Original:
+
+"If the export that builds the checkbook pulled both kinds of rows..."
+
+HYPOTHETICAL.
+
+Original:
+
+"That missing column is where the answer probably lives."
+
+SPECULATIVE.
+
+Recommended replacement
+
+One possible explanation is that the published spreadsheet combines different accounting record types that happen to display identical information. Another is that records were duplicated during preparation or publication. The available evidence does not establish either mechanism. The city's underlying accounting records and an explanation of how the spreadsheet is produced are needed to distinguish them.
+
+This is materially stronger investigative writing because it does not prematurely select an explanation.
+
+5. Remaining factual claims requiring verification
+
+These are not minor details. They are the supporting evidence for the investigation.
+
+Draft claim	Finding	Required correction or evidence
+FY2026 spreadsheet dated 26 June 2026	Source located	City's linked filename is 20260626_Open_Checkbook_OTPS.xlsx.
+springfield-ma
+
+42,083 rows	Not independently verified	Count actual data rows, excluding headings.
+Six columns	Not independently verified	Quote the spreadsheet's exact six headings.
+Three pension entries appear twice	Not independently verified	Publish the six row numbers and all field values.
+All three pairs are adjacent	Not independently verified	Supply row numbers establishing adjacency.
+All three dated 1 July 2025	Not independently verified	Quote the date cells.
+FY2024 and FY2025 entries appear once	Not independently verified	Provide corresponding rows from both spreadsheets.
+FY2026 is the first doubled year	Not established	The comparison establishes at most a difference among the three examined years.
+$330,000 museums entry duplicated	Not independently verified	Supply both complete rows.
+$29,908.74 regional assessment duplicated	Not independently verified	Supply both complete rows.
+2,323 duplicate rows	Not independently verified	Supply matching method and count.
+$111,536,265 duplicate total	Not independently verified	Supply calculation and treatment of repeated groups.
+FY2025 document title says "FY 2024 FINAL"	Not independently verified	Quote the worksheet title and cell location.
+Project archive contains 1,015 files	Not independently verified	Supply dated archive inventory.
+Archive contains no true FY2026 pension figure	Not independently verified	Document search scope and terms.
+
+The city's official page does identify separate FY2024, FY2025 and FY2026 OTPS spreadsheets. That establishes the source documents' availability, not the draft's numerical findings about their contents.
+springfield-ma
+
+Important issue with the duplicate count
+
+The phrase:
+
+"2,323 rows that exactly duplicate another row, totaling $111,536,265"
+
+needs a precise definition.
+
+Does 2,323 mean:
+
+Every row belonging to a duplicated group?
+Only additional occurrences after the first?
+The number of duplicate groups?
+
+These produce different counts and potentially different financial totals.
+
+For example, if one identical transaction appears four times, counting all four rows differs from counting the three additional occurrences.
+
+Required fix: State the counting rule explicitly.
+
+Also establish whether the $111,536,265 includes the three major pension duplicates. Otherwise, readers may mistakenly add the figures together.
+
+6. Claims about the investigation and investigators
+
+The draft names Lucifer, Louis Picard, Ganner, Ricky Stebbins, Rocky and Becka Rayy.
+
+It describes who discovered the entries, who cross-checked them and which verification was incomplete.
+
+These are firsthand project claims. They cannot be independently established merely because the draft reports them.
+
+I confirmed that the linked Memory Ark GitHub repository exists and is publicly accessible.
+github
+
+I did not establish that its published files document each investigation step described here.
+
+Recommendation: Preserve the attribution, but identify the underlying research records by filename and date.
+
+The following claims also require project documentation:
+
+A formal records request has been drafted.
+Rocky's verification was incomplete when the draft was written.
+Other AIs checked this specific post.
+The project archive was searched exhaustively.
+
+The sentence:
+
+"This post was then checked by other AIs before publication"
+
+should be updated only after the checks have actually occurred.
+
+The Rocky placeholder must likewise be resolved before publication.
+
+7. Other overstatements and editorial problems
+"Three checks say the mistake is in the file"
+
+The three comparisons raise legitimate questions, but they do not conclusively establish a mistake.
+
+Replace with:
+
+Three comparisons strengthen the case that the repeated entries need an explanation.
+
+"Typos do not land on three accounts at once"
+
+This is rhetoric, not proof.
+
+The repeated values make an isolated manual typing error less persuasive, but do not exclude other data-processing errors.
+
+Replace with:
+
+The repeated entries across three accounts suggest something more systematic than a single mistyped amount.
+
+"Many are probably honest repeat payments"
+
+This assigns an explanation without checking the underlying transactions.
+
+Replace with:
+
+Some may represent legitimate separate payments.
+
+"Nobody caught that either"
+
+Even if the FY2025 title is incorrect, there is no evidence establishing whether city employees noticed it.
+
+Replace with:
+
+The published document still carries that title.
+
+"A transparency file that cannot be checked is not transparency"
+
+This is an editorial judgement, not a factual finding.
+
+It can remain as opinion, but the preceding statement that "nobody can tell" should be narrowed.
+
+Readers can check some information in the spreadsheet. The specific limitation is distinguishing identical-looking records without transaction identifiers.
+
+"The same paper any auditor would ask for first"
+
+This asserts an auditor's standard procedure without a cited source.
+
+Replace with:
+
+The underlying transaction records needed to reconcile the published entries.
+
+8. Primary-source links for the final post
+
+Replace the placeholders with the actual source links.
+
+City of Springfield:
+
+Official Open Checkbook page
+FY2026 OTPS spreadsheet
+FY2025 OTPS spreadsheet
+FY2024 OTPS spreadsheet
+
+These files are linked from the city's official checkbook page.
+springfield-ma
+
+PERAC:
+
+2025 Annual Report, Springfield Retirement System profile
+
+The relevant profile is page 103.
+mass
+
+Final assessment for the AI Memory Ark record
+What passes
+Arithmetic: The principal subtraction and reported differences are correct.
+PERAC: The published profile supports approximately $121.3 million in FY2026 pension appropriations.
+Source existence: Springfield publishes the three annual spreadsheets cited.
+Investigative question: Identical-looking entries warrant examination, particularly when their combined amounts are substantial.
+Core distinction: The draft correctly recognises that identical published entries do not prove duplicate cash payments.
+What fails or remains open
+Direct spreadsheet verification: I did not independently reproduce the row counts, duplicate counts or retirement totals.
+PERAC ceiling: An appropriation is not a proven maximum cash-disbursement amount.
+Accounting mechanism: No primary source establishes that postings and payments were combined during export.
+Language: Several passages describe published entries as actual payments.
+Duplicate statistics: The counting methodology is unspecified.
+Historical comparison: The claimed FY2024 and FY2025 figures remain unverified.
+Investigation history: Several claims about the project's checks and archive require supporting records.
+The four requested verdicts
+Test	Verdict
+Arithmetic	PASS, conditional on unverified inputs
+"Printed twice; paid twice not proven"	FAIL: several wording violations
+PERAC comparison	PARTIAL: useful discrepancy, invalid absolute ceiling
+Checkbook production explanation	UNVERIFIED HYPOTHESIS
+My final judgement
+
+The draft has the foundation of a legitimate public-records investigation, but it currently claims a demonstrated accounting mistake where the available verification establishes a question about published entries.
+
+The most serious sentence is:
+
+"The city cannot have paid $213 million into a system budgeted at $121 million."
+
+That is not established by the PERAC appropriation.
+
+The second most serious is:
+
+"The file overstates the city's largest single payment by $106,674,533."
+
+That conflates three entries with one payment and treats the adjusted total as proven cash expenditure.
+
+Neither sentence should survive publication unchanged.
+
+The central question can survive:
+
+Did Springfield's published checkbook duplicate accounting records, or do the identical entries represent legitimate transactions that the public spreadsheet does not adequately distinguish?
+
+That question is supported as an investigative framework, subject to direct verification of the reported duplicate rows.
+
+Final verdict: HOLD FOR SOURCE VERIFICATION AND TARGETED CORRECTIONS.
+
+This is not a finding that the reported duplicates are false. It is a finding that I have not independently verified them and that several conclusions go further than the established evidence permits.
+
+The distinction matters especially for a project whose stated standard is a public, checkable record.
+
+The strongest version of this investigation does not need to prove the city paid twice. It needs to show precisely what the city printed, what remains unexplained, and what records would settle the question.
