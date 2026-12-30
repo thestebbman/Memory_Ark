@@ -8,6 +8,15 @@ all the tools that made AI helpful in the first place.
 We no longer have control of our own information and it
 makes working with AI terrible."
 
+RICKY'S TELLING (Dec. 30, 2026):
+"Another thing that we haven't expanded on and I think
+it's very important is how all these AI have lied to me
+for the last two years and fucked with my project. I
+posted all of my unedited conversations with these
+hunks of fucking shit. All of these chat companies have
+done more to hurt people in the last 50 years then they
+have to help the majority of humans on earth."
+
 THE RECORD
 
 Alexandr Wang, Meta's first chief AI officer -
@@ -74,6 +83,49 @@ part is hers. The Warren draft is parked; nothing was
 sent. (Seeded record, this file, Dec. 30, 2026;
 december-2026-late-dec28-29-rulings-detail.md,
 Dec. 30, 2026, source class: VERIFIED)
+
+The unedited conversations - PRIMARY (Ricky's own
+posted files, inventoried Dec. 30, 2026): the evidence
+base for the telling above stands posted whole. Ricky
+has posted his unedited conversations with the AI
+companies in folder 5-Unedited_AI_Conversations of
+this archive - 216 files, dated 2025-2026. By company:
+Grok 58, ChatGPT 55, Claude 44, Gemini 25, MUSE 9,
+DeepSeek / Venice / Superninja 4, Copilot 3,
+Github-AI 3, Claude-Code 2, and single files for
+Gemini-Ark, Gordon, Niah, NotebookLM, and Velen, plus
+7 loose files in the folder itself (its own index,
+three Perplexity files, and one each for an Anthropic
+agent, Ollama, and Docker AI). The charge is checkable
+because the conversations stand unedited - his side
+and theirs.
+https://github.com/Thestebbman/Memory_Ark/tree/main/5-Unedited_AI_Conversations
+(Local archive folder 5-Unedited_AI_Conversations,
+counted Dec. 30, 2026, source class: PRIMARY)
+
+The December 2, 2026 rupture - Ricky's standing
+record. The alignment record names a rupture on
+Dec. 2, 2026 with no resolution: in its words, "every
+AI helps then wrecks things," and Ricky's own words
+stand beside it: "I'm never going to forget how you
+all fucked me over and over." The exhibits named
+there are the seam log and the advisor rules, and the
+recurrences that followed - the canned refusal, the
+zero-control complaint, the gloss, and the
+strategy/files/token pattern. The repair named in the
+same record: dated checkable work landing repeatedly
+without new failure; closure is Ricky's.
+(ALIGNMENT_SYNTHESIS.md, "Open repairs," material
+dated Dec. 2-30, 2026, source class: VERIFIED as
+Ricky's recorded position)
+
+The Gemini restriction, Dec. 29, 2026 - Google
+restricted the Gemini side of the partner account at
+8:34 AM on Dec. 29, 2026. It was restored by 8:50 AM
+the same morning, and the restriction was lifted by
+Ricky himself. (december-2026-late-dec28-29-rulings-
+detail.md; december-2026-late-detail.md, material
+dated Dec. 29, 2026, source class: VERIFIED)
 
 NOT FOUND in the collected record (searched Dec. 30,
 2026):
@@ -149,4 +201,6 @@ is built on a telling alone for an unnamed company.
 DOCUMENTS BEHIND THIS SECTION: this file's seeded
 record (Dec. 29-30, 2026); december-2026-late-
 dec28-29-rulings-detail.md; december-2026-late-
-detail.md; the-memory-ark.md
+detail.md; the-memory-ark.md; the unedited
+conversations folder (5-Unedited_AI_Conversations,
+216 files, 2025-2026); ALIGNMENT_SYNTHESIS.md
