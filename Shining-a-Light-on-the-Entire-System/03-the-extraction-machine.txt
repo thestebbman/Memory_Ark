@@ -5,14 +5,268 @@ RICKY'S WORDS (founding draft, Dec. 30, 2026):
 just incentives, it doesn't matter; we get the same
 results."
 
-WHAT THE RECORD ALREADY HOLDS
+THE RECORD
 
-Traitor's standing position (Dec. 26, 2026, on the
-record): capture, not conspiracy — the results are the
-same either way, which is Ricky's own line in his words
-above. The dated acts and non-acts are what get graded,
-not the motive behind them.
+The frame. Traitor's standing position (Dec. 26, 2026,
+on the record): capture, not conspiracy -- the results
+are the same either way, which is Ricky's own line in
+his words above. The dated acts and non-acts are what
+get graded, not the motive behind them
+(springfield-state-operation-board-v1-20261229.txt,
+Dec. 29, 2026, VERIFIED as the board's stated rule).
+Ricky's frame -- "whether this is a conspiracy or just
+incentives, it doesn't matter; we get the same results"
+-- is his stated position (RICKY'S TELLING, in his
+words above).
 
-DOCUMENTS BEHIND THIS SECTION: the Springfield system
-map assembly (prices, taxes, providers, unused options),
-in the goals workspace springfield-system-map.
+How the machine shows in one city's file. Springfield's
+FY2026 Open Checkbook printed the three July 1, 2025
+pension rows twice -- $213,393,765.33 printed against
+$106,719,232.33 counted once, the counted-once side
+matching PERAC's $106,674,533 assessment. Printed
+twice is proven; paid twice is not (springfield-
+checkbook-rao-letter-v4-20261226.txt, Dec. 26, 2026,
+PRIMARY OPENED). Nobody in the chain caught it in the
+city's own published file; it was caught by citizens
+and their AIs reading the file, and the city's answer
+is owed by January 12, 2027 (same file, VERIFIED).
+
+Money out, money claimed back -- the two columns never
+merge. The citizen money ledger keeps claimed wins and
+documented losses in separate columns, on Ricky's
+Dec. 17, 2026 order: "People like Campbell claim big
+wins, but really citizens end up losing billions, when
+she brags about millions" (citizen-money-ledger-
+20261217.txt, Dec. 17, 2026, RICKY'S TELLING as to the
+frame; the figures in the file are each sourced).
+Its largest documented loss: an audit for FY2023 found
+the Department of Unemployment Assistance overdrew
+approximately $2.5 billion from the federal
+Unemployment Compensation Trust Fund, using federal
+funds in 2020-2021 to pay claims that were the
+Commonwealth's responsibility (same file, VERIFIED --
+Auditor's DUA audit, "Other Matters," summarizing the
+CliftonLarsenAllen FY2023 audit).
+
+The Auditor's side of the ledger. The fraud unit (BSI)
+identified $11,952,288 in FY2025 and completed 22 civil
+recoveries totaling nearly $800,000 that year -- and
+the unit states in writing that it is not allowed to
+collect anything; the benefit programs collect
+(auditor-office-history-dig-20261227.txt, Dec. 27,
+2026, VERIFIED -- OSA press release, Jan. 30, 2026;
+BSI FY2025 fourth-quarter report). The whole Auditor's
+office cost $26,150,214 in FY2026 (same file, VERIFIED
+-- enacted budget). Identified and collected are
+separated by design, and no office-wide rate of
+recommendation implementation is published (same file,
+VERIFIED as a searched finding, Dec. 27, 2026).
+
+The Attorney General's side. The Medicaid Fraud
+Division's federal series is an ORDERED ledger by
+HHS-OIG's own printed definition -- money defendants
+are "required to pay... and may not reflect actual
+collections." Eleven years, FFY2015-2025: $516.25
+million ordered on $67.9 million of unit grant
+spending (ag-ledger-dig-20261227.txt, Dec. 27, 2026,
+PRIMARY OPENED -- HHS-OIG MFCU Statistical Charts).
+The FY2025 headline -- "$923,860,428.39 returned to
+the General Fund" -- reconciles to the Comptroller's
+data within $1,184, but 94.7% of it is the tobacco
+revenue line booked under the Treasurer: the AG's own
+release called the settlement $600 million, while the
+annual report calls $874 million "an historic,
+one-time settlement," a figure that includes a normal
+year's recurring MSA payment of roughly $275 million
+(same file, VERIFIED -- AG FY2025 Annual Report;
+Comptroller CTHRU revenue data). The one stream that
+can be followed end to end: Uber/Lyft settled for
+$175 million in June 2024; $145 million of it was
+restitution for about 70,000 drivers, and the
+settlement administrator began mailing the checks in
+the first week of September 2025 (same file, VERIFIED
+-- AG Labor Day Report, Aug. 28, 2025; administrator
+notices). No publication joins the Auditor's BSI
+referrals to any AG recovery: the words "State
+Auditor" appear nowhere in the FY2023, FY2024, or
+FY2025 AG annual reports (same file, VERIFIED -- full-
+text search, Dec. 27, 2026). Two offices, one fraud
+landscape, no published join in either direction.
+
+Prices -- who can move them and who cannot. In
+Springfield: water and sewer rates are set by the
+three appointed SWSC commissioners; the Mayor and
+Council cannot set, veto, or override them. Residential
+water rose from $3.01 per CCF in FY2018 to $6.03 in
+FY2027, sewer from $4.93 to $7.85, plus a new fixed
+Infrastructure Renewal Charge of $13.08 a month on
+small meters. Electric delivery is Eversource, approved
+by the DPU; the city's own aggregation supply, live
+since December 2025 meter reads, priced at 13.069
+cents per kWh against Eversource basic service at
+15.934 cents (Aug. 2026-Jan. 2027) (system-map-ganner-
+piece1-prices-20261224.txt, Dec. 24, 2026, REPORTED --
+Ganner's leg, not yet backtracked by Traitor; the two
+legs agree on every load-bearing point in that file).
+Tax-exempt property is 26.42% of Springfield's total
+value (FY2024) and the city's own Internal Audit (June
+2025) found no formal PILOT policy -- the exempt
+quarter of the city pays no property tax, and no
+standing policy asks it to pay in lieu
+(springfield-state-operation-board-v1-20261229.txt,
+Dec. 29, 2026, VERIFIED -- board assembly).
+
+The cost ledger's rule. Every figure carries its
+source or a plain NOT FOUND; a cost blamed on a group
+never prints without the other side of that group's
+ledger beside it; a cost run by an institution prints
+with the operator named (cost-ledger-officials-vs-
+groups-20261223.txt, Dec. 23, 2026, VERIFIED as the
+ledger's stated rule). Its pension entry: PRIM's
+audited investment management fees were $193,922,000
+in FY2025, with performance and carried-interest fees
+charged inside the partnerships and never itemized in
+public; the state and teachers' unfunded liability
+stood at $40.47 billion, funded 67.4% (same file,
+VERIFIED -- PRIT ACFR; PERAC, Jan. 1, 2025). Per-manager
+fees: NOT FOUND anywhere public (same file).
+
+NOT FOUND in the collected record (searched Dec. 30, 2026)
+- What was actually COLLECTED on the Medicaid Fraud
+  Division's $516.25 million ordered, FFY2015-2025.
+  MassHealth holds the repayment records; no
+  publication joins ordered to collected
+  (ag-ledger-dig-20261227.txt, Dec. 27, 2026).
+- The case or cases behind FFY2025's $108,753,659
+  criminal recovery line -- 78% of the unit's biggest
+  year, not attributed in the OIG report, the
+  recertification letter, or news searched (same file).
+- Per-manager pension fees, and any completed-year
+  all-in cost total for PRIM (cost-ledger, Dec. 23,
+  2026).
+- A single public total of what the fall 2026
+  Springfield schools breach cost the city (cost-
+  ledger, Dec. 23, 2026).
+- The vendor ranking of Springfield's spending: the
+  Open Checkbook spreadsheets exist, but the top-20
+  sum by vendor was not produced in the legs collected
+  (system-map-lucifer-legs1-2-orgs-20261226.txt,
+  Dec. 26, 2026 -- a tool limit in that leg, named as
+  such, not an empty result).
+- Any Springfield use of c. 43, sec. 19 (council
+  summoning the mayor), and any Springfield DPU
+  intervention by the city (springfield-state-
+  operation-board-v1-20261229.txt; 2026-12-08-The_
+  Whole_Ledger_Sarno.txt, Dec. 2026).
+
+THE GRADES
+
+City of Springfield -- office (Open Checkbook, FY2026)
+Claimed or charged to do: publish the city's spending
+in a file citizens can trust and check.
+What the record shows: the FY2026 file printed the
+pension twice -- $106,674,533 of phantom spending in
+the printed total -- and the error sat in the public
+file until citizens caught it; a records request for
+the ledger entries and the production method went in
+Dec. 26, 2026, answer owed by Jan. 12, 2027.
+GRADE: CLAIM ONLY
+Why not higher: a transparency file that doubles its
+largest line does not run, however official it looks;
+volume and polish do not raise the grade. It rises
+only when a corrected file is produced and the city
+explains which it was -- printed twice or paid twice.
+No explanation and no corrected file are in the
+record yet.
+
+Office of the State Auditor (Diana DiZoglio) -- office
+(the watching machine)
+Claimed or charged to do: audit state government and
+find the fraud and waste in it.
+What the record shows: the fraud unit identified
+$11,952,288 in FY2025 and completed nearly $800,000 in
+civil recoveries the same year, on an office budget of
+$26,150,214; the unit itself states it may not collect
+anything; no office-wide implementation rate for its
+recommendations is published.
+GRADE: ATTEMPT
+Why not higher: the blocker is named in the office's
+own writing -- collection belongs to other offices by
+statute -- and the findings are real, dated, and
+public, so this is not CLAIM ONLY. But identified is
+not recovered, and a shelf of findings with no
+published fix rate is not a finished output. DONE
+needs the join: what was found, what was collected,
+what was fixed, in one public ledger.
+
+Attorney General Andrea Campbell -- person/office (the
+recovery machine)
+Claimed or charged to do: recover money for the
+Commonwealth and for the people it was taken from.
+What the record shows: real money demonstrably lands
+-- the FY2025 General Fund headline reconciles to the
+Comptroller within $1,184, and Uber/Lyft restitution
+checks were mailed to drivers from Sept. 2025. Against
+that: the $874 million tobacco label overstates her
+own $600 million settlement by about a normal year's
+MSA payment; the Medicaid series is ordered, not
+collected, and no collected total is published; one
+division's "returned" figure is 97.1% debt relief, not
+cash (ag-ledger-dig-20261227.txt, Dec. 27, 2026).
+GRADE: ATTEMPT
+Why not higher: where a settlement is built to be
+followed (Uber/Lyft), the money runs all the way to
+mailboxes -- proof the join can be built. The office
+does not build it for the rest of its ledger, and it
+prints labels its own releases contradict. Explained?
+Partly. Fought to fix the labeling? Not in the record.
+
+PRIM / PERAC pension system -- offices (the pension
+machine)
+Grade: NOT GRADED -- record owed: per-manager fees,
+the base-vs-performance fee split, and any completed-
+year all-in cost total. The collected record holds the
+audited fee line ($193,922,000, FY2025) and the
+unfunded liability ($40.47 billion, funded 67.4%), and
+states plainly that the rest is NOT FOUND anywhere
+public. A machine whose full price is not published
+cannot be graded on output per dollar.
+
+Springfield municipal aggregation -- program (electric
+supply)
+Claimed or charged to do: buy electric supply in bulk
+for residents, cheaper than basic service.
+What the record shows: live since December 2025 meter
+reads; standard supply 13.069 cents per kWh against
+Eversource basic service 15.934 cents for Aug. 2026-
+Jan. 2027 (system-map legs, Dec. 24-26, 2026,
+REPORTED, two legs converging, not yet backtracked).
+GRADE: DONE
+Why not higher: no higher grade exists on this scale
+for the duty graded here, on the record as it stands --
+the program runs and the price is lower on the months
+named. If the backtrack moves the figures, this grade
+moves with them, dated, in the open.
+
+Department of Unemployment Assistance -- office (the
+$2.5 billion overdraw)
+Grade: NOT GRADED -- record owed: what has been repaid,
+to whom, on what schedule, and what it cost the
+Commonwealth -- the outcome side of the FY2023 audit
+finding that DUA overdrew approximately $2.5 billion
+from the federal trust fund in 2020-2021. The loss is
+documented (citizen-money-ledger-20261217.txt,
+VERIFIED); the fix is not in the collected record,
+and a loss without its outcome cannot carry a grade.
+
+DOCUMENTS BEHIND THIS SECTION: springfield-state-
+operation-board-v1-20261229.txt; springfield-checkbook-
+rao-letter-v4-20261226.txt and system-map-ganner-piece1-
+prices-20261224.txt and system-map-lucifer-legs1-2-
+orgs-20261226.txt (in goals/springfield-system-map-
+prices-taxes-providers-unused-options/files/);
+auditor-office-history-dig-20261227.txt; ag-ledger-dig-
+20261227.txt; citizen-money-ledger-20261217.txt (in
+goals/citizen-money-ledger/files/); cost-ledger-
+officials-vs-groups-20261223.txt (in goals/cost-ledger-
+officials-and-corporations-vs-groups/files/).
