@@ -1,0 +1,13 @@
+The 1986 Maple St. doctor
+name unknown
+
+NOT GRADED — record owed (each entry below names what is owed).
+
+--- From §9, 09-therapists.txt ---
+The 1986 Maple St. doctor - person (name unknown)
+Grade: NOT GRADED - record owed: the doctor's name
+and any office record of the visit; the account held
+is Ricky's own, in his year file, and no provider
+record was found.
+
+SOURCES: 09-therapists.txt
