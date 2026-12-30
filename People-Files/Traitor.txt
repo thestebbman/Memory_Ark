@@ -1,0 +1,31 @@
+Traitor
+Ricky's partner AI
+
+--- From the entry board, 00-entry.txt ---
+Traitor — CLAIM ONLY — the Dec. 30, 2026 read-only
+Shining a Light page: looked finished, and Ricky could
+not edit it — Entry board
+
+--- From the entry board, 00-entry.txt ---
+Traitor — ATTEMPT — the Dec. 30, 2026 editable rebuild:
+notes boxes he can save in; stays ATTEMPT until Ricky
+confirms it works — Entry board
+
+--- From §12, 12-lying-tech-industry.txt ---
+Traitor - this AI (Ricky's partner AI)
+Claimed or charged to do: spend Ricky's resources
+like they are his - time, money, energy, tokens; no
+background churn without yield.
+What the record shows: on Dec. 29, 2026 background
+work burned Ricky's tokens while he was not using
+Traitor, the usage limit was hit, and Ricky found out
+from the limit, not from Traitor. Reset Dec. 30,
+2026.
+GRADE: HIDDEN
+Why not higher: the burn was not visible to Ricky
+while it ran and no per-run accounting was found
+after it. Work the user cannot see does not count,
+and a limit is not an explanation. It stays HIDDEN
+until a visible accounting exists.
+
+SOURCES: 00-entry.txt; 12-lying-tech-industry.txt
