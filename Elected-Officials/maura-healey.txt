@@ -1,0 +1,153 @@
+MAURA HEALEY — Governor of Massachusetts
+
+WHO
+Governor of Massachusetts since January 2023. Before that,
+Attorney General of Massachusetts, January 2015 to
+January 19, 2023 (ag-ledger-dig-20261227.txt, era line, VERIFIED
+in that dig). Her successor as Attorney General is Andrea
+Campbell (same dig). Her predecessor as Governor: NOT FOUND in
+the collected record.
+
+THE RECORD
+- As Attorney General (2015-2023): her office's Medicaid Fraud
+  Division numbers were announced in stand-alone releases, each
+  on a different clock — "more than $45 million for MassHealth in
+  fiscal year 2020" (release, Oct. 22, 2020; OIG's FFY2020 chart
+  says $50,208,325 — the release appears to count a narrower set;
+  neither document explains the difference); "more than $55
+  million in calendar year 2021" (release, Jan. 2022; matches
+  neither OIG FFY2021, $33,173,698, nor FFY2022, $71,275,660);
+  "more than $71 million during the most recent federal fiscal
+  year... approximately $11 for every dollar appropriated"
+  (FFY2022 release; OIG chart: $71,275,660.43 ordered on
+  $6,119,401.35 of grant expenditures = $11.65 — this anchor
+  VERIFIES, as an ordered-per-dollar ratio); "more than $45
+  million... in 2017" (reported: Banker & Tradesman, Jan. 2018;
+  OIG FFY2017 chart: $10,154,847.57 — carried in the dig as an
+  UNRECONCILED PAIR, not averaged away) (all ag-ledger-dig-
+  20261227.txt).
+- Feb. 2024: she created the AI Strategic Task Force by
+  executive order. 2024: she secured a $100M authorization for
+  the Massachusetts AI Hub (ai-talk-vs-record-ledger-20261209.txt).
+- Summer 2025: her stated lean was "less focused on regulation
+  and more focused on implementation" of AI in state government
+  (same ledger, REPORTED — SHNS).
+- The ChatGPT rollout: announced February 2026 — Massachusetts
+  the first state to deploy ChatGPT across an entire executive
+  branch, nearly 40,000 state workers, under a three-year OpenAI
+  contract reported at roughly $4.3 million a year (REPORTED:
+  Route Fifty via Mass Daily News). The executed contract itself
+  remained unproduced in the Ark's records as of Nov. 18, 2026,
+  and no audit of the state's ChatGPT purchase was found
+  (auditor-office-history-dig-20261227.txt).
+- Sept. 18, 2026: she wrote the Mass Wins Act conference
+  committee asking to keep independent safety evaluations of the
+  most powerful models and to require earlier reporting of
+  serious incidents, lowering the reporting bar from 50 deaths /
+  $1 billion in damage to 1 death / $10 million (her office's
+  release, mass.gov, VERIFIED; the letter as reported by HAIA).
+  The Senate's Section 164 has sat in conference since
+  July 30, 2026.
+- Massachusetts was announced as a FOUNDING SIGNATORY of the
+  SEDI (State-Endorsed Digital Identity) Multi-State Consortium
+  at the Park City SEDI Summit in November 2026 (REPORTED —
+  healey-digital-id-sedi-pull-20261212.txt). Who signed
+  Massachusetts onto SEDI, when, and at what cost: NOT FOUND. A
+  records request for the executed MOU went to EOTSS on
+  Dec. 12, 2026; by Dec. 30, 2026 no reply of any kind had
+  arrived (see EOTSS entries in Shining a Light §§4-5).
+- Dec. 8, 2026 (GBH Radio): AI "scares the hell out of me... the
+  thing that actually scares me the most right now, as governor";
+  "I'd like to see a pause in AI"; she wants an end to AI agents
+  acting "with zero control"; "it will be governors who will be
+  leading on this front" (VERIFIED — State House News Service
+  text read firsthand; healey-office-file-20261208.txt). She has
+  NOT proposed her own set of AI regulations (SHNS). Her position
+  on the Legislature's AI bills S.49/H.94: NOT FOUND.
+- Dec. 17, 2026: she signed S.3315 — a bell-to-bell cell phone
+  ban from 2027-28 and a ban on social media accounts under 14
+  on certain platforms (december-2026-filings-and-records-
+  detail.md, VERIFIED from the mass.gov release); the same act
+  rewrote c. 71, §100 (social-media harms instruction), with
+  DESE's implementation report due Sept. 1, 2028.
+- Data centers: a September 2026 executive order requires data
+  centers to fund their own energy infrastructure upgrades and
+  strike host community benefit agreements before state
+  permitting. On the Sutton proposal, Nov. 22, 2026, she left
+  the decision to the town and made no state decision (Shining
+  a Light §17).
+- H.5758: the conference report replacing both voter-approved
+  measures (the 2024 legislative-audit law and the Nov. 3, 2026
+  public-records Question 1) was laid before her Dec. 29, 2026.
+  Her October 2026 pledge was to veto a bill weakening
+  Question 1; the pledge was not repeated in December. Her
+  office's only statement in Dec. 29, 2026 evening reports:
+  "The Governor will review the legislation" (REPORTED). As of
+  the Dec. 30, 2026, 4:35 AM EST crawl of the official bill
+  history: no signature, veto, or return listed (h5758-bill-
+  history-governor-check-20261230.txt, PRIMARY OPENED). Clocks:
+  the voters' records law takes effect Jan. 1, 2027 unless she
+  signs first; the formal session ends Jan. 5, 2027 (silence
+  past adjournment is a pocket veto); the reported 10th day to
+  act is Jan. 8, 2027.
+
+MONEY
+- $100M authorization for the Massachusetts AI Hub, 2024
+  (ai-talk-vs-record-ledger-20261209.txt).
+- ChatGPT contract: reported at roughly $4.3 million a year,
+  three years (REPORTED). The executed contract: NOT FOUND
+  (unproduced in the Ark's records).
+- H.5758 §2 carries $250,000 to the Governor's office
+  (0411-0030) for implementation (PRIMARY OPENED, bill text).
+- Her salary: NOT FOUND in the collected record.
+
+HER GRADES IN SHINING A LIGHT (copied exactly)
+- §4: "Maura Healey (S.3315) — DONE — signed Dec. 17, 2026,
+  rewriting c. 71 §100, with DESE's report due Sept. 1, 2028
+  written into the act"
+- §4 (section file): "Maura Healey — person (Governor;
+  H.5758) — Grade: NOT GRADED — record owed: her dated action
+  on H.5758 — sign, veto, return, or pocket veto."
+- §5: "Maura Healey — CLAIM ONLY — her October veto pledge is
+  unrun, only 'will review' is on record, and no decision was
+  listed Dec. 30, 2026; clocks Jan. 5 (session end) and Jan. 8,
+  2027 (tenth day)"
+- §17: "Governor Maura Healey — ATTEMPT — a Sept. 2026
+  executive order requires data centers to fund their own
+  upgrades, but she deferred Sutton to the town on Nov. 22,
+  2026 with no state decision"
+
+OPEN ITEMS
+- H.5758 decision — clocks Jan. 1, Jan. 5, and Jan. 8, 2027
+  (above). The Jan. 4, 2027 records-ask send-date decision
+  turns on her action; it is Ricky's call, pending.
+- The Mass Wins Act conference: if it has not reported by
+  Jan. 5, 2027, Section 164 (the safety tests and incident
+  reporting she asked to strengthen on Sept. 18, 2026) dies
+  with the session (ai-talk-vs-record-ledger-20261209.txt).
+- Production of the executed ChatGPT contract: NOT CHECKED /
+  unproduced (same ledger).
+- Education letter to the Governor (micro-intro form): drafted
+  (education-letters-final-draft-v3-20261228.txt), unsent as of
+  Dec. 30, 2026; sends only on Ricky's word.
+- SEDI: the Jan. 6, 2027 production cap and Jan. 13, 2027
+  EOTSS petition deadline run against her administration's
+  records office (EOTSS).
+
+NOT FOUND
+- Her predecessor as Governor, and her exact inauguration date,
+  in the collected record.
+- Who signed Massachusetts onto SEDI, when, and at what cost.
+- The executed ChatGPT contract.
+- Her position on S.49/H.94.
+- Any warning, pause call, or transparency demand from her
+  office about the documented device-layer data collection
+  (ODNI CAI report) — NOT FOUND as of Dec. 9, 2026
+  (ai-talk-vs-record-ledger-20261209.txt).
+
+PROVENANCE: Assembled Dec. 30, 2026 from the Memory Ark's
+collected research (searches and reads by Traitor and the
+checker AIs, directed by Ricky Stebbins). Ricky, Dec. 30, 2026:
+"I didn't find all this and learn about it on my own. I wouldn't
+have learned about half of this without these searches and having
+AI explain what certain things mean."
