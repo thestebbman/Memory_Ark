@@ -6,6 +6,435 @@ Real Estate, Health Care, Finance, Education, etc.
 Federal funding to Massachusetts- health care, Defense,
 Education, DDS, etc."
 
-Record: not yet seeded. What is owed: the dated documents
-and named people for this section, pulled from the record
-already held.
+THE RECORD
+
+H.5758 -- the voters' law, replaced before it took
+effect. On November 5, 2024 the voters passed two
+measures that matter here: Question 1, putting the
+Legislature under the Auditor (71.62% yes, effective
+Dec. 5, 2024), and a second Question 1 for the Nov. 3,
+2026 ballot putting the Legislature and the Governor's
+office under the public records law, effective
+January 1, 2027 (auditor-office-history-dig-
+20261227.txt, Dec. 27, 2026, VERIFIED / REPORTED as
+labeled in that dig). H.5758 is the conference report
+on H.5469 (S.3244) -- one document under two numbers,
+reported Dec. 28, 2026, its text read firsthand
+Dec. 29, 2026 (29 pages, malegislature.gov)
+(december-2026-late-detail.md, Dec. 29, 2026, PRIMARY
+OPENED). What the text does: "legislative records" are
+limited to 20 listed categories of final records
+created on or after January 6, 2027 (new c. 66,
+sec. 22(a)); a record from before January 6, 2027
+"shall not be considered a legislative record"
+(sec. 16(b)); neither the Legislature's records access
+officer nor the Governor's office "shall be required
+to respond to a request for records received before
+April 5, 2027" (sec. 16(a)); the Governor's office is
+covered only for records made or received after
+12:00 PM on January 7, 2027 (blog-corrections-two-
+posts-20261229.txt, Dec. 29, 2026, PRIMARY OPENED --
+item 8, applied and verified live Dec. 29). Courts are
+barred from injunctive, equitable, declaratory, and
+mandamus relief in its records and auditor procedures
+-- the remedy is a determination carried back to the
+legislative RAO for reconsideration; and the Auditor
+is limited to fiscal-function audits, on records from
+January 3, 2025, under the same no-relief bar
+(december-2026-late-detail.md, Dec. 29, 2026, PRIMARY
+OPENED). Auditor DiZoglio's verdict on the audit limit,
+in her words: "That's not an audit" (december-2026-
+late-dec28-29-rulings-detail.md, Dec. 29, 2026,
+REPORTED).
+
+The votes, firsthand. The General Court's own bill
+page lists 11 actions, all Dec. 28-29, 2026: House
+acceptance of the conference report 115 YEAS to 30
+NAYS (YEA and NAY No. 281); Senate acceptance 31 to 9;
+emergency preamble, House 114-27, Senate 31-8; House
+enactment 113-28; Senate "Enacted and laid before the
+Governor" (h5758-bill-history-governor-check-
+20261230.txt, Dec. 30, 2026, PRIMARY OPENED). Reports
+printing "114-30" merged two roll calls; the settling
+counts are the ones above. As of the page crawl at
+4:35 AM EST, Dec. 30, 2026, the history lists NO
+governor action -- no signature, veto, or return. The
+Governor's office says only that she "will review the
+legislation" (same file, REPORTED, Dec. 29 evening
+coverage). The clock, REPORTED: the 10th day to act is
+Jan. 8, 2027; the formal session ends Jan. 5, 2027,
+inside that window, so an unsigned bill can die by
+pocket veto; the voters' records law takes effect
+Jan. 1, 2027 unless she signs first (same file).
+
+The Auditor's office and the century behind it. The
+office was created in 1849 and made an elected
+constitutional office in 1855. In 1922 the Legislature
+created the Comptroller and took the Auditor's
+accounting job away; the routine era of legislative
+coverage ended there, the surviving entity audits were
+refused into extinction after Westinghouse (1978), and
+the office stopped entirely after 1990 (auditor-
+office-history-dig-20261227.txt, Dec. 27, 2026,
+VERIFIED -- AG letter, Nov. 2, 2023). Today's reach,
+c. 11, sec. 12: every state department, office,
+commission, institution and activity, districts and
+authorities, vendors under state contract, and, since
+the voters amended it in 2024, "the general court
+itself" -- every entity at least once every three
+years. Sec. 12 gives access and production, except tax
+returns. It gives NO subpoena: if an entity refuses,
+the remedy is a court (same file, VERIFIED -- current
+statute text).
+
+The legislative audit fight, dated. March 2023:
+DiZoglio announces an audit of the Senate and House;
+both leaders refuse. Nov. 2, 2023: AG Campbell answers
+that the Auditor lacks authority without the
+Legislature's consent and that litigation is "not
+necessary or appropriate." Jan. 2025: the Auditor
+requests four categories of records; both chambers
+refuse. Feb. 2026: she sues (SJ-2026-0071). May 2026:
+the AG allows her outside counsel after the SJC gives
+the AG thirty days to decide. May 28, 2026: the Senate
+votes 33-6 to hand over the four document sets while
+denying the duty; the records are produced in June
+2026. Speaker Mariano says the House will not follow,
+and it has not -- the House has produced no responsive
+documents. Hearings: Dec. 2, 2026 (House dispute) and
+Jan. 19, 2027 (Senate). The SJC has never ruled on
+whether the 2024 law is constitutional, and no audit
+of the Legislature under it has been completed
+(auditor-office-history-dig-20261227.txt, Dec. 27,
+2026, VERIFIED and REPORTED as labeled in that dig).
+The Auditor's office cost $26,150,214 in FY2026; its
+fraud unit identified $11,952,288 in FY2025 and
+completed nearly $800,000 in civil recoveries, and may
+not collect anything itself (same file, VERIFIED).
+
+The Attorney General's ledger (statewide). The
+Medicaid Fraud Division's eleven-year federal series
+is ORDERED, not collected, by HHS-OIG's own definition:
+$516.25 million ordered, FFY2015-2025, on $67.9
+million of grant spending. The FY2025 "$923.86
+million returned" headline reconciles to the
+Comptroller within $1,184, but is 94.7% the tobacco
+line booked under the Treasurer -- a $600 million
+settlement (her office's own release) plus a normal
+year's recurring MSA payment, labeled in the annual
+report as an "$874 million" one-time settlement.
+Uber/Lyft: $175 million settled, $145 million in
+restitution checks mailed to about 70,000 drivers from
+September 2025 (ag-ledger-dig-20261227.txt, Dec. 27,
+2026, PRIMARY OPENED / VERIFIED as labeled there).
+The AG's complaint #1372080 (OpenAI only) closed
+Dec. 21, 2026 with no further action, three questions
+unanswered, and eight companies unmentioned (MEMORY
+record, Dec. 21, 2026, VERIFIED as the Ark's standing
+record; see ago-openai-complaint-response-20261221.txt).
+
+SEDI -- the signature nobody can produce.
+Massachusetts was announced as a FOUNDING SIGNATORY of
+the SEDI (State-Endorsed Digital Identity) Multi-State
+Consortium at the Park City SEDI Summit in November
+2026 (healey-digital-id-sedi-pull-20261212.txt,
+Dec. 12, 2026, REPORTED -- summit and consortium
+sources). Who signed Massachusetts onto SEDI, when,
+and at what cost: NOT FOUND in that pull. A records
+request for the executed MOU, the signature page, and
+any cost record went to EOTSS on Dec. 12, 2026
+(records-request-eotss-sedi-mou-email-v3-20261212.txt,
+Dec. 12, 2026, VERIFIED as the request sent). By the
+Dec. 29, 2026 grading date, nothing had arrived: a
+search of the partner inbox for Dec. 12-30, 2026 found
+no EOTSS, SEDI, or mass.gov messages at all -- no
+signed paper, no extension, no refusal (december-2026-
+late-detail.md, Dec. 30, 2026, REPORTED -- Ganner's
+inbox search, relayed that day). Receipt is assumed
+Dec. 14 and still unclosed -- if actual receipt was
+later, the grading dates shift; that soft spot is
+printed with the finding. Next clocks: the Jan. 6,
+2027 production cap, and Jan. 13, 2027, which is
+EOTSS's own sec. 10(c) extension-petition deadline
+(same file, Dec. 30, 2026).
+
+Education, statewide. The voters removed passing
+MCAS as a graduation requirement in November 2024,
+and the testing continues anyway (education-packet-
+v1-20261228.txt, Dec. 28, 2026, VERIFIED as carried
+in the packet's MCAS contrast). S.3315, signed Dec. 17, 2026, rewrote
+c. 71, sec. 100: each district shall provide instruction
+on the social, emotional, and physical harms of social
+media, with a sec. 100(d) softener (not every year;
+districts pick age levels), and Section 9 of the same
+act requires DESE to report on implementation and
+effect by September 1, 2028 (education-letters-gap-
+hunts-20261227.txt, Dec. 27, 2026, PRIMARY OPENED as
+to the bill text quoted; education-package-index-and-
+blueprint-20261228.txt, Dec. 28, 2026, VERIFIED --
+sec. 100(d) quoted verbatim from S.3315 by four
+independent checker AIs). Restraint and seclusion:
+603 CMR 46.00 prohibits seclusion in public education
+programs; June 2025 amendments add a 46.07(2)
+emergency-seclusion exception with 14 conditions,
+effective Aug. 17, 2026; DESE's 2024-25 figures count
+4,057 students restrained and 29,314 restraints; the
+emergency-seclusion counting regime runs on school
+days only, its first cycle ends June 30, 2027, and DCF
+congregate care and DDS residential settings sit
+outside it (restraint-seclusion-public-cases-shelf-
+20261228.txt, Dec. 28, 2026, PRIMARY OPENED as to
+603 CMR 46.00; the DESE totals SEARCH-SUPPORTED via
+Parent Data Force, as labeled in that file).
+
+DCF and DDS, as far as the record goes here. The
+Auditor examined the Department of Developmental
+Services in April 2026 (and issued no press release
+for it, per the Ark's check) and the Department of
+Mental Health in an audit released Nov. 30, 2026 --
+the DMH audit examined abuse-and-neglect
+investigations, not the department's money:
+appropriations of $1.19 billion (FY2025), $1.31
+billion (FY2026), and $1.34 billion (FY2027) were
+"noted, not audited" (auditor-office-history-dig-
+20261227.txt, Dec. 27, 2026, VERIFIED / Ark record as
+labeled there). DCF's published figures in the
+collected record are statewide only: children in
+foster care fell from 9,655 in FY2016 to 8,414 in
+FY2020 (springfield-indicators-backing-dig-
+20261228.txt, Dec. 28, 2026, VERIFIED -- MA DCF Annual
+Report FY2020). No Hampden County or Springfield
+area-office DCF series was extracted.
+
+NOT FOUND in the collected record (searched Dec. 30, 2026)
+- Governor Healey's action on H.5758: no signature,
+  veto, or return on the official bill history as of
+  4:35 AM EST, Dec. 30, 2026 (h5758-bill-history-
+  governor-check-20261230.txt, PRIMARY OPENED). Next
+  check: the same page -- one new line settles it.
+- The SEDI MOU: no executed copy, no signer, no date,
+  no cost record found; and no EOTSS reply of any kind
+  in the inbox searched through Dec. 30, 2026.
+- Whether a records request received before April 5,
+  2027 must be refiled after that date or is merely
+  held: the H.5758 text does not settle it; Rocky's
+  read (refile) and Traitor's read stand unmerged
+  (december-2026-late-dec28-29-rulings-detail.md,
+  Dec. 30, 2026).
+- What was collected on the Medicaid Fraud Division's
+  $516.25 million ordered, FFY2015-2025, and the case
+  behind FFY2025's $108,753,659 criminal line
+  (ag-ledger-dig-20261227.txt, Dec. 27, 2026).
+- Any audit of EOTSS's technology or AI spending, or
+  of the state's ChatGPT purchase: the one EOTSS audit
+  found (No. 2023-0884-3I, Nov. 8, 2024) covered
+  cybersecurity training compliance, not spending
+  (auditor-office-history-dig-20261227.txt, Dec. 27,
+  2026).
+- A statewide seclusion count for Massachusetts: none
+  can exist before the first counting cycle ends
+  June 30, 2027 (restraint shelf, Dec. 28, 2026).
+- Federal funding to Massachusetts, by program --
+  health care, defense, education, DDS -- as a dated
+  table: Ricky named the subject in his words; no such
+  assembled table exists in the collected record
+  searched for this section.
+- State Police, real estate, and finance as systems:
+  named in Ricky's words; no collected record specific
+  to them was found for this section beyond the
+  pension and AG material above.
+
+THE GRADES
+
+The General Court -- office (the Legislature; H.5758)
+Claimed or charged to do: the bill's own title claims
+"promoting transparency and public access in state
+government"; its charge from the voters (Nov. 5, 2024
+and Nov. 3, 2026) was to open its records to the
+Auditor and to the public records law.
+What the record shows: in the last days of the
+session, Dec. 28-29, 2026, it enacted a replacement
+that limits its own records to 20 categories of final
+records from Jan. 6, 2027, erases everything before
+that date from the definition, owes no answer to any
+request received before April 5, 2027, bars the courts
+from ordering relief, and cuts the Auditor back to
+fiscal functions on records from Jan. 3, 2025.
+GRADE: CLAIM ONLY
+Why not higher: grade the trip, not the vehicle. The
+vehicle -- a bill, passed, enacted -- runs fine. The
+trip it claimed to take, toward transparency, is the
+opposite of the trip the text takes. Output that runs
+against its own stated purpose is performance in the
+grading tests' sense, and the voters' two dated
+instructions are the denominator it is measured
+against.
+
+Maura Healey -- person (Governor; H.5758)
+Grade: NOT GRADED -- record owed: her dated action on
+H.5758 -- sign, veto, return, or pocket veto. The bill
+was laid before her Dec. 29, 2026; the official history
+shows no action as of 4:35 AM EST, Dec. 30, 2026; her
+office says only that she "will review the
+legislation" (REPORTED). Clocks: the voters' records
+law takes effect Jan. 1, 2027 unless she signs first;
+the formal session ends Jan. 5, 2027; the reported
+10th day to act is Jan. 8, 2027. The grade lands on
+the next line of the bill history page.
+
+Maura Healey -- person (Governor; S.3315)
+Claimed or charged to do: act on the education bill
+the Legislature sent her.
+What the record shows: S.3315 was signed Dec. 17,
+2026, rewriting c. 71, sec. 100 (social-media harms
+instruction), with DESE's implementation report due
+Sept. 1, 2028 written into the same act.
+GRADE: DONE
+Why not higher: no higher grade exists on this scale
+for the act graded here -- the signature is dated and
+the law is in force as a mandate. Whether districts
+teach it, and what DESE's 2028 report shows, are the
+next entries, not this one.
+
+Diana DiZoglio -- person (State Auditor; the
+legislative audit)
+Claimed or charged to do: audit the Legislature, as
+c. 11, sec. 12 has read since the voters amended it
+on Nov. 5, 2024.
+What the record shows: announced the audit March 2023;
+refused by both chambers; asked for four record
+categories in Jan. 2025 and was refused again; sued in
+Feb. 2026 (SJ-2026-0071); won the Senate's production
+of the four sets in June 2026; the House has produced
+nothing; no legislative audit has been completed and
+no court has ruled on the law's constitutionality.
+GRADE: ATTEMPT
+Why not higher: this is the grading tests' own case --
+a failure that keeps ATTEMPT because she can explain
+why (a named constitutional claim plus non-cooperation)
+and she fought it in the open, in court, on dates a
+citizen can check. DONE needs the finished audit.
+H.5758, if signed, narrows the job to fiscal functions
+on records from Jan. 3, 2025 -- a new blocker, which
+her "That's not an audit" statement already names.
+
+Massachusetts Senate (Senate President Karen Spilka)
+-- office (production of records, 2026)
+Claimed or charged to do: answer the Auditor's lawful
+request for four categories of records, FY2021-2024.
+What the record shows: refused in 2023 and again in
+Jan. 2025; on May 28, 2026 voted 33-6 to hand over the
+four document sets while stating it does not concede
+the audit's constitutionality; the records were
+produced in June 2026; in Superior Court it then
+argued its production made the case moot, while the
+Auditor argues the records are incomplete.
+GRADE: ATTEMPT
+Why not higher: the records moved -- that is more than
+a claim, and it is dated. But the production came
+under court pressure, carried a denial of the duty
+with it, and is contested as incomplete; the Senate
+hearing is set for Jan. 19, 2027. DONE needs the duty
+answered whole, not produced in part under protest.
+
+Massachusetts House (Speaker Ronald Mariano) -- office
+(production of records, 2026)
+Claimed or charged to do: the same four categories,
+the same request, the same statute.
+What the record shows: refused in 2023 and Jan. 2025;
+the Speaker said the House will not follow the Senate,
+and it has not; as of the fall 2026 litigation record
+the House "has produced no responsive documents"; its
+hearing was Dec. 2, 2026.
+GRADE: HIDDEN
+Why not higher: nothing was produced, nothing was
+explained beyond the constitutional claim, and the
+records themselves stay behind the door. Silence and
+haven't-done are graded too: the clock here runs from
+the Jan. 2025 request, and the next check is the
+court record after the Dec. 2, 2026 hearing.
+
+Andrea Campbell -- person (Attorney General; the audit
+authority question)
+Claimed or charged to do: give the law's answer on
+whether the Auditor may audit the Legislature, and
+carry the Commonwealth's side of the case.
+What the record shows: answered Nov. 2, 2023 that the
+Auditor lacks authority without consent and litigation
+was "not necessary or appropriate"; intervened in
+SJ-2026-0071 and moved to strike the Auditor's
+complaint; in May 2026, after the SJC gave her thirty
+days to decide, allowed the Auditor outside counsel
+and the case narrowed to the four record types.
+GRADE: ATTEMPT
+Why not higher: the counsel decision is a real, dated
+act that let the case move, so this is not CLAIM ONLY.
+But her 2023 answer left the voters' law in limbo for
+over two years, and it took a court order with a
+deadline to produce the next step -- the opposite of
+explaining the blocker early and fighting it herself.
+
+EOTSS -- office (Executive Office of Technology
+Services and Security; SEDI)
+Claimed or charged to do: answer a public records
+request for the SEDI consortium MOU the Commonwealth
+was announced as a founding signatory of.
+What the record shows: the request went in Dec. 12,
+2026; by the Dec. 29, 2026 grading date nothing had
+arrived -- no MOU, no extension, no refusal, no message
+of any kind from EOTSS or mass.gov in the inbox
+searched through Dec. 30, 2026. The MOU itself -- who
+signed, when, at what cost -- is NOT FOUND.
+GRADE: HIDDEN
+Why not higher: a signature the state announced in
+public cannot be produced, or even answered for, in
+private -- the paper, if it exists, is hidden, and if
+it does not exist, that is hidden too. Clocks: the
+Jan. 6, 2027 production cap; Jan. 13, 2027 is EOTSS's
+own sec. 10(c) extension-petition deadline. Receipt
+assumed Dec. 14 is unclosed and printed as such.
+
+DESE -- office (Department of Elementary and Secondary
+Education; sec. 100 and seclusion counting)
+Grade: NOT GRADED -- record owed: (1) the sec. 100
+implementation and effect report that Section 9 of
+S.3315 requires by September 1, 2028 -- the grading
+date the law itself wrote; and (2) the first
+emergency-seclusion counting cycle, ending June 30,
+2027, under the 603 CMR 46.07(2) regime effective
+Aug. 17, 2026. Both clocks are the law's, not ours;
+the grades land when the dates do.
+
+DCF -- office (Department of Children and Families)
+Grade: NOT GRADED -- record owed: a dated, sourced
+record of DCF's work that a citizen can grade --
+Hampden County / Springfield area-office figures, and
+any outcome ledger beyond the statewide foster-care
+counts in the collected record (9,655 children in
+FY2016 to 8,414 in FY2020). Ricky named the office in
+his words; the workspace holds no gradable record of
+it for this section, and none is invented here.
+
+DDS -- office (Department of Developmental Services)
+Grade: NOT GRADED -- record owed: the findings and
+the outcome of the Auditor's April 2026 DDS audit --
+the audit happened; what it found, and what changed
+because of it, are not in the collected record pulled
+for this section (the Auditor's office issued no press
+release for it, per the Ark's check). An audit with no
+public findings in hand cannot be graded, in either
+direction.
+
+DOCUMENTS BEHIND THIS SECTION: h5758-bill-history-
+governor-check-20261230.txt; blog-corrections-two-
+posts-20261229.txt; auditor-office-history-dig-
+20261227.txt; ag-ledger-dig-20261227.txt; healey-
+digital-id-sedi-pull-20261212.txt; records-request-
+eotss-sedi-mou-email-v3-20261212.txt; education-
+letters-gap-hunts-20261227.txt; education-package-
+index-and-blueprint-20261228.txt; education-packet-v1-
+20261228.txt; restraint-seclusion-public-cases-shelf-
+20261228.txt; springfield-indicators-backing-dig-
+20261228.txt; ago-openai-complaint-response-20261221.txt;
+december-2026-late-detail.md and december-2026-late-
+dec28-29-rulings-detail.md (in ~/memory/topics/).
