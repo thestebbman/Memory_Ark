@@ -15,26 +15,189 @@ wanted to teach me a lesson, but instead I was able to
 document human rights violations and got myself kicked
 out."
 
-WHAT THE RECORD ALREADY HOLDS
+THE RECORD
 
 Ricky's medical index — his own publication:
 https://rickymedicalfile.blogspot.com/2025/06/ricky-medical-file-index.html
-(local copy: ~/workspace/ark/2-Medical files-Text only/
-2-GB-INDEX-MEDICAL.txt).
+Local copy: 2-GB-INDEX-MEDICAL.txt, in "2-Medical
+files-Text only" (ark/2-Medical files-Text only,
+June 8, 2025, RICKY'S PUBLISHED ACCOUNT). In the index,
+in his own words: his thyroid issue "was identified
+back as far 2005"; he "had to keep investigating and
+pushing for tests"; he agreed to sign paperwork at
+Baystate Genetics saying he would pay for his muscle
+testing himself in 2016, "and that bill disappeared
+when the results came back positive" (2-GB-INDEX-
+MEDICAL.txt, RICKY'S TELLING in his published index).
 
-From the files themselves, read Dec. 28, 2026:
+The span: 38 years, 1978-2016 — hyperthyroidism and
+AMP deaminase deficiency, confirmed by testing in
+October 2015; treatment withheld until March 2016
+(december-2026-late-detail.md, Dec. 28, 2026 firsthand
+reads, PRIMARY OPENED; help-ask tracker V2 ask text,
+Dec. 21, 2026, RICKY'S TELLING). His own summary of the
+same span, in the dated-ask letter: from 1978 to 2016
+he was treated by medical and legal systems as a
+character problem while both conditions were present
+the whole time (law-firm-dated-ask-setup-20261221.txt,
+Dec. 21, 2026, RICKY'S TELLING).
 
-- Hyperthyroidism is identified in his record as far
-  back as 2005, per his index framing — RICKY'S TELLING
-  (his framing of his own index).
-- Diagnosis Oct. 2015; treatment began Mar. 2016 —
-  PRIMARY OPENED (his medical files).
-- Baystate Wing, Dec. 2015 admission: the chart gives
-  his body one line ("low testosterone for unclear
-  reasons according to him"), charts his complaint about
-  care as a symptom ("project blame"), and closes on
-  adjustment disorder — PRIMARY OPENED (his medical
-  files).
-- His BHN 2014–2015 file runs 5,600+ lines; the word
-  "thyroid" appears in it once — PRIMARY OPENED (his
-  medical files).
+Baystate Wing Hospital, December 2015 admission
+(discharge Dec. 24, 2015), from the chart itself: past
+medical history gives his body one line — "He has low
+testosterone for unclear reasons according to him."
+The mental status examination charts his complaint
+about care as a symptom: he "tended to project blame
+for his failure to have continuity of care
+psychiatrically." Closing diagnoses: Axis I adjustment
+disorder with mixed disturbance of mood and conduct,
+rule out major affective disorder; Axis II cluster B
+personality disorder; Axis III no diagnosis
+(2015-12-00-to-2026-01-00-MEDIC-Baystate.txt, Dec. 2015
+chart, PRIMARY OPENED — verified in the file this
+pass, Dec. 30, 2026). This admission sits between the
+October 2015 diagnosis and the March 2016 start of
+treatment: the chart in front of the December team
+carries no thyroid diagnosis.
+
+Behavioral Health Network (BHN), 2014-2015 file: the
+file runs 5,773 lines in its text copy (5,600+ lines as
+counted Dec. 28, 2026). The word "thyroid" appears in
+it once — count verified this pass, Dec. 30, 2026
+(2014-2015-MEDIC-BHN.txt, PRIMARY OPENED). The Feb. 3,
+2014 transition/discharge summary closes the episode
+this way: "Richard was called for appoitment but he
+did not call back," and, for overall progress in
+treatment, "intake not shown"; the form's stated reason
+is that the person did not return / was non-responsive
+to outreach attempts, and the copy note reads "the
+writer could not contact Richard" (2014-2015-MEDIC-
+BHN.txt, Feb. 3, 2014, PRIMARY OPENED — verified in
+the file this pass, Dec. 30, 2026).
+
+Baystate Genetics testing, 2016: the genetics file
+holds resulted laboratory work dated June 14, 2016 —
+carnitine profile, acylcarnitine, and alpha-
+galactosidase results, the last reading that the
+individual is not affected with Fabry disease
+(2016-06-14-MEDIC-Baystate_Genetics.txt, June 14, 2016,
+PRIMARY OPENED). The testing happened because Ricky
+pushed for it and agreed to pay himself; the bill
+disappeared when the results came back positive —
+that part is his telling, in his index (above).
+
+The wider file, as his founding words state and his
+year files carry: over a dozen joint surgeries; psych
+ward stays in 2004, 2005, twice in 2015, 2016, and
+2025 (RICKY'S TELLING, founding draft Dec. 30, 2026;
+his draft work/medical history, Dec. 30, 2026, in
+december-2026-late-dec28-29-rulings-detail.md). The
+2016 court/probation therapist file and the Jan. 30,
+2024 competency evaluation are in the medical folder
+(2016-02-29-MEDIC-probation-therapist.txt;
+2024-01-30-MEDIC-Competency-Evaluation.txt) — named
+here as documents that exist; neither was opened for
+this section.
+
+NOT FOUND in the collected record (searched Dec. 30, 2026):
+- Any chart from 2005 in the collected medical folder
+  that itself shows the thyroid identification — the
+  2005 date rests on Ricky's published index framing
+  of a picture in that index; the underlying 2005
+  document was not opened in this pass.
+- Any document showing why treatment, after the
+  October 2015 diagnosis, did not start until March
+  2016 — the five-month gap is dated at both ends; the
+  reason is not in the collected record.
+- Any thyroid diagnosis anywhere in the December 2015
+  Baystate Wing chart — the chart's Axis III reads
+  "No diagnosis."
+- A second mention of "thyroid" in the BHN 2014-2015
+  file — the count is one, verified this pass.
+- Any record of the Baystate Genetics self-pay bill
+  itself, or of its disappearance, beyond Ricky's
+  telling in his index.
+- The contents of the 2016 probation-therapist file
+  and the 2024 competency evaluation — files exist in
+  the folder; not opened for this section.
+
+THE GRADES
+
+Baystate Wing Hospital / Baystate — hospital system
+(December 2015 admission)
+Claimed or charged to do: Read the patient in front of
+it — a man two months past a hyperthyroidism diagnosis
+after 38 years of being charted as a character problem.
+What the record shows: The Dec. 2015 chart gives his
+body one line ("low testosterone for unclear reasons
+according to him"), charts his complaint about care as
+a symptom ("project blame"), puts no diagnosis on
+Axis III, and closes on adjustment disorder and cluster
+B personality disorder (PRIMARY OPENED).
+GRADE: CLAIM ONLY
+Why not higher: The chart documents the system doing
+the opposite of the job — the physical record was
+reduced to "according to him" and the patient's own
+account was filed as pathology. No one in the collected
+record named this as a failure or fought to correct the
+chart. Treatment for the diagnosed condition still did
+not start until March 2016.
+
+Behavioral Health Network (BHN) — behavioral health
+provider (2014-2015 file)
+Claimed or charged to do: Treat and track the person in
+its care across 2014-2015, with his medical history in
+the same record.
+What the record shows: A 5,773-line file in which the
+word "thyroid" appears once, and a Feb. 3, 2014
+discharge that closes on "did not call back" and
+"intake not shown" (PRIMARY OPENED, counts verified
+Dec. 30, 2026).
+GRADE: CLAIM ONLY
+Why not higher: Volume does not raise the grade —
+5,773 lines that never carry the diagnosis are a file
+that does not run. The closing entry explains the end
+of care as the patient's failure to call back; no
+blocker on BHN's side is named in the record, and no
+fight to find the physical cause is shown in the file.
+
+The treating systems, 1978-2016, taken together —
+hospitals, clinics, and therapists who held the record
+Claimed or charged to do: Find the physical cause of a
+lifetime of anxiety, panic, and muscle and joint
+failure, in a patient whose blood work sat in his own
+files.
+What the record shows: Both conditions — hyperthyroid-
+ism and AMP deaminase deficiency — were present the
+whole span and were confirmed only in October 2015,
+after Ricky kept investigating and pushing for tests
+himself; treatment began March 2016 (PRIMARY OPENED
+for the diagnosis/treatment dates; RICKY'S TELLING for
+his own pushing, in his published index).
+GRADE: CLAIM ONLY
+Why not higher: The answer was findable — a man with
+no medical degree found it in his own files. Thirty-
+eight years of appointments, surgeries, and ward stays
+produced character labels, not the diagnosis. The one
+documented push toward the real tests in this record
+is the patient's, not the systems'.
+
+Individual doctors and therapists named in the charts
+— including the dictating physician on the December
+2015 Baystate Wing note
+Grade: NOT GRADED — record owed: a record that ties a
+named doctor to a specific dated act or refusal, read
+firsthand. The charts name staff, but this section
+grades systems on the chart record as collected; no
+individual grade is invented from a signature line.
+
+Baystate Genetics — genetics service (2016 testing)
+Grade: NOT GRADED — record owed: the ordering record
+for the 2016 muscle testing — who ordered it, on whose
+request, and the self-pay paperwork Ricky describes.
+The June 14, 2016 results are in the file (PRIMARY
+OPENED); who made the testing happen, beyond Ricky's
+telling that he pushed and agreed to pay, is not
+documented in what was opened for this section.
+
+DOCUMENTS BEHIND THIS SECTION: 2-GB-INDEX-MEDICAL.txt; 2015-12-00-to-2026-01-00-MEDIC-Baystate.txt; 2014-2015-MEDIC-BHN.txt; 2016-06-14-MEDIC-Baystate_Genetics.txt (all in ~/workspace/ark/2-Medical files-Text only/); december-2026-late-detail.md; december-2026-late-dec28-29-rulings-detail.md; law-firm-dated-ask-setup-20261221.txt and help-ask-tracker-20261221.txt (in ~/workspace/goals/help-ask-tracker-law-firm-dated-ask/files/)
