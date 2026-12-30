@@ -4,12 +4,27 @@ One file per elected official (or elected body) the Ark has
 investigated. Grades are copied from Shining a Light exactly;
 no new grades were made for this folder. A–Z by name.
 
+brian-ashe.txt — Brian M. Ashe — State Representative,
+  Springfield delegation (2nd Hampden) — thin file: the
+  delegation listing and the campaign figures; record owed.
+bud-williams.txt — Bud L. Williams — State Representative,
+  Springfield delegation (11th Hampden) — the Dec. 18, 2026
+  Hurst statement and the powers inventory: one of eight
+  checkable powers used on that matter; not graded.
 joe-biden.txt — Joseph R. Biden — former President of the
   United States — §14 CLAIM ONLY; the bribery allegation's
   source collapsed in court; the pardon is documented.
 andrea-campbell.txt — Andrea Campbell — Attorney General of
   Massachusetts — §§3-4 ATTEMPT; the ledger blends ordered
   with collected; complaint #1372080 closed with no action.
+angelo-puppolo.txt — Angelo J. Puppolo Jr. — State
+  Representative, Springfield delegation (12th Hampden) —
+  thin file: the delegation's campaign-money outlier in
+  Lucifer's leg 2; record owed.
+carlos-gonzalez.txt — Carlos González — State
+  Representative, Springfield delegation (10th Hampden) —
+  the only elected official who publicly pushed back on the
+  Baystate–Mercy deal; not graded.
 diana-dizoglio.txt — Diana DiZoglio — Massachusetts State
   Auditor — §§3-5 ATTEMPT; sued for the voters' audit,
   SJ-2026-0071; the House has produced nothing.
@@ -64,6 +79,10 @@ massachusetts-general-court.txt — The Massachusetts General
 jim-mcgovern.txt — Jim McGovern — U.S. Representative, MA-02
   — §17 CLAIM ONLY; backed a data-center moratorium
   Nov. 17, 2026; bill unpassed.
+orlando-ramos.txt — Orlando Ramos — State Representative,
+  Springfield delegation (9th Hampden) — the 2019–2020
+  facial-recognition fight as a councilor; the red-light
+  camera bill the Council endorsed 12-0; not graded.
 richard-neal.txt — Richard Neal — U.S. Representative, MA-01
   — Springfield's former mayor (1984-1988); Ricky's Nov. 23,
   2026 letter unanswered past its Dec. 18 due date; not
@@ -90,9 +109,11 @@ elizabeth-warren.txt — Elizabeth Warren — U.S. Senator,
   words.
 
 NOT BUILT — no collected research to build from:
-- Springfield's five state representatives: their names are
-  NOT FOUND in the collected record ("names verify at send"
-  in the education-letters entity list).
+- Springfield's five state representatives were built
+  Dec. 30, 2026, after Lucifer's Dec. 28 delegation leg
+  supplied the names (springfield-delegation-leg-lucifer-
+  20261230.txt); their files above are thin and say what
+  is owed.
 - The H.5469/H.5758 conferees as individuals (Peisch, Vargas,
   Muradian, Creem, Friedman, Dooner): the record holds
   surnames and the signature split only; they are carried in
