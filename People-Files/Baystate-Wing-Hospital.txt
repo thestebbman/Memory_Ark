@@ -1,0 +1,34 @@
+Baystate Wing Hospital / Baystate
+hospital system (December 2015 admission)
+
+--- From §8, 08-failed-medical-system.txt ---
+Baystate Wing Hospital / Baystate — hospital system
+(December 2015 admission)
+Claimed or charged to do: Read the patient in front of
+it — a man two months past a hyperthyroidism diagnosis
+after 38 years of being charted as a character problem.
+What the record shows: The Dec. 2015 chart gives his
+body one line ("low testosterone for unclear reasons
+according to him"), charts his complaint about care as
+a symptom ("project blame"), puts no diagnosis on
+Axis III, and closes on adjustment disorder and cluster
+B personality disorder (PRIMARY OPENED).
+GRADE: CLAIM ONLY
+Why not higher: The chart documents the system doing
+the opposite of the job — the physical record was
+reduced to "according to him" and the patient's own
+account was filed as pathology. No one in the collected
+record named this as a failure or fought to correct the
+chart. Treatment for the diagnosed condition still did
+not start until March 2016.
+
+--- From §9, 09-therapists.txt ---
+Baystate Wing Hospital (Parker North) - system
+(inpatient psychiatry, Dec. 2015)
+Grade: NOT GRADED - record owed: any Baystate Wing
+document showing what treatment was offered, refused,
+or completed during the Dec. 2015 admission, beyond
+the admission record itself, and any document showing
+how Ricky's complaints were handled there.
+
+SOURCES: 08-failed-medical-system.txt; 09-therapists.txt
