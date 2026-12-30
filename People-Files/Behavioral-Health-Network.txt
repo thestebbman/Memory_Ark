@@ -1,0 +1,46 @@
+Behavioral Health Network (BHN)
+behavioral health provider (2014-2015 file)
+
+--- From §8, 08-failed-medical-system.txt ---
+Behavioral Health Network (BHN) — behavioral health
+provider (2014-2015 file)
+Claimed or charged to do: Treat and track the person in
+its care across 2014-2015, with his medical history in
+the same record.
+What the record shows: A 5,773-line file in which the
+word "thyroid" appears once, and a Feb. 3, 2014
+discharge that closes on "did not call back" and
+"intake not shown" (PRIMARY OPENED, counts verified
+Dec. 30, 2026).
+GRADE: CLAIM ONLY
+Why not higher: Volume does not raise the grade —
+5,773 lines that never carry the diagnosis are a file
+that does not run. The closing entry explains the end
+of care as the patient's failure to call back; no
+blocker on BHN's side is named in the record, and no
+fight to find the physical cause is shown in the file.
+
+--- From §9, 09-therapists.txt ---
+Behavioral Health Network (BHN) - system (outpatient
+behavioral health, 2014-2015)
+Claimed or charged to do: intake, treatment, and care
+that took Ricky's full record - including his thyroid
+history - into account.
+What the record shows: a 5,773-line file in which
+"thyroid" appears once; a Feb. 3, 2014 discharge that
+reads "did not call back / intake not shown"; a note
+charting his dissatisfaction with doctors and police
+as the presentation, with no goal addressed chosen.
+GRADE: CLAIM ONLY
+Why not higher: the file documents contact, not
+treatment that ran. No explanation in the file for
+the intake failure or the missing medical history.
+
+--- From §10, 10-dds.txt ---
+BHN (2009, as Ricky's employer) - provider
+Grade: NOT GRADED - record owed: nothing owed on
+abuse: Ricky's own words state he did not witness
+any abuse or neglect there on third shift. No grade
+is entered where his own record reports no failure.
+
+SOURCES: 08-failed-medical-system.txt; 09-therapists.txt; 10-dds.txt
