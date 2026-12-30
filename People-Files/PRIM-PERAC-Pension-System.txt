@@ -1,0 +1,18 @@
+PRIM / PERAC pension system
+The pension system offices (PRIM and PERAC).
+
+NOT GRADED — record owed (each entry below names what is owed).
+
+--- From §3, 03-the-extraction-machine.txt ---
+PRIM / PERAC pension system -- offices (the pension
+machine)
+Grade: NOT GRADED -- record owed: per-manager fees,
+the base-vs-performance fee split, and any completed-
+year all-in cost total. The collected record holds the
+audited fee line ($193,922,000, FY2025) and the
+unfunded liability ($40.47 billion, funded 67.4%), and
+states plainly that the rest is NOT FOUND anywhere
+public. A machine whose full price is not published
+cannot be graded on output per dollar.
+
+SOURCES: 03-the-extraction-machine.txt
