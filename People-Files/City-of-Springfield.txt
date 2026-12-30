@@ -1,0 +1,32 @@
+City of Springfield
+The city government of Springfield, Massachusetts.
+
+--- From §3, 03-the-extraction-machine.txt ---
+City of Springfield -- office (Open Checkbook, FY2026)
+Claimed or charged to do: publish the city's spending
+in a file citizens can trust and check.
+What the record shows: the FY2026 file printed the
+pension twice -- $106,674,533 of phantom spending in
+the printed total -- and the error sat in the public
+file until citizens caught it; a records request for
+the ledger entries and the production method went in
+Dec. 26, 2026, answer owed by Jan. 12, 2027.
+GRADE: CLAIM ONLY
+Why not higher: a transparency file that doubles its
+largest line does not run, however official it looks;
+volume and polish do not raise the grade. It rises
+only when a corrected file is produced and the city
+explains which it was -- printed twice or paid twice.
+No explanation and no corrected file are in the
+record yet.
+
+--- From §21, 21-endless-trash.txt ---
+City of Springfield — waste and recycling (Springfield
+MRF route)
+Grade: NOT GRADED — record owed: who operates the
+Springfield MRF, where Springfield's recycling and
+trash go, and the facility's battery-fire record.
+The question was already open in the record; it is
+graded here as owed, not answered.
+
+SOURCES: 03-the-extraction-machine.txt; 21-endless-trash.txt
