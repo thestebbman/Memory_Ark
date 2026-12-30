@@ -7,13 +7,148 @@ everything, even some bottled water, and companies have
 been allowed to alter everything on our shelves. Things
 today taste disgusting and aren't worth eating anymore."
 
-WHAT THE RECORD ALREADY HOLDS
+THE RECORD
 
-The FDA banned Red No. 3 in food in January 2025 —
-PRIMARY (the FDA rule). Red 40 remains allowed
-federally as of Dec. 30, 2026 — VERIFIED.
+1. Red No. 3 -- banned. The FDA banned Red No. 3 in
+food in January 2025.
+(Seeded in this section from the founding build; the
+FDA rule -- PRIMARY)
 
-Open item: Ricky's question — what the FDA has allowed
-and later taken away, and whether AI has investigated
-it — is open as of Dec. 30, 2026. It has not yet been
-investigated in our record.
+2. Red 40 -- still allowed. Red 40 remains allowed
+federally as of Dec. 30, 2026.
+(Seeded in this section from the founding build --
+VERIFIED)
+
+3. PFAS in food, and what the agencies said while it
+was happening. A December 17, 2026 investigation by
+the Associated Press, the Atlanta Journal-Constitution
+and FRONTLINE (PBS) -- "Forever Stained," built on
+interviews and internal government documents --
+reports: the federal government has for decades
+encouraged spreading treated sewage sludge (biosolids)
+on farms and ranches as fertilizer; federal researchers
+found PFAS "forever chemicals" in cattle raised on
+sludge-fertilized pasture in Decatur, Alabama nearly
+20 years ago -- PFAS in the blood of seven of nine
+cows tested between 2007 and 2010, and in muscle from
+five -- while a January 2010 EPA fact sheet told the
+public that USDA analyses found PFAS "not detectable"
+and the beef safe. Reporters, working with NYU's
+Ruyle Lab, tested more than 50 samples from 16 farms
+in five states and found sludge farms had much higher
+PFAS in soil, feed, and food; 13 of 22 food samples
+topped FDA dietary benchmarks for certain PFAS at
+once-a-week eating for a 154-pound adult. The EPA has
+set no PFAS limit for sludge, and no federal limit
+covers PFAS in food; in December 2026 the EPA issued
+recommendations, not limits, on reducing biosolids
+risk. The EPA said most people are unlikely to be
+exposed to sludge-contaminated food; the FDA said
+most foods outside known contamination areas have no
+detectable PFAS; neither the EPA nor the USDA replied
+to the investigation's questions about the Decatur
+cattle. The findings are the investigation's, from
+internal documents and the reporters' own lab tests
+-- not a court or agency finding.
+(ai-stories-failures-and-successes.txt, filed from
+the Dec. 17, 2026 evening sweep -- REPORTED, with the
+file's own status line carried here)
+
+4. Ricky's open question on the FDA. On Dec. 30, 2026
+Ricky asked: "What about the intentional lies that
+the FDA has allowed? Has AI investigated that yet?"
+The answer, as of Dec. 30, 2026: not in our record.
+The question is open, and it is logged here in his
+words until the work is done.
+(RICKY'S TELLING -- open item, Dec. 30, 2026)
+
+NOT FOUND in the collected record (searched Dec. 30, 2026):
+- Any collected source for the sugar charge -- added
+  sugar across processed food, or sugar in bottled
+  water. Ricky's words stand as his telling; no
+  collected document in the workspace backs or answers
+  them yet.
+- Any collected food-recall record (a named product, a
+  date, an agency action).
+- Any collected record of other food additives --
+  their approvals, their later bans, or the dates
+  between -- beyond Red No. 3 and Red 40 above. This
+  is the pull Ricky's FDA question (item 4) asks for;
+  it has not been run.
+- Any collected response from the FDA, the EPA, or
+  the USDA to the Decatur cattle findings beyond the
+  statements in item 3.
+
+THE GRADES
+
+U.S. FOOD AND DRUG ADMINISTRATION (FDA) -- Red No. 3
+-- federal agency (food safety)
+Claimed or charged to do: keep unsafe substances out
+of food.
+What the record shows: Red No. 3 banned in food,
+January 2025 -- a dated rule that runs.
+GRADE: DONE
+Why not higher: DONE is the top grade. It covers this
+one act only; the rest of the FDA's record in this
+section is graded on the next line.
+
+U.S. FOOD AND DRUG ADMINISTRATION (FDA) -- Red 40 and
+PFAS in food -- federal agency (food safety)
+Claimed or charged to do: the same job -- keep unsafe
+substances out of food.
+What the record shows: Red 40 remains allowed
+federally as of Dec. 30, 2026. On PFAS, no federal
+limit covers PFAS in food, and the FDA's collected
+statement (December 2026) is that most foods outside
+known contamination areas have no detectable PFAS.
+No ban, no limit, and no date for either is in the
+record.
+GRADE: CLAIM ONLY
+Why not higher: on these items the claimed protection
+has produced no act that runs -- no rule, no limit,
+no clock. Ricky's Dec. 30, 2026 question about what
+the FDA has allowed stands unanswered in our record;
+answering it is the work that could change this
+grade.
+
+ENVIRONMENTAL PROTECTION AGENCY (EPA) -- federal
+agency (sludge and PFAS)
+Claimed or charged to do: protect the public from
+toxic contamination, and tell the public the truth
+about it.
+What the record shows: the EPA encouraged sludge
+spreading for decades; its January 2010 fact sheet
+said PFAS was "not detectable" in the Decatur beef
+while federal researchers had already found PFAS in
+that cattle (2007-2010 tests, per the investigation);
+as of December 2026 the EPA has set no PFAS limit for
+sludge and has issued recommendations, not limits;
+it did not reply to the investigation's questions
+about Decatur.
+GRADE: CLAIM ONLY
+Why not higher: a fact sheet the government's own
+research contradicted, recommendations where limits
+were the tool, and silence on the named case. Nothing
+in the record shows the agency naming the miss or
+fighting to fix it.
+
+U.S. DEPARTMENT OF AGRICULTURE (USDA) -- federal
+agency (food and farms)
+Grade: NOT GRADED -- record owed: the USDA's own
+Decatur test records. The collected record holds the
+EPA fact sheet citing USDA analyses ("not
+detectable") and the investigation's note that the
+USDA did not reply to its questions; the USDA's own
+documents have not been opened in this workspace.
+
+FOOD COMPANIES (as an industry) -- companies
+Grade: NOT GRADED -- record owed: a named company
+plus a dated document -- an additive approval, a label
+record, a recall. Ricky's charge against companies
+stands in his words above; the collected record names
+no company on it yet.
+
+DOCUMENTS BEHIND THIS SECTION:
+ai-stories-failures-and-successes.txt; this section's
+seeded record from the founding build, Dec. 30, 2026
+(the FDA Red No. 3 rule; the Red 40 status)
