@@ -1,0 +1,28 @@
+Department of Veterans Affairs (VA)
+veterans' claims
+
+--- From §14, 14-federal-government-military.txt ---
+DEPARTMENT OF VETERANS AFFAIRS (VA) -- federal agency
+(veterans' claims)
+Claimed or charged to do: process disability claims
+accurately. A VA official told Congress in April 2026
+that AI was cutting mistakes.
+What the record shows: the VA's own data shows
+medical-evidence errors rising from about 66,000
+(FY2021) to more than 329,000 (FY2026) as its
+automation expanded; its Inspector General found
+routine summary errors in September 2023; its federal
+AI inventory carries no safeguard answers for its
+deployed high-impact uses. The VA disputes that
+automation caused the rise and has named no fix of
+its own in the record -- the fix that exists
+(tracking, a plan, no automation-only denials) was
+imposed by Congress in the Star Act.
+GRADE: CLAIM ONLY
+Why not higher: the claim ("cutting mistakes") runs
+against the agency's own numbers going the other way,
+and the agency disputed the link instead of naming
+the problem and fighting it. That is the claim
+standing in for the work.
+
+SOURCES: 14-federal-government-military.txt
