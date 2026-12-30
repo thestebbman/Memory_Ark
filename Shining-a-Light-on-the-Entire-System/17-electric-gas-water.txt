@@ -6,8 +6,230 @@ ridiculous amount of all of these, yet citizens seem to
 be the ones footing the bill. There's something sneaky
 and wrong about all this."
 
-WHAT THE RECORD ALREADY HOLDS
+THE RECORD
 
-Pointer — the running watch on this section's ground is
-the data-center and pollution watch file:
-~/workspace/your_files/data-center-and-pollution-watch.txt
+The household ground, from Ricky's own house: Ricky pays
+the house taxes and water, his sister pays electricity
+and internet, and each pays their own phone.
+(december-2026-late-dec24-28-receipts-detail.md,
+Dec. 24, 2026, RICKY'S TELLING)
+
+Who sets Springfield's water and sewer prices: the three
+appointed Springfield Water and Sewer Commission
+commissioners, under MGL c.40N. The mayor appoints and
+the council confirms; neither the mayor nor the council
+can set, veto, or override the rates. Residential water
+rose from $3.01 per CCF in FY2018 to $6.03 in FY2027;
+sewer rose from $4.93 to $7.85; a new fixed
+Infrastructure Renewal Charge adds $13.08 a month on
+small meters.
+(system-map-ganner-piece1-prices-20261224.txt,
+Dec. 24, 2026, REPORTED)
+
+Who sets Springfield's electric prices: Eversource
+delivers in Western Massachusetts and the state DPU
+approves delivery — the R-1 residential schedule
+effective Sept. 1, 2026 is calculated at 18.635 cents
+per kWh plus $10 a month. Supply is the choice point:
+the city's aggregation, live since December 2025 meter
+reads, charges 13.069 cents per kWh against Eversource
+basic service at 15.934 cents (Aug. 2026–Jan. 2027).
+No mayor or council authority over delivery rates is
+shown in the record.
+(system-map-ganner-piece1-prices-20261224.txt,
+Dec. 24, 2026, REPORTED)
+
+The "maintenance and infrastructure" money on the
+electric bill is not one charge. It is a stack of
+separate surcharges — grid modernization, storm
+recovery, smart meters, energy efficiency, solar, net
+metering, electric vehicles — collected outside
+ordinary base-rate cases, plus the federally set
+transmission charge. Massachusetts unbundled the bill
+on March 1, 1998, under the 1997 Electric Restructuring
+Act. The DPU's grid modernization orders of May 10,
+2018 started pre-approved, separately recovered grid
+construction here, and the Electric Sector
+Modernization Plans approved Aug. 29, 2024 scaled it
+up. On the federal side, transmission profit
+"incentives" date to FERC Order No. 679, July 20, 2006.
+(electric-bill-infrastructure-charges-history-
+20261217.txt, Dec. 17, 2026, VERIFIED)
+
+The Sutton fight shows the scale of new demand. The
+Kraft Group's proposed campus off Boston Road and
+Providence Road in Sutton, Mass. would draw about 900
+megawatts at full build-out — about 7 percent of the
+state's peak use on the hottest summer day last year —
+and, by state legislators' letters of Nov. 23, 2026,
+use about as much water as 23,400 homes use in a year.
+Energy experts told the Boston Globe (Nov. 26, 2026)
+the campus could push Massachusetts electric bills
+higher, and the proposal still does not say how the
+Kraft Group plans to power it or pay for the costs.
+The Kraft Group has said it would source its own power
+and use reclaimed water; the legislators note there
+are no guarantees. No formal application has been
+filed. Governor Healey's September 2026 executive
+order requires data centers to fund their own energy
+infrastructure upgrades.
+(data-center-and-pollution-watch.txt, entries [31]
+and updates through Nov. 28, 2026, REPORTED)
+
+The national use is counted. Harvard researchers
+(Nature Sustainability, Nov. 17, 2026) estimated the
+403 largest U.S. data centers used about 82 terawatt
+hours of electricity in a year — enough to power
+nearly 7 million homes — and produced about 25.7
+million metric tons of carbon dioxide, roughly
+Denmark's annual emissions. More than half the
+electricity came from fossil fuels. A separate study
+(Environmental Research Letters, Nov. 19, 2026)
+estimated the power plants serving U.S. data centers
+caused about 650 early deaths in 2023.
+(data-center-and-pollution-watch.txt, entries [59]
+and [78], Nov. 2026, REPORTED)
+
+Two answers on who pays are already on paper. Oregon's
+Public Utility Commission approved a deal under which,
+from Jan. 1, 2027, new data centers on Pacific Power's
+grid must pay their own energy costs instead of
+passing them to other ratepayers.
+(data-center-and-pollution-watch.txt, entry [52],
+Nov. 23, 2026, REPORTED)
+
+Congressman Jim McGovern backed the proposed AI Data
+Center Moratorium Act at a Nov. 17, 2026 news
+conference; supporters cite pressure on electricity
+and water supplies, pollution, and rising utility
+costs. The bill has not passed.
+(data-center-and-pollution-watch.txt, entry [54],
+Nov. 17, 2026, REPORTED)
+
+Governor Healey, asked about Sutton, said she would
+leave the decision to the people of Sutton, and
+restated her executive order's rules: "you can't suck
+energy off the grid and hurt other ratepayers, and you
+can't do harm to our environment, especially when it
+comes to water." No state decision on the project is
+in the record.
+(data-center-and-pollution-watch.txt, entry [56],
+Nov. 22, 2026, REPORTED)
+
+Springfield's own small print: the city announced
+Dec. 29, 2026 (Mayor Sarno and Sheehan) that shops hurt
+by The X construction can get up to $25,000. The fund
+total and the deadline were not stated.
+(Dec. 30, 2026 morning sweep item, REPORTED)
+
+NOT FOUND in the collected record (searched
+Dec. 30, 2026):
+- A Springfield-specific count of households hurt by
+  utility bills with names and dated bills, beyond the
+  tracker goal's one history file — searched
+  goals/people-hurt-by-massachusetts-utility-bills/;
+  the file held there covers charge history, not
+  named Springfield households.
+- Any dated Eversource shutoff, arrears, or
+  Springfield billing-error record.
+- A filed application, power plan, or water plan for
+  the Sutton Kraft Group campus — the watch file
+  records none filed through Nov. 29, 2026.
+- A Massachusetts rule in force today that makes a
+  data center pay its own grid-upgrade costs; the
+  record holds an executive order, a proposed federal
+  rule, and Oregon's deal, not a Massachusetts rule
+  in force.
+
+THE GRADES
+
+Kraft Group / Unified Global Packaging Group —
+developer (proposed Sutton data center campus)
+Claimed or charged to do: Build a 900-megawatt campus;
+said it would source its own power and use reclaimed
+water, and move forward only with community support.
+What the record shows: Proposal disclosed Nov. 9–10,
+2026; no formal application filed through Nov. 29,
+2026; no power or payment plan stated (Boston Globe,
+Nov. 26, 2026); town vote on a ban set for Jan. 4,
+2027.
+GRADE: CLAIM ONLY
+Why not higher: Nothing runs — no application, no
+power plan, no water guarantee. The blocker (how it
+would be powered and paid for) is named by others, not
+answered by the developer in this record.
+
+Governor Maura Healey — Governor of Massachusetts
+(office)
+Claimed or charged to do: Her September 2026 executive
+order requires data centers to fund their own energy
+infrastructure upgrades and strike host community
+benefit agreements before state permitting.
+What the record shows: Executive order in place
+(Sept. 2026); on Sutton, Nov. 22, 2026, she left the
+decision to the town and made no state decision.
+GRADE: ATTEMPT
+Why not higher: The rule exists on paper; the record
+shows no enforcement act and no state decision on the
+one big project in front of her. She named the
+standard but has not been shown fighting a project
+through it. Next check: Sutton special town meeting,
+Jan. 4, 2027.
+
+City of Springfield — municipal aggregation (office)
+Claimed or charged to do: Give residents a supply
+price below Eversource basic service.
+What the record shows: Aggregation live since
+December 2025 meter reads at 13.069 cents per kWh
+against basic service at 15.934 cents (Aug. 2026–
+Jan. 2027).
+GRADE: ATTEMPT
+Why not higher: The supply saving runs, but it is the
+smaller half of the bill; the city has no authority
+over the DPU-approved delivery half, and the record
+holds no city fight on delivery costs.
+
+Congressman Jim McGovern — U.S. Representative
+(nationwide data center moratorium)
+Claimed or charged to do: Backed the AI Data Center
+Moratorium Act, Nov. 17, 2026, to halt new data
+centers until Congress sets rules.
+What the record shows: News conference and about
+250,000 petitions delivered (coalition's figure);
+the bill has not passed.
+GRADE: CLAIM ONLY
+Why not higher: A filed-and-backed bill that does not
+pass is output that does not run. This record holds
+no explanation from him of why it stalled or a dated
+fight to move it.
+
+Eversource (Western Massachusetts) — electric delivery
+utility serving Springfield
+Grade: NOT GRADED — record owed: a dated
+Springfield-specific record of bills, arrears,
+shutoffs, or billing errors, and any dated Eversource
+act on data-center costs in Western Massachusetts.
+The rate schedule alone does not support a grade.
+
+Springfield Water and Sewer Commission — rate-setting
+board (water and sewer)
+Grade: NOT GRADED — record owed: the commission's own
+dated record on affordability — shutoffs, arrears,
+assistance, and what it told ratepayers about the
+FY2018–FY2027 doubling of the water rate. Rate figures
+alone do not support a grade.
+
+Mayor Domenic Sarno — Mayor of Springfield (office)
+Grade: NOT GRADED — record owed: a dated mayoral act
+on utility bills (water, tax, or electric) beyond the
+Dec. 29, 2026 announcement of up to $25,000 for shops
+hurt by The X construction, whose fund total and
+deadline were not stated.
+
+DOCUMENTS BEHIND THIS SECTION: data-center-and-
+pollution-watch.txt; system-map-ganner-piece1-
+prices-20261224.txt; system-map-lucifer-outside-
+record-20261224.txt; electric-bill-infrastructure-
+charges-history-20261217.txt; december-2026-late-
+dec24-28-receipts-detail.md; Dec. 30, 2026 morning
+sweep item (The X).
