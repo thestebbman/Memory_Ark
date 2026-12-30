@@ -1,0 +1,148 @@
+ANDREA CAMPBELL — Attorney General of Massachusetts
+
+WHO
+Attorney General of Massachusetts since January 19, 2023. Her
+predecessor: Maura Healey, AG January 2015 to January 19, 2023 —
+SFY2023 is a split year between them (ag-ledger-dig-20261227.txt,
+era line). Her earlier career (Boston City Council, council
+president): NOT FOUND in the collected record opened for this
+file — the record holds her as AG, and this file does not pad
+past it.
+
+THE RECORD
+- Nov. 2, 2023: her letter to Auditor DiZoglio answered that the
+  State Auditor's Office "does not currently have the legal
+  authority to audit the Legislature without the Legislature's
+  consent," and that "litigation on this question is not
+  necessary or appropriate" (VERIFIED: the letter itself,
+  mass.gov PDF — the single richest source in the auditor dig:
+  the 1849-1990 legislative-audit history, the 1922 transfer,
+  the Westinghouse aftermath).
+- 2026: she intervened in DiZoglio v. Mariano et al.,
+  SJ-2026-0071, and moved to strike the Auditor's complaint,
+  arguing that under c. 12, §3 only the Attorney General may
+  authorize such a suit (VERIFIED: Reservation and Report,
+  March 18, 2026). In May 2026, after the SJC gave her thirty
+  days to decide, she allowed the Auditor outside counsel
+  (Shannon Liss-Riordan, pro bono) and the case narrowed to the
+  four record types for fiscal years 2021-2024 (REPORTED:
+  southshore.news; Boston Report).
+- The AG's complaint #1372080 (Ricky's complaint, OpenAI only):
+  closed Dec. 21, 2026 with no further action, three questions
+  unanswered, and eight companies unmentioned (ago-openai-
+  complaint-response-20261221.txt; MEMORY record, VERIFIED as
+  the Ark's standing record). Next move is Ricky's.
+- Sept. 30, 2026: her office produced the report on the Diocese
+  of Springfield's records, concluding the diocese's records
+  "are not complete" (Shining a Light §6).
+- The referral join that does not exist: by statute the
+  Auditor's BSI must refer probable-cause fraud cases to the AG
+  or a DA (c. 11, §17). No AG publication traces any recovery to
+  an Auditor/BSI referral: the words "State Auditor" do not
+  appear in the FY2023, FY2024, or FY2025 AG annual reports
+  (searched in full, ag-ledger-dig-20261227.txt — the checker
+  round's "none found" CONFIRMED).
+- The FY2025 annual report dropped the Medicaid Fraud Division's
+  bureau "Amounts Recovered" tables entirely — the formal tables
+  SFY2023 and SFY2024 carried are gone, replaced by narrative
+  "Monetary Impact" sections (VERIFIED: the document was
+  searched, ag-ledger-dig).
+
+MONEY (all from ag-ledger-dig-20261227.txt, classes as labeled
+there; ordered is never printed as collected)
+- The Medicaid Fraud Division's federal series is ORDERED by
+  HHS-OIG's own printed definition ("Recoveries are defined as
+  the amount of money that defendants are required to pay...
+  and may not reflect actual collections"): $516.25 million
+  ordered, FFY2015-FFY2025, on $67.9 million of unit grant
+  expenditures. In the Healey-Campbell seam years the unit ran
+  at $2.71-$3.79 ordered per grant dollar, the lowest ratios in
+  the series, before the FFY2025 spike ($139,892,852.19, of
+  which $108,753,659 is criminal — the case or cases behind
+  that line are NOT IDENTIFIED in any source opened).
+- The FY2025 headline: the annual report states the office
+  "returned $923,860,428.39 to the Commonwealth's General Fund"
+  on a budget of $77,432,897 — "approximately 11 times." Checked
+  against the Comptroller's data (CTHRU): the headline
+  reconciles to within $1,184 — real money, COLLECTED — but
+  94.7 percent of it is the tobacco revenue line booked under
+  the TREASURER: the office's own Aug. 12, 2024 release
+  announced a "$600 million settlement" of MSA NPM-adjustment
+  disputes, and the balance is the recurring annual MSA payment
+  ($229.7M-$282.0M every year FY2014-FY2023). The annual
+  report's sentence calling the whole $874 million "an
+  historic, one-time settlement of $874 million in a tobacco
+  case" overstates the settlement by about a normal year's MSA
+  check. Without the tobacco line, the office's own General
+  Fund revenue ($49,167,979.56, FY2025, CTHRU) is below its
+  stated $77.43M budget.
+- Uber/Lyft — the one stream traceable end to end: settled
+  June 27, 2024, Uber $148M + Lyft $27M = $175M; the FY2025
+  report states the companies "paid a combined total of $175
+  million to the Commonwealth in FY25"; of it, $145M was
+  restitution for ~70,000 drivers, and the settlement
+  administrator began mailing restitution checks the first week
+  of September 2025 (AG Labor Day Report, Aug. 28, 2025).
+- Consumer Protection Division, FY2025: "returned $11,104,576
+  back to Massachusetts residents including $321,494 in direct
+  payments from businesses into consumer pockets and
+  $10,783,082 in negotiated debt relief" — 2.9 percent cash,
+  97.1 percent debt relief (office reports).
+- Opioids, the office's own pair (release, Nov. 18, 2025):
+  "more than $1 billion in eligible recoveries for
+  Massachusetts, over $390 million of which has been received
+  to date." Purdue/Sackler: Massachusetts "will be eligible to
+  receive as much as $105 million... over the next 15 years,"
+  contingent on bankruptcy-court approval (release, June 17,
+  2025).
+- The office's budget: SFY2025 $77,432,897 (the office's own
+  figure); SFY2026 GAA $82,980,220 (budget.digital.mass.gov).
+- Her own salary: NOT FOUND in the collected record.
+
+HER GRADES IN SHINING A LIGHT (copied exactly)
+- §3: "Attorney General Andrea Campbell — ATTEMPT — real money
+  lands and Uber/Lyft checks were mailed from Sept. 2025, but
+  the ledger blends ordered with collected and the $874M
+  tobacco label overstates her own $600M settlement"
+- §4: "Andrea Campbell (AG, audit-authority question) —
+  ATTEMPT — her May 2026 outside-counsel decision let the case
+  move, but her Nov. 2, 2023 'no authority' answer left the
+  voters' law in limbo until a court deadline forced the next
+  step"
+- §6 (her office): "Attorney General's Office — DONE — narrow
+  act only: the Sept. 30, 2026 report was produced and its
+  conclusion is quotable"
+- §7 (her office): "Attorney General's Office (complaint
+  #1372080) — CLAIM ONLY — the Dec. 21, 2026 letter arrived fast
+  but took no further action, named only OpenAI of nine
+  companies, and answered none of the three questions"
+
+OPEN ITEMS
+- Complaint #1372080: closed with no further action; the next
+  move is Ricky's. A separate OpenAI draft sits unfiled; a
+  c. 93A letter unsent (Ark record).
+- The education letter to the AG (the consumer-protection
+  letter of the alphabet — Campbell stays, per Ricky's ruling,
+  Dec. 28, 2026, 9:00 PM): drafted (education-letters-final-
+  draft-v3-20261228.txt), unsent as of Dec. 30, 2026.
+- Whether any dollar her office recovered began as an Auditor's
+  referral: no publication joins them, in either direction.
+
+NOT FOUND
+- What was COLLECTED on the MFCU's $516.25 million ordered,
+  FFY2015-FFY2025. MassHealth/EOHHS holds what was actually
+  repaid; no publication joins ordered to collections.
+- The case behind FFY2025's $108,753,659 criminal line.
+- Saved vs. recovered splits for the consumer streams (CARD's
+  $5,824,047 "saved or recovered," CPD's debt relief, ERA's
+  $2.11 billion "saved," IFSD's blended $104,600,000).
+- What employers actually paid on the Fair Labor Division's
+  ~$15.4M of non-Uber/Lyft restitution and penalties.
+- Her career before the AG's office, in the collected record.
+
+PROVENANCE: Assembled Dec. 30, 2026 from the Memory Ark's
+collected research (searches and reads by Traitor and the
+checker AIs, directed by Ricky Stebbins). Ricky, Dec. 30, 2026:
+"I didn't find all this and learn about it on my own. I wouldn't
+have learned about half of this without these searches and having
+AI explain what certain things mean."
