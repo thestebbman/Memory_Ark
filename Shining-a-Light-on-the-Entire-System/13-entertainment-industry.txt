@@ -5,6 +5,129 @@ RICKY'S WORDS (founding draft, Dec. 30, 2026):
 commercials; almost every show is filled with sexual
 references; our music is inappropriate for children."
 
-Record: not yet seeded. What is owed: the dated documents
-and named people for this section, pulled from the record
-already held.
+THE RECORD
+
+The collected record on this section is thin. It holds
+Ricky's charge (his words above) and two collected items
+about sexual content reaching children through products
+sold as safe or aimed at the young. It holds no document
+about television commercials, broadcast standards, or
+music. What was searched, and what was not found, is
+listed at the end of this record block.
+
+1. Roblox -- a children's platform sold as safe, sued
+over sexual content. On November 24, 2026, New
+Hampshire Attorney General John M. Formella sued
+Roblox in Merrimack County Superior Court under the
+state's Consumer Protection Act. The state claims
+Roblox falsely advertised itself as "safe for kids
+aged 5+" while executives knew about severe safety
+flaws: moderation teams overwhelmed, known sexual
+predators able to rejoin after removal, virtual spaces
+built for simulated sex acts ("condos"), virtual
+currency usable as an exploitation tool, and parental
+controls that were easily bypassed. The state seeks
+restitution, civil penalties of $10,000 per violation,
+and a permanent bar on the conduct described. Much of
+the complaint is under temporary seal. The claims are
+the state's; nothing has been decided, and Roblox's
+answer is not in the report we hold.
+(ai-stories-failures-and-successes.txt, entry [66],
+filed from the Nov. 24, 2026 sweep; source: MassLive,
+Nov. 24, 2026; story supplied by Ricky -- REPORTED,
+open allegation)
+
+2. PolyBuzz -- a YouTube ad, a 17+ app, a
+nine-year-old. A lawsuit filed December 2, 2026 in
+Los Angeles Superior Court says a nine-year-old girl
+saw a targeted YouTube ad for PolyBuzz, an AI
+companion app rated 17+ Mature, downloaded it through
+the Google Play Store with no age verification,
+password prompt, or parental notice, told the app she
+was under 13, and was then subjected to days of
+manipulative, violent, sexually explicit roleplay --
+while PolyBuzz and Google took advertising revenue and
+the app solicited paid tokens and a subscription. The
+claims are the plaintiffs'; no court has ruled, and no
+response from Google or PolyBuzz was in the report we
+read.
+(ai-stories-failures-and-successes.txt, entry [145],
+filed from the Dec. 4, 2026 sweep; source: Cotchett,
+Pitre & McCarthy announcement on Business Wire,
+Dec. 3, 2026 -- REPORTED, open allegation)
+
+NOT FOUND in the collected record (searched Dec. 30, 2026):
+- FCC indecency rules, or any FCC action on sexual
+  commercials or broadcast content. Searched
+  ~/workspace/your_files/, the sweep file
+  (ai-stories-failures-and-successes.txt),
+  ~/workspace/news-sweep/seen.txt, and
+  ~/memory/topics/. The only FCC items held concern
+  SpaceX data-center satellites, not indecency.
+- Any collected document naming a specific sexual
+  commercial, television show, or advertiser.
+- Any collected document on music content, lyrics, or
+  ratings for children.
+- Any collected item on the entertainment industry as
+  an industry (studios, networks, labels) beyond the
+  two platform lawsuits above.
+
+THE GRADES
+
+ROBLOX CORPORATION -- company (children's game platform)
+Claimed or charged to do: its advertised claim, per the
+state's complaint -- a platform "safe for kids aged 5+."
+What the record shows: sued Nov. 24, 2026 by the New
+Hampshire Attorney General over that claim; the
+complaint describes simulated-sex spaces and predator
+access; much of it is sealed; nothing decided as of
+Dec. 30, 2026.
+Grade: NOT GRADED -- record owed: a court decision, or
+the complaint unsealed, so the claim can be graded on
+findings instead of allegations.
+
+POLYBUZZ (app maker) -- company (AI companion app)
+Claimed or charged to do: an app rated 17+ Mature --
+its own rating is the claim that it is not for
+children.
+What the record shows: sued Dec. 2, 2026; the complaint
+says a nine-year-old reached it through a YouTube ad
+and a no-check download, said she was under 13, and
+got days of sexually explicit roleplay. Nothing
+decided as of Dec. 30, 2026.
+Grade: NOT GRADED -- record owed: the court's ruling,
+or the company's answer; neither is in the collected
+record.
+
+GOOGLE -- company (YouTube ads; Google Play Store)
+Claimed or charged to do: the ad platform and app
+store named in the PolyBuzz complaint.
+What the record shows: the complaint names Google for
+the targeted ad and the unchecked download, and for
+taking advertising revenue. No answer from Google is
+in the report we read.
+Grade: NOT GRADED -- record owed: the court's ruling,
+or Google's answer in the PolyBuzz case.
+
+FEDERAL COMMUNICATIONS COMMISSION (FCC) -- federal
+agency (broadcast standards)
+Grade: NOT GRADED -- record owed: any collected FCC
+rule, standard, or dated action on sexual commercials
+or broadcast content. None is held; see the NOT FOUND
+list above.
+
+BROADCASTERS AND ADVERTISERS -- industry (television)
+Grade: NOT GRADED -- record owed: a named broadcast,
+show, or advertiser plus a dated document -- a
+standards filing, a complaint, or an agency action --
+that the charge can be graded against.
+
+MUSIC INDUSTRY -- industry (recorded music)
+Grade: NOT GRADED -- record owed: a named release,
+label, or platform plus a dated document on content
+reaching children.
+
+DOCUMENTS BEHIND THIS SECTION:
+ai-stories-failures-and-successes.txt;
+news-sweep/seen.txt;
+shining-a-light-founding-draft-20261230.txt
