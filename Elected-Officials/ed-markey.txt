@@ -1,0 +1,102 @@
+ED MARKEY — U.S. Senator, Massachusetts
+
+WHO
+U.S. Senator for Massachusetts. His earlier career (long House
+service before the Senate) is NOT FOUND in the collected record
+opened for this file — the record holds him as senator, and
+this file does not pad past it.
+
+THE RECORD
+- Dec. 16, 2026, Facebook post (text supplied by Ricky; not
+  yet read firsthand): "America shouldn't become the dumping
+  ground for AI tech. The U.S. must stop exporting AI chips,
+  cloud compute, and data center models to authoritarian
+  regimes." The record beside it (ai-talk-vs-record-ledger-
+  20261209.txt, Entry 4): AI chip export controls exist and
+  have tightened (the 2022 export controls; the January 2025
+  AI Diffusion Rule); on Jan. 13, 2026 the administration moved
+  H200/Nvidia sales to China from "presumed denial" to
+  case-by-case review — the relaxation his post answers; and
+  chip-export restraint is squarely the jurisdiction of the
+  Senate committee he sits on. His post names no specific
+  shipment, company, license, or pending bill (same entry).
+- The community letter cycle on him (ai-check-markey-letter-
+  synthesis-20261218.txt — the synthesis of the Dec. 18-19,
+  2026 check round, Perplexity and Claude legs; Grok
+  unavailable, Gemini excluded):
+  * Dec. 13, 2026: Ricky's comment posted to Markey's Dec. 12,
+    2026 Facebook post.
+  * Dec. 14, 2026: the community letter (v2) emailed to the
+    Springfield office; a mailed copy posted at the Springfield
+    post office the same day, delivery window Dec. 17-22.
+  * Dec. 16, 2026: v2 emailed to the Boston office; Dec. 17:
+    the DC-office email.
+  * Dec. 19, 2026: v3 sent to all three offices — the v3 text
+    exactly as sent, by design of the check round: the letter
+    the evidence supported, not the letter the checkers would
+    have liked (the synthesis's own words).
+  * No reply as of the synthesis (Dec. 18-19, 2026).
+- The letter's evidence base, from the synthesis: on the
+  Congressional District Spending (CDS) question the letter
+  asks, no public FY2026 award list existed at send time — and
+  a prior Springfield-side answer (Ricky, Nov. 3, 2026) had
+  already stated: "No public list has been published." The
+  synthesis logged it as an open question for the letter, not a
+  contradiction.
+- Sept. 25, 2026: Mayor Sarno publicly acknowledged he had
+  written Markey, Warren, and Neal seeking federal
+  cybersecurity funding after the Springfield schools breach;
+  one single-source report says the funding had not arrived as
+  of late September 2026 (same synthesis).
+- March 2026: he led the delegation letter to GSA on the
+  Springfield SBA office (Warren, Neal, McGovern co-signed)
+  (same synthesis).
+- June 30, 2026: his office sent an SBA follow-up letter (same
+  synthesis).
+- July 2026: 25-plus residents gathered at his Springfield
+  office over the SBA office (same synthesis, REPORTED via the
+  letter's record).
+- 2016: the Springfield SBA office moved from Tower Square to
+  Monarch Place; in 2017 GSA advertised for a new lease — the
+  building history behind the SBA item (same synthesis).
+
+MONEY
+- Springfield-directed CDS: FY2026's total was $221,551,060
+  (delegation-wide figure carried in the synthesis); whether
+  any of it was Springfield-directed: NOT FOUND — no public
+  FY2026 award list existed at send time (Dec. 2026).
+- His salary and campaign money: NOT FOUND in the collected
+  record.
+
+HIS GRADE IN SHINING A LIGHT
+No grade for Ed Markey exists in Shining a Light — he is not
+graded there. This file invents none.
+
+OPEN ITEMS
+- A reply to the community letter (v3, sent Dec. 19, 2026 to
+  all three offices) — none as of the Dec. 18-19 synthesis, and
+  none recorded since in the files opened for this build.
+- A dated AI-chip action out of his committee — a named
+  shipment, company, license, or bill (ledger Entry 4, next
+  test).
+- Education letter to Sen. Markey (individually written,
+  federal form format): drafted (education-letters-final-
+  draft-v3-20261228.txt), unsent as of Dec. 30, 2026; sends
+  only on Ricky's word.
+- The FY2026 CDS Springfield-directed list: owed (publication
+  is the Senator's office's or the Appropriations Committee's
+  to make).
+
+NOT FOUND
+- Any reply to the community letter.
+- His career before the Senate, in the collected record opened
+  for this file.
+- A firsthand read of his Dec. 16, 2026 Facebook post (the
+  ledger carries Ricky's supplied text as its source).
+
+PROVENANCE: Assembled Dec. 30, 2026 from the Memory Ark's
+collected research (searches and reads by Traitor and the
+checker AIs, directed by Ricky Stebbins). Ricky, Dec. 30, 2026:
+"I didn't find all this and learn about it on my own. I wouldn't
+have learned about half of this without these searches and having
+AI explain what certain things mean."
