@@ -118,7 +118,7 @@ U.S. Coast Guard — CLAIM ONLY (§14) — US-Coast-Guard.txt
 U.S. Department of Agriculture (USDA) — NOT GRADED (§16) — US-Department-of-Agriculture.txt
 U.S. Department of Education — ATTEMPT (§15) — US-Department-of-Education.txt
 U.S. Environmental Protection Agency (EPA) — CLAIM ONLY (§16), ATTEMPT (§21) — US-Environmental-Protection-Agency.txt
-U.S. Food and Drug Administration (FDA) — DONE (§16), CLAIM ONLY (§16) — FDA.txt
+U.S. Food and Drug Administration (FDA) — DONE (§16), DONE (§16), CLAIM ONLY (§16) — FDA.txt
 U.S. Marine Corps — NOT GRADED (§14) — US-Marine-Corps.txt
 U.S. Senators (as a body) — NOT GRADED (§14) — US-Senators.txt
 Vetco at Petco — NOT GRADED (§18) — Vetco-at-Petco.txt
