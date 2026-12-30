@@ -1,0 +1,113 @@
+THE MASSACHUSETTS GENERAL COURT — the Legislature (elected body)
+
+WHO
+The Massachusetts House and Senate together. Chamber-level
+files exist for the two presiding officers (ronald-mariano.txt,
+karen-spilka.txt); this file holds what the collected record
+says about the body itself, including the H.5469/H.5758
+conference committee.
+
+THE RECORD
+- The audit fight (auditor-office-history-dig-20261227.txt):
+  the Legislature refused the Auditor's announced audit (March
+  2023), refused her four record categories (January 2025),
+  was sued (Feb. 2026, SJ-2026-0071), and — the Senate only —
+  produced the four document sets in June 2026 after a 33-6
+  vote, without conceding the audit's constitutionality. The
+  House produced nothing. As of Dec. 27, 2026 no audit of the
+  Legislature under the voters' 2024 law (passed 71.62 percent)
+  has been completed, and the SJC has never ruled on the law's
+  constitutionality.
+- H.5469 / H.5758 (PRIMARY OPENED — the full 29-page text and
+  bill histories were read firsthand Dec. 29, 2026;
+  h5758-bill-history-governor-check-20261230.txt):
+  * H.5758 is the conference report on H.5469 (S.3244) — one
+    document, two numbers. Reported Dec. 28, 2026. Conferees:
+    Peisch, Vargas, Muradian (House); Creem, Friedman, Dooner
+    (Senate). Only Peisch, Creem, Vargas, and Friedman signed
+    the report; Muradian's and Dooner's non-signature is
+    SEARCH-SUPPORTED (SHNS).
+  * What it does: replaces the voters' Nov. 3, 2026 public-
+    records law (Question 1) for the Legislature with a
+    20-category list of "legislative records" — final records
+    only, created on or after Jan. 6, 2027; removes the
+    General Court from c. 66 except through the new §22; bars
+    the courts from injunctive, equitable, declaratory, or
+    mandamus relief on legislative-records disputes (remedy:
+    the court's determination is transmitted and the requester
+    may re-petition the RAO); limits the State Auditor to
+    fiscal functions on records dated on or after Jan. 3,
+    2025, with the same court-relief bar; and provides that
+    neither a legislative RAO nor a Governor's-office RAO must
+    respond to a records request received before April 5,
+    2027. It also enacts a journalist shield law (c. 233,
+    §20P).
+  * Passage: accepted by the House 115-30 and the Senate 31-9;
+    emergency preamble House 114-27, Senate 31-8; enacted by
+    the House 113-28; enacted by the Senate and laid before
+    the Governor Dec. 29, 2026. As of Dec. 30, 2026, 4:35 AM
+    EST: no signature, veto, or return listed in the official
+    history.
+  * The two readings of the April 5 bar, printed unmerged:
+    Traitor's firsthand read holds the text does not settle
+    whether a request received before April 5 is held or must
+    be refiled; Rocky's checker read holds it is a refile, not
+    a hold. Both agree the only safe course is a request
+    received on or after April 5, 2027.
+- S.3315 / c. 71, §100: the Legislature passed the act the
+  Governor signed Dec. 17, 2026 (bell-to-bell cell phone ban;
+  social-media harms instruction; DESE report due Sept. 1,
+  2028) (Shining a Light §4).
+- The Mass Wins Act conference: the Senate's Section 164 (AI
+  safety evaluations and incident reporting) has sat in
+  conference since July 30, 2026; if the conference has not
+  reported by Jan. 5, 2027, it dies with the session
+  (ai-talk-vs-record-ledger-20261209.txt).
+- The Springfield delegation: Springfield's five state
+  representatives' names are NOT FOUND in the collected record
+  (the education-letters entity list carries "names verify at
+  send"). No individual files were built for them — there is
+  no collected research on them to build from.
+
+MONEY
+- H.5758 §2: $250,000 each to the Governor (0411-0030), the
+  Senate, the House, and joint operations, for implementation
+  (PRIMARY OPENED, bill text).
+- The Legislature's own budget: NOT FOUND in the collected
+  record.
+
+ITS GRADES IN SHINING A LIGHT (copied exactly)
+- §4: "The General Court — CLAIM ONLY — it wrote itself out
+  of the records law the voters passed and limited the
+  Auditor by statute instead of producing the records or
+  completing the audit"
+- §5 (the conference committee): "H.5469 Conference Committee
+  — CLAIM ONLY — it produced a report on Dec. 28, 2026, but
+  the report's function was to keep the two voter mandates
+  from running; volume is not output"
+The conferees are carried here, in the body's file — the
+record holds their surnames and the signature split only, so
+no individual conferee files were built.
+
+OPEN ITEMS
+- Jan. 5, 2027: the formal session ends — the H.5758 decision
+  window and the Mass Wins conference both close with it.
+- Jan. 19, 2027: Senate hearing in SJ-2026-0071.
+- The Jan. 4, 2027 records-ask send-date decision (Ricky's),
+  governed by whether H.5758 is signed.
+
+NOT FOUND
+- Springfield's five state representatives' names.
+- The conferees' first names, in the collected record opened
+  for this build (surnames only).
+- The Governor's-office records gap Rocky's check found
+  (Jan. 1 to noon Jan. 7, 2027, between Question 1's law and
+  H.5758's cutoff): logged NOT FOUND — neither text clearly
+  governs it.
+
+PROVENANCE: Assembled Dec. 30, 2026 from the Memory Ark's
+collected research (searches and reads by Traitor and the
+checker AIs, directed by Ricky Stebbins). Ricky, Dec. 30, 2026:
+"I didn't find all this and learn about it on my own. I wouldn't
+have learned about half of this without these searches and having
+AI explain what certain things mean."
