@@ -98,7 +98,12 @@ Github-AI 3, Claude-Code 2, and single files for
 Gemini-Ark, Gordon, Niah, NotebookLM, and Velen, plus
 7 loose files in the folder itself (its own index,
 three Perplexity files, and one each for an Anthropic
-agent, Ollama, and Docker AI). The charge is checkable
+agent, Ollama, and Docker AI). (Count note, Dec. 31,
+2026: the components as printed sum to 215, not the
+216 total printed above — one file is unaccounted in
+the split. A separate count put the folder at 252
+files under a wider definition; the counts stand
+unmerged and a recount is owed.) The charge is checkable
 because the conversations stand unedited - his side
 and theirs.
 https://github.com/Thestebbman/Memory_Ark/tree/main/5-Unedited_AI_Conversations
