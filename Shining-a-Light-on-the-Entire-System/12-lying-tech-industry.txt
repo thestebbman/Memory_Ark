@@ -98,12 +98,19 @@ Github-AI 3, Claude-Code 2, and single files for
 Gemini-Ark, Gordon, Niah, NotebookLM, and Velen, plus
 7 loose files in the folder itself (its own index,
 three Perplexity files, and one each for an Anthropic
-agent, Ollama, and Docker AI). (Count note, Dec. 31,
-2026: the components as printed sum to 215, not the
-216 total printed above — one file is unaccounted in
-the split. A separate count put the folder at 252
-files under a wider definition; the counts stand
-unmerged and a recount is owed.) The charge is checkable
+agent, Ollama, and Docker AI). (Count note, settled by
+definition Dec. 31, 2026, on Ganner's count, unmerged:
+the components as printed sum to 215 — that is the
+local copy's inventory, Dec. 30, 2026. The 216 total
+printed above is an arithmetic error: one file in the
+split is NOT FOUND in the archive. The 252 figure is
+a different count of a different thing — the archive
+copy, all files, including 57 story files and the
+index; excluding stories it is 195. The two copies
+also differ by company (local/posted: Grok 58/56,
+ChatGPT 55/54, Claude 44+2/40, Gemini 25+1/18). Both
+copies print with their dates, unmerged; a recount of
+one named copy is owed.) The charge is checkable
 because the conversations stand unedited - his side
 and theirs.
 https://github.com/Thestebbman/Memory_Ark/tree/main/5-Unedited_AI_Conversations
@@ -254,5 +261,8 @@ DOCUMENTS BEHIND THIS SECTION: this file's seeded
 record (Dec. 29-30, 2026); december-2026-late-
 dec28-29-rulings-detail.md; december-2026-late-
 detail.md; the-memory-ark.md; the unedited
-conversations folder (5-Unedited_AI_Conversations,
-216 files, 2025-2026); ALIGNMENT_SYNTHESIS.md
+conversations folder (5-Unedited_AI_Conversations —
+215 files in the local copy's inventory, 252 in the
+archive copy including stories and index; see the
+count note in the record above, Dec. 31, 2026);
+ALIGNMENT_SYNTHESIS.md
